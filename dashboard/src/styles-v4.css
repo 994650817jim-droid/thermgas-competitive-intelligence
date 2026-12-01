@@ -35,43 +35,6 @@
 .nav-present { flex: none; text-decoration: none; background: var(--brand); color: #fff; border: 1px solid var(--brand); border-radius: 3px; padding: 8px 16px; font: 600 14px Inter, sans-serif; white-space: nowrap; }
 .nav-present:hover { background: var(--brand-dark); border-color: var(--brand-dark); }
 
-/* ---------- Presentation mode ---------- */
-.present { position: fixed; inset: 0; z-index: 100; background: #fff; display: flex; flex-direction: column; font-size: 21px; line-height: 1.5; color: var(--ink-body); }
-.p-bar { display: flex; justify-content: space-between; padding: 14px 40px; border-bottom: 1px solid var(--line); font-size: 15px; background: var(--brand-tint); }
-.p-slide { flex: 1; overflow: auto; padding: 40px 64px; max-width: 1500px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; justify-content: center; gap: 24px; animation: p-in .25s ease-out; }
-@keyframes p-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .p-slide { animation: none; } }
-.p-slide .kicker { font-size: 16px; }
-.s-title h1 { font-size: 60px; line-height: 1.1; margin: 8px 0 16px; }
-.s-title p { font-size: 26px; margin: 6px 0; }
-.s-disc { font-size: 17px !important; color: var(--muted); margin-top: 36px !important; max-width: 1000px; }
-.s-big { font-size: 44px; line-height: 1.2; max-width: 1200px; }
-.s-mid { font-size: 32px; line-height: 1.25; max-width: 1250px; }
-.s-next { font-size: 24px; max-width: 1000px; margin: 0; }
-.s-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
-.s-cols.s2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.s-card { border: 1px solid var(--line-strong); border-top: 4px solid var(--brand); border-radius: 8px; padding: 22px 24px; background: #fff; }
-.s-card h3 { font-size: 26px; margin-bottom: 6px; }
-.s-card p { margin: 12px 0 0; font-size: 20px; }
-.s-card b { color: var(--ink-strong); }
-.s-card.s-good { background: var(--brand-tint); }
-.s-tag { color: var(--muted); font-size: 17px !important; margin-top: 0 !important; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.s-tag .threat { font-size: 14px; }
-.s-num { width: 40px; height: 40px; border-radius: 50%; background: var(--brand); color: #fff; font: 600 20px/40px Poppins, sans-serif; text-align: center; margin-bottom: 12px; }
-.s-matrix { max-width: 980px; font-size: 15px; }
-.s-list { margin: 0; padding-left: 28px; font-size: 26px; display: flex; flex-direction: column; gap: 14px; max-width: 1100px; }
-.p-nav { display: flex; gap: 10px; justify-content: center; padding: 12px; border-top: 1px solid var(--line); }
-.p-nav .btn { font-size: 16px; padding: 9px 18px; }
-.p-nav .btn:disabled { opacity: .4; cursor: default; }
-@media (max-width: 900px) {
-  .present { font-size: 16px; } .p-slide { padding: 20px; justify-content: flex-start; }
-  .s-cols, .s-cols.s2 { grid-template-columns: 1fr; }
-  .s-title h1 { font-size: 34px; } .s-title p { font-size: 19px; } .s-big { font-size: 26px; } .s-mid { font-size: 21px; } .s-next { font-size: 18px; }
-  .s-card h3 { font-size: 20px; } .s-card p { font-size: 16px; } .s-list { font-size: 18px; } .p-bar { padding: 10px 16px; }
-}
-@media print { .p-bar, .p-nav { display: none; } .present { position: static; } }
-@media (max-width: 1320px) { .nav-present { order: 1; margin-left: auto; padding: 6px 14px; } .topbar-inner .nav { order: 2; } }
-
 /* ---------- One-screen rival cards ---------- */
 .rv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .rv-card { display: flex; flex-direction: column; gap: 10px; background: #fff; border: 1px solid #E3E8EF; border-radius: 6px; padding: 20px 22px; box-shadow: 0 1px 3px rgba(16, 38, 77, .08); }
@@ -113,16 +76,9 @@
 .cm-st { border: 1px solid var(--line-strong); background: #fff; border-radius: 4px; padding: 2px 8px; font: 600 12.5px Inter, sans-serif; color: var(--brand); }
 .cm-st:hover { border-color: var(--brand); background: var(--brand-tint); }
 
-/* ---------- Presentation: map slide and speaker notes ---------- */
-.s-map { max-width: 900px; width: 100%; margin: 0 auto; font-size: 14px; }
-.s-map .map-legend { justify-content: center; }
-.p-notes { border-top: 1px solid #F5DDB0; background: var(--warn-bg); padding: 12px 40px; font-size: 17px; line-height: 1.5; color: var(--ink-strong); }
-.p-notes b { color: var(--warn); margin-right: 10px; text-transform: uppercase; font-size: 12.5px; letter-spacing: .05em; }
-@media print { .p-notes { display: none; } }
-
 .rv-win i { background: var(--brand-tint-2); color: var(--brand); }
 .rv-win { padding-top: 10px; border-top: 1px dashed var(--line-strong); }
-.s-win { color: var(--brand); }
-.s-win b { color: var(--brand) !important; }
-.s-map .map-svg { max-height: calc(100vh - 400px); min-height: 200px; width: 100%; display: block; margin: 0 auto; }
-.p-slide { justify-content: safe center; }
+
+.btn-cta.dark { background: #14213D; border-color: #14213D; }
+.btn-cta.dark:hover { background: #0B1730; border-color: #0B1730; }
+@media (max-width: 1320px) { .nav-present { order: 1; margin-left: auto; padding: 6px 14px; } .topbar-inner .nav { order: 2; } }

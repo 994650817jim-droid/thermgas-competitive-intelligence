@@ -1,69 +1,110 @@
-# 5-Minute Team Presentation: Competitive and Market
+# 5-Minute Team Presentation: Script
 
-*Two messages only. Brackets say which screen to show. Total about 5 minutes (roughly 650 spoken words).*
+*Generated from `dashboard/src/present/notes.json` by `scripts/tools/build-script.js`. Edit the notes there, then run `npm run data`.*
 
----
+Nine slides, three speakers, about 5:00 (704 spoken words). Open the slides at `#/present`. The research behind them has 95 dated sources.
 
-**1. Opening (25 s)** [Home page]
+| Speaker | Slides | Section | Time |
+|---|---|---|---|
+| Speaker 1 | 1-3 | Competitive landscape | 1:40 |
+| Speaker 2 | 4-6 | U.S. market opportunity | 1:40 |
+| Speaker 3 | 7-9 | Recommendations | 1:40 |
 
-Good morning. ThermGAS makes gas leak detectors. Our project answers two questions for its sales team: **who do they compete with**, and **where is the market**?
-
-This is independent student research. Every number you will see links to a dated source.
-
----
-
-**2. Competitive: the finding (90 s)** [Competitive → "Who competes"]
-
-Start with competition, for one application: monitoring DMC vapor, the main solvent in lithium-ion battery electrolyte.
-
-We researched eleven companies. Only **two are real direct competitors**: ION Science and Riken Keiki. Both officially sell detectors to battery plants, and DMC is on their list.
-
-This matrix places each product by evidence. Up means: does it do the same job? Right means: is it sold to battery plants in the U.S.? The orange squares in the top right are the real threat.
-
-Honeywell is next to them, but it measures something else. Its Li-ion Tamer detects a battery venting event, not how much DMC is in the room.
-
-[Compare products tab]
-
-Here is ThermGAS next to its rivals. ION's detector costs about 3,500 dollars, but its own spec sheet says the lamp lasts up to four months, and it reacts to every solvent in the room. ThermGAS uses a different technology with no lamp to replace.
-
-One honest warning: these specs use different units, so we do **not** rank the products. And ThermGAS's own documents disagree on its DMC limit, 0.5 versus 1 ppm. Fixing that is the first recommendation.
+Keys: Right arrow or Space moves on (clicks first, then slides). Left arrow goes back. O overview, N notes, Q questions, F full screen, Esc exit.
 
 ---
 
-**3. Market: the map (2 min)** [Market → Map, Data centers layer]
+## Speaker 1: Competitive landscape
 
-Now the market. This is one map with four growth markets. Let me start with **data centers**, because their chillers contain refrigerant.
+### 1. Two direct rivals. No public U.S. customer yet. Three states to start in.
 
-Texas has the most projects, 58, and 26 are already under construction. Virginia has the biggest announced total, over 160 billion dollars. Click Texas: it opens a state map. The shaded counties show where the projects are, Ector, Williamson and Potter lead, and the tables below give the developers and the state's tax incentives, each with its source.
+*30 seconds, ends by 0:30.*
 
-[Switch to Pharma plants]
+Good morning. We are students at Northeastern. This is independent research, not an official ThermGAS document. We asked two questions: who competes with ThermGAS, and where is the U.S. market? Here is the answer up front. In battery plants, only two rivals do the same job, and we found no vendor with a public U.S. customer. For data centers, we would start in Texas, Virginia and Georgia. We will show the evidence, then our proposed next step.
 
-**Pharmaceutical plants.** The official NAICS codes are 325412 and 325414. The Census counts 1,877 establishments, and 665 have 50 or more employees, our best proxy for sites with chiller plants. California, New Jersey and Florida lead.
+> **Cue:** Pause after the three numbers. Do not read the slide.
 
-[Battery plants, then Semiconductor fabs]
+### 2. ThermGAS serves two different jobs, and the rivals differ in each
 
-**Batteries and chips.** Panasonic in Kansas and Toyota in North Carolina are already producing. TSMC, Texas Instruments, Micron and Samsung have announced more than 100 billion dollars in U.S. fabs. We also show the setbacks: some plants were cancelled or delayed.
+*30 seconds, ends by 1:00.*
 
-Gray hatching means we found no evidence. It does not mean no competition or no opportunity.
+First, one clarification, because these are easy to mix up. ThermGAS serves two different jobs. In battery plants, the job is measuring DMC, a flammable solvent vapor. That is a new application, and it is where our competitor analysis applies. In data centers, pharma plants and chip fabs, the job is refrigerant and specialty-gas leak monitoring, which is the company's established business. The rivals there are different, so we keep the two apart.
+
+> **Cue:** Point left for batteries, right for the established business.
+
+### 3. Only two products do the same job and already sell to U.S. battery plants
+
+*40 seconds, ends by 1:40, 2 clicks on this slide.*
+
+For the battery job, we researched eleven companies and placed each product with two questions. Going up: does it do the same job? Going right: is it already sold to U.S. battery plants? Only ION Science and Riken Keiki land in the top right. Honeywell is close, but its system detects a venting event. It does not report how much DMC is in the room. One caution: the vendors use different units and test conditions, so we do not rank performance. My teammate will now take the market.
+
+> **Cue:** Click 1: direct rivals light up. Click 2: Honeywell. Click a name only if asked.
 
 ---
 
-**4. Recommendation (50 s)** [Market → Data centers (Q3)]
+## Speaker 2: U.S. market opportunity
 
-Our recommendation for outreach: **Texas first, Virginia second, Georgia third.** Georgia is ThermGAS's home state, so service is closest. But its equipment tax exemption is being repealed, and Ohio paused new exemptions, so we put Ohio on a watch list.
+### 4. Data center projects cluster in Texas, Georgia and Virginia
 
-For competitors: **publish one tested DMC specification** and show it next to ION Science and Riken.
+*30 seconds, ends by 2:10, 2 clicks on this slide.*
+
+Thank you. Now the market. This map shows data center projects by state. Data centers matter because their cooling plants hold refrigerant. Texas has the most projects, 58. Georgia has 43 and Virginia 41. The same map switches to pharma plants, battery plants and chip fabs, and in the dashboard every state opens a county map. Grey hatching means we found no data. It does not mean nothing is there.
+
+> **Cue:** Click 1: Texas. Click 2: Georgia and Virginia. Switch layers only if there is time.
+
+### 5. Texas is building now, Virginia has announced the most, Georgia is home
+
+*35 seconds, ends by 2:45, 2 clicks on this slide.*
+
+Let us look closer at the three. Texas is building now: 26 projects are under construction, about 53 billion dollars. Virginia has the largest announced total of the six states we studied, 162 billion, but 100 billion of that is one planned campus. Georgia is home for ThermGAS, so service travel is shortest. Nine projects are under construction there, and its equipment tax exemption is being repealed. So our order is Texas, then Virginia, then Georgia.
+
+> **Cue:** Click moves Texas, Virginia, Georgia. Stay on each for one sentence.
+
+### 6. Construction activity is not a sales forecast
+
+*35 seconds, ends by 3:20.*
+
+A word of caution on these numbers. 135.8 billion dollars is construction started this year. It is not what ThermGAS can sell. A site only becomes an opportunity when it has equipment that needs monitoring and a buyer who budgets for it. We can count sites, for example 665 pharma plants with 50 or more employees. But we found no public data on how many sites actually buy leak detection. That last step is unknown, and interviews are how to close it. Over to my teammate for what to do next.
+
+> **Cue:** Slow down on the word unknown.
 
 ---
 
-**5. Close (20 s)** [Sources & Method]
+## Speaker 3: Recommendations
 
-Everything is traceable: 90 sources, exportable as CSV. Where we could not find data, such as ThermGAS prices, we say so instead of guessing. Our goal was not to prove ThermGAS is best, but to show where it can win. Thank you.
+### 7. The edge is plausible, and four things still need proof
+
+*35 seconds, ends by 3:55.*
+
+Thank you. So can ThermGAS win? Its edge is plausible. Its technology targets DMC itself, and it has no lamp to replace, while ION's own documents give a lamp life of up to four months. But these are vendor claims, not test results. Four things need proof: one DMC detection figure, since the company's pages show both 0.5 and 1 ppm; a stated position on flammable-area approval; a first customer reference; and whether these sites really buy.
+
+> **Cue:** Left side fast, right side slow. The four gaps set up the roadmap.
+
+### 8. A 90-day plan with a decision point every 30 days
+
+*40 seconds, ends by 4:35, 2 clicks on this slide.*
+
+Here is what we propose, in three steps with a decision point after each. In the first 30 days, fix the evidence: publish one tested DMC specification and write the flammable-area position. Days 31 to 60: test the message in five to eight buyer interviews and line up a pilot site, starting in Georgia. Days 61 to 90: start one pilot next to the customer's existing detector. Each step names a suggested owner role and a go or no-go test. These are our proposals, not company plans.
+
+> **Cue:** Click 1: days 31 to 60. Click 2: days 61 to 90.
+
+### 9. The ask: approve a 30-day evidence step before any pilot or sales spend
+
+*25 seconds, ends by 5:00.*
+
+To close. The decision we ask management to consider is small: approve the 30-day evidence step before any pilot or sales spending. It is the cheapest way to turn a claim into something a buyer can check. Everything you saw is in the live dashboard, and every number links to a dated source. Scan the code to open it. Thank you. We welcome your questions.
+
+> **Cue:** Leave the QR code on screen during questions. Press Q for the appendix.
 
 ---
 
 ## Likely questions
 
-- **How did you pick the pharma NAICS codes?** From the official Census definitions: 325412 covers finished dosage forms (vials, ampoules, solutions) and 325414 covers vaccines and blood fractions. Both depend on cold storage and cleanrooms. That choice is our reasoning, labeled Inferred.
-- **Are the data center numbers audited?** No. They are announced investment from a project tracker (April–October 2026); we verified the incentives and flagship projects against state government sources.
+Press Q for the questions slide. Its links open the live dashboard, and "Back to presentation" returns to the slide.
+
+- **How did you pick the pharma NAICS codes?** From the official Census definitions: 325412 covers finished dosage forms and 325414 covers vaccines and blood fractions. The choice is our reasoning, labeled Inferred.
+- **Are the data center numbers audited?** No. They are announced investment from a project tracker. We checked the incentives and flagship projects against state government sources.
 - **Why no price comparison?** ThermGAS prices are not public, and the competitors' lamp prices are not either. A three-year cost needs real quotes.
+- **Why no market share?** None is published for this market, and we chose not to estimate one.
+
+*Independent student research, Northeastern University MSBA. Not an official ThermGAS publication. Recommendations are proposals from the research team, not approved company strategy.*

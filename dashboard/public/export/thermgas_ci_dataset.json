@@ -1052,7 +1052,7 @@
         "TracePoint 1000",
         "Haloguard IR"
       ],
-      "company_size": "Small private company; Thermal Gas Systems was founded in the late 1980s (company page). Staff and sales figures Not Publicly Available.",
+      "company_size": "Private company; Thermal Gas Systems was founded in the late 1980s (company page). Staff and sales figures Not Publicly Available, so its size relative to competitors is Unknown.",
       "us_presence": "U.S. headquarters and manufacturer; notable-installations list names organizations across North America (company claim, refrigerant applications).",
       "battery_experience": "Published DMC application note (2026) and battery webpage; no public battery-plant customer reference found.",
       "relationship": "Subject of analysis",
@@ -4598,7 +4598,153 @@
         "code": "NV",
         "note": "Tesla Sparks (largest single plant in list); NevadaNano HQ; Panasonic link to KS."
       }
-    ]
+    ],
+    "roadmap": {
+      "status_note": "Proposed by the student research team. Not approved. Owner entries are suggested roles, not named people or commitments.",
+      "decision": {
+        "question": "Should ThermGAS commit to a validation-first U.S. battery pilot program, starting with a 30-day evidence sprint before any pilot hardware or sales spend?",
+        "proposal": "30-day evidence sprint, then decide on a pilot (research team's proposal)",
+        "upside": "Cheapest way to fix the credibility gaps before spending on a site; keeps a clear Go / No-Go at Day 30.",
+        "downside": "Delays customer contact by about a month; depends on ThermGAS engineering availability.",
+        "short": "Approve a 30-day evidence step before any pilot or sales spend"
+      },
+      "phases": [
+        {
+          "id": "P1",
+          "days": "Days 0-30",
+          "name": "Fix the evidence",
+          "items": [
+            {
+              "task": "Resolve 0.5 vs 1 ppm; run DMC calibration and interferent tests; publish the spec; add DMC to the Master Gas List",
+              "owner_role": "Product / Applications Engineering lead",
+              "deliverable": "Test-conditioned DMC spec sheet",
+              "rec": "R1"
+            },
+            {
+              "task": "Write the hazardous-area position for classified rooms",
+              "owner_role": "Engineering lead + safety reviewer",
+              "deliverable": "One-page installation position",
+              "rec": "R3"
+            },
+            {
+              "task": "Request quotes: FALCO lamp and service, Riken filling monitors; get ThermGAS configuration price",
+              "owner_role": "Business Development lead",
+              "deliverable": "Quote file with sources",
+              "rec": "R4"
+            },
+            {
+              "task": "Re-verify status of candidate plants (HL-GA, Queen Creek, SK Commerce, Toyota NC, Panasonic KS) and UBE Louisiana start-up",
+              "owner_role": "Research analyst (student team)",
+              "deliverable": "Updated facility evidence in data/*.json",
+              "rec": "R6"
+            },
+            {
+              "task": "Schedule 5-8 EHS / process-engineer interviews",
+              "owner_role": "Business Development lead",
+              "deliverable": "Interview guide and schedule",
+              "rec": "R2"
+            }
+          ],
+          "success": [
+            "Spec sheet issued with stated test conditions",
+            "Hazardous-area position written",
+            "At least one competitor quote received",
+            "Interviews scheduled"
+          ],
+          "gate": {
+            "name": "Go / No-Go #1 (Day 30)",
+            "go": "Spec and hazardous-area position are complete AND interferent results do not contradict the selectivity claim.",
+            "no_go": "Lab results contradict the claim, or engineering cannot support the work. Stop and reposition before any customer pilot.",
+            "threshold_status": "Assumption"
+          }
+        },
+        {
+          "id": "P2",
+          "days": "Days 31-60",
+          "name": "Test the message and line up a site",
+          "items": [
+            {
+              "task": "Complete the interviews; test the 'concentration layer complements event detection' message",
+              "owner_role": "Business Development lead",
+              "deliverable": "Interview summary: who owns electrolyte-room monitoring, what is budgeted",
+              "rec": "R2"
+            },
+            {
+              "task": "Approach Georgia / Southeast plants with verified or planned production for a pilot",
+              "owner_role": "Business Development lead + executive sponsor",
+              "deliverable": "At least two candidate sites and named customer contacts",
+              "rec": "R5"
+            },
+            {
+              "task": "Draft the pilot protocol: readings, nuisance alarms, maintenance log, success criteria",
+              "owner_role": "Field / Applications engineer",
+              "deliverable": "Pilot protocol for customer sign-off",
+              "rec": "R5"
+            },
+            {
+              "task": "Verify competitor channels in TN, KY, MI, KS, NC",
+              "owner_role": "Research analyst (student team)",
+              "deliverable": "Updated state evidence",
+              "rec": "R6"
+            }
+          ],
+          "success": [
+            "Interview findings recorded, including who budgets",
+            "Customer contact identified at two candidate sites",
+            "Pilot protocol drafted"
+          ],
+          "gate": {
+            "name": "Go / No-Go #2 (Day 60)",
+            "go": "A site agrees in principle to the protocol AND interviews do not show the message is rejected.",
+            "no_go": "No site agrees or buyers reject the message. Pivot: revisit the target segment (for example the Louisiana DMC-producer segment) or the positioning.",
+            "threshold_status": "Assumption"
+          }
+        },
+        {
+          "id": "P3",
+          "days": "Days 61-90",
+          "name": "Start the pilot",
+          "items": [
+            {
+              "task": "Install the analyzer; record a baseline against the customer's existing detector",
+              "owner_role": "Field / Applications engineer",
+              "deliverable": "Installation record and baseline readings",
+              "rec": "R5"
+            },
+            {
+              "task": "Weekly log of readings, nuisance alarms and maintenance events",
+              "owner_role": "Field / Applications engineer",
+              "deliverable": "Pilot log",
+              "rec": "R5"
+            },
+            {
+              "task": "Build the lifecycle-cost comparison from real quotes",
+              "owner_role": "Business Development lead + finance",
+              "deliverable": "Documented comparison with sources",
+              "rec": "R4"
+            },
+            {
+              "task": "Prepare an early readout for management",
+              "owner_role": "Executive sponsor",
+              "deliverable": "Readout and decision on continuing",
+              "rec": "R5"
+            }
+          ],
+          "success": [
+            "Analyzer running at one site",
+            "Baseline and first weeks of logs recorded",
+            "Comparison built only from documented inputs"
+          ],
+          "gate": {
+            "name": "Go / No-Go #3 (Day 90)",
+            "go": "Pilot is operating without a safety or access objection AND the log shows usable data. Continue to the full 60-90 day readout.",
+            "no_go": "Site withdraws, a safety objection is raised, or data is unusable. Stop spending; document lessons.",
+            "threshold_status": "Assumption"
+          }
+        }
+      ],
+      "note_after_90": "A 60-90 day pilot started inside this plan would finish after Day 90. The full readout and any commercial decision fall outside this 90-day window."
+    }
   },
   "excluded": [
     {

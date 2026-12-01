@@ -7,6 +7,7 @@ import ThreatMatrix from '../ThreatMatrix';
 import Competitors from './Competitors';
 import Battlecard from './Battlecard';
 import Strategy from './Strategy';
+import { competitiveView } from '../route';
 import { RIVALS, RIVAL_ROWS, ACTIONS, rivalThreat, type Cell } from '../rivals';
 
 type View = 'who' | 'map' | 'compare' | 'list' | 'strategy';
@@ -39,7 +40,7 @@ function Who() {
               <p className="rv-is">{c.short.is}</p>
               <p className="rv-line rv-plus"><i aria-hidden>+</i><span><b>Strong:</b> {c.short.plus}</span></p>
               <p className="rv-line rv-minus"><i aria-hidden>–</i><span><b>Weak:</b> {c.short.minus}</span></p>
-              {c.short.win && <p className="rv-line rv-win"><i aria-hidden>→</i><span><b>How we win:</b> {c.short.win}</span></p>}
+              {c.short.win && <p className="rv-line rv-win"><i aria-hidden>→</i><span><b>Where ThermGAS can win:</b> {c.short.win}</span></p>}
               <div className="rv-foot"><a href={`#/competitive?v=compare&p=${c.product}`}>Compare with ThermGAS →</a><Src ids={c.short.s} /></div>
             </article>
           );
@@ -126,8 +127,7 @@ function Who() {
 }
 
 export default function Competitive({ params }: { params: URLSearchParams }) {
-  const v = (params.get('v') as View) || 'who';
-  const view = VIEWS.some(x => x.k === v) ? v : 'who';
+  const { view, unknown } = competitiveView(params.get('v'));
   return (
     <div className="stack">
       <PageHead kicker="1 · Competitive" title="Two companies compete head-on. A third competes for the same budget."
@@ -139,6 +139,7 @@ export default function Competitive({ params }: { params: URLSearchParams }) {
           </a>
         ))}
       </div>
+      {unknown && <div className="callout warn small" role="status">There is no view called “{unknown}”. Showing <b>Who competes</b> instead.</div>}
       {view === 'who' && <Who />}
       {view === 'map' && <CompetitorMap />}
       <div className="subpage">
