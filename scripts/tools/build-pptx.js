@@ -12,7 +12,8 @@ const root = path.join(__dirname, '..', '..');
 const pptxgen = require(path.join(root, 'dashboard', 'node_modules', 'pptxgenjs'));
 const deck = JSON.parse(fs.readFileSync(path.join(root, 'dashboard', 'src', 'present', 'notes.json'), 'utf8'));
 const shots = path.join(root, 'docs', 'presentation-preview', 'hd');
-const out = path.join(root, 'docs', 'ThermGAS_Presentation_12_slides.pptx');
+// Optional first argument: another output file, e.g. when the usual one is open in PowerPoint.
+const out = process.argv[2] ? path.resolve(process.argv[2]) : path.join(root, 'docs', 'ThermGAS_Presentation_12_slides.pptx');
 const clock = sec => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
 
 (async () => {

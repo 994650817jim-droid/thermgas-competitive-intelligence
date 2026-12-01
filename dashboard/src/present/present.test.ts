@@ -172,7 +172,7 @@ describe('deck content', () => {
   });
   it('gives competitors and pharma the weight the brief asks for', () => {
     expect(all.filter(s => s.speaker === 1).map(s => s.id)).toEqual(['cover', 'takeaway', 'landscape', 'rivals']);
-    expect(all.filter(s => s.speaker === 2).map(s => s.id)).toEqual(['jobs', 'map', 'pharma', 'four']);
+    expect(all.filter(s => s.speaker === 2).map(s => s.id)).toEqual(['jobs', 'map', 'pharma', 'privals']);
     expect(deck.speakers.map(s => s.section)).toEqual(['Competitors', 'Pharma and the U.S. market', 'Recommendations']);
   });
   it('has two scripts: about 7.5 minutes and about 5 minutes, split evenly', () => {
@@ -210,7 +210,6 @@ describe('deck content', () => {
     expect(say('map')).toContain(`${layerValue('pharma', 'GA')}`);
     expect(say('pharma')).toContain(`${q1.est_50plus}`); expect(say('pharma')).toContain(`${q1.size['<5']}`);
     expect(market.q3.national.text).toContain('$135.8B across 178 projects');
-    expect(say('four')).toContain('135.8'); expect(say('four')).toContain('178'); expect(say('four')).toContain(`${layerTotal('dc')}`);
     expect(market.q2.markets[0].rows).toHaveLength(4);
     expect((market.q2.markets[1].rows as any[]).filter(r => /mass production started|official production launch/i.test(r.status))).toHaveLength(2);
     expect(states.find(s => s.code === 'GA')!.battery_cell_plants).toBe(3); expect(say('where')).toContain('41');
@@ -258,6 +257,38 @@ describe('claims stay within the evidence', () => {
     const last = sources.map(s => s.access_date).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().pop()!;
     expect(last >= analysis.meta.as_of && last >= market.meta.as_of).toBe(true);
     sources.forEach(s => expect(s.url, s.id).toMatch(/^https?:\/\//));
+  });
+});
+
+describe('pharma rivals', () => {
+  const R = market.q1.rivals;
+  const say = () => { const s = deck.slides.find(x => x.id === 'privals')!; return `${s.title} ${s.say} ${s.express} ${s.key}`; };
+  it('is on the deck as slide 8, with its own click and hand-over', () => {
+    expect(deck.slides.findIndex(s => s.id === 'privals')).toBe(7);
+    expect(deck.slides[7].steps).toBe(R.groups.length - 1);
+  });
+  it('counts the vendors that were actually checked', () => {
+    expect(R.checked).toHaveLength(13);
+    expect(say()).toContain('thirteen');
+    expect(new Set(R.checked).size).toBe(R.checked.length);
+  });
+  it('cites a real source for every verified cell, and keeps "not found" apart from "none exist"', () => {
+    for (const g of R.groups) for (const p of g.players) for (const c of [p.pharma, p.customer, p.price]) {
+      c.sources.forEach((id: string) => expect(sourceById[id], `${p.id} ${id}`).toBeDefined());
+      if (c.status === 'Verified') expect(c.sources.length, `${p.id}: ${c.t}`).toBeGreaterThan(0);
+      if (/None found|Not found|Not confirmed/.test(c.t)) expect(c.status, `${p.id}: ${c.t}`).toBe('Unknown');
+    }
+    expect(R.method).toMatch(/not prove/);
+  });
+  it('matches the slide script to the research', () => {
+    const refr = R.groups.find((g: any) => g.id === 'refrigerant').players;
+    // No refrigerant rival's customer cell names a U.S. site; the one named case (GSK) is in the UK.
+    expect(refr.filter((p: any) => !p.us && /\bU\.S\.|United States|America/.test(p.customer.t))).toHaveLength(0);
+    expect(refr.find((p: any) => p.id === 'msa').customer.t).toMatch(/GSK.*UK/);
+    expect(say()).toMatch(/GSK, at a site in the UK/);
+    expect(R.rule.t).toMatch(/1,500 lb/); expect(R.rule.t).toMatch(/January 1, 2027/); expect(R.rule.t).toMatch(/comfort cooling is not covered/);
+    expect(say()).toMatch(/January 2027/);
+    expect(R.rule.sources).toEqual(expect.arrayContaining(['S238', 'S239']));
   });
 });
 

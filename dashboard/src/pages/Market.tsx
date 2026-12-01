@@ -294,8 +294,36 @@ function PharmaView() {
           <div className="meta" style={{ marginTop: 8 }}><Src ids={['M03']} /></div>
         </Card>
       </div>
+      <PharmaRivalsCard />
       <Card title="Limits of this data"><ul className="plain">{q1.limitations.map((l: string) => <li key={l}>{l}</li>)}</ul></Card>
     </div>
+  );
+}
+
+/** Who competes for gas monitoring in pharma plants: research of 2026-12-01, from market.q1.rivals. */
+function PharmaRivalsCard() {
+  const R = market.q1.rivals;
+  if (!R) return null;
+  const cell = (c: any) => <>{c.t} {c.sources.length > 0 && <Src ids={c.sources} />}{c.status !== 'Verified' && <> <Badge status={c.status} /></>}</>;
+  return (
+    <Card title="Who competes in pharma plants" sub={R.short}>
+      {R.groups.map((g: any) => (
+        <div key={g.id} style={{ marginBottom: 14 }}>
+          <h4 style={{ margin: '4px 0 2px' }}>{g.label}</h4>
+          <p className="small muted" style={{ margin: '0 0 8px' }}>{g.note}</p>
+          <div className="table-wrap"><table className="t">
+            <thead><tr><th>Vendor</th><th>Monitors</th><th>Says pharma on its site</th><th>Named pharma customer</th><th>Price</th></tr></thead>
+            <tbody>{g.players.map((p: any) => (
+              <tr key={p.id} className={p.us ? 'row-adopted' : ''}><td><b>{p.name}</b></td><td>{p.monitors}</td><td>{cell(p.pharma)}</td><td>{cell(p.customer)}</td><td>{cell(p.price)}</td></tr>
+            ))}</tbody>
+          </table></div>
+          <p className="small" style={{ margin: '6px 0 0' }}>{g.others.t} <Src ids={g.others.sources} /></p>
+        </div>
+      ))}
+      <div className="callout warn small"><b>Rule to watch.</b> {R.rule.t} {R.rule.caveat} <Src ids={[...R.rule.sources, ...R.rule.caveat_sources]} /></div>
+      <p className="small" style={{ margin: '10px 0 0' }}><b>Opening to test.</b> {R.opening.t} <Badge status={R.opening.status} /> <Src ids={R.opening.sources} /></p>
+      <p className="small muted" style={{ margin: '6px 0 0' }}>{R.method} Not verified: {R.not_verified.join(' ')}</p>
+    </Card>
   );
 }
 

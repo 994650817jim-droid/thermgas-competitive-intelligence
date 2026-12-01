@@ -2,12 +2,12 @@
 
 *Generated from `dashboard/src/present/notes.json` by `scripts/tools/build-script.js`. Edit the notes there, then run `npm run data`.*
 
-Twelve slides, three speakers, four slides each. Open the slides at `#/present`. The research behind them has 95 dated sources.
+Twelve slides, three speakers, four slides each. Open the slides at `#/present`. The research behind them has 118 dated sources.
 
 | Version | Length | Spoken words | When to use |
 |---|---|---|---|
-| Executive version | 7:30 | 1025 | The full talk, with the map and matrix clicks |
-| Express version | 5:00 | 632 | A short slot. Press the down arrow to skip a slide's clicks |
+| Executive version | 7:30 | 1033 | The full talk, with the map and matrix clicks |
+| Express version | 5:00 | 640 | A short slot. Press the down arrow to skip a slide's clicks |
 
 | Speaker | Slides | Section | Executive | Express |
 |---|---|---|---|---|
@@ -66,14 +66,14 @@ So what do we actually know about each rival? We separate three levels of eviden
 
 *30 seconds, ends by 3:00, 1 click on this slide.*
 
-Thank you. Before the market numbers, one clarification. ThermGAS serves two different monitoring jobs. On the left, battery plants and DMC: the new application you just heard about. On the right, the established business: refrigerant and specialty-gas monitoring in pharma plants, data centers and chip fabs. The rivals there are a different set, for example MSA, and we did not analyse them in depth. The market work that follows is about this right-hand side.
+Thank you. Before the market numbers, one clarification. ThermGAS serves two different monitoring jobs. On the left, battery plants and DMC: the new application you just heard about. On the right, the established business: refrigerant and specialty-gas monitoring in pharma plants, data centers and chip fabs. The rivals there are a different set, and we come back to them on slide eight. The market work that follows is about this right-hand side.
 
 > **Clicks:** Click once when you say: on the right.
-> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business. Its rivals were not analysed in depth.
+> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business. Its pharma rivals are on slide 8.
 
 ### 06. Pharma plants concentrate in California and four East Coast states
 
-*35 seconds, ends by 3:35, 2 clicks on this slide.*
+*33 seconds, ends by 3:33, 2 clicks on this slide.*
 
 We looked hardest at pharmaceutical plants. Why pharma? Finished-dose and biological plants depend on cold storage, cleanrooms and chilled water, which means chiller plants and refrigerant to monitor. That link is our reasoning. The count is from the U.S. Census. California has the most plants, 286. New Jersey, Florida, Massachusetts and New York follow, each above one hundred. Georgia, the home state, has 41. The same map switches to data centers, battery plants and chip fabs.
 
@@ -82,21 +82,21 @@ We looked hardest at pharmaceutical plants. Why pharma? Finished-dose and biolog
 
 ### 07. 665 larger plants make a first outreach list, not a market size
 
-*50 seconds, ends by 4:25, 1 click on this slide.*
+*47 seconds, ends by 4:20, 1 click on this slide.*
 
 How many of those plants matter? The Census counts 1,877 plants in the two industry codes we chose: pharmaceutical preparations and biological products. But most are small. Almost five hundred have fewer than five employees. We draw the line at fifty employees. That leaves 665 plants. We treat size as a proxy: a larger plant is more likely to run its own chiller plant. That is our assumption, not a measured fact. From there, the trail stops. We found no public data on which plants have refrigerant systems that need monitoring, or who budgets for it. So 665 is a first outreach list. It is not a market size.
 
 > **Clicks:** Click once when you say: we draw the line at fifty.
 > **Key facts:** 1,877 plants in codes 325412 and 325414. 492 have fewer than 5 staff. 665 have 50 or more.
 
-### 08. Pharma is one of four growth markets, each with a different signal
+### 08. No refrigerant rival we checked names a U.S. pharma customer
 
-*35 seconds, ends by 5:00, no clicks.*
+*40 seconds, ends by 5:00, 1 click on this slide.*
 
-Pharma is one of four growth markets, and each has a different signal. Pharma: 1,877 plants. Data centers: 135.8 billion dollars of construction started this year, in 178 projects. That is a different count from the 543 projects on our map, which come from a tracker of everything announced, planned or under construction. Chip fabs: four mega-projects. Batteries: two plants confirmed in production. Different units, so we do not add them up or rank them. Over to my teammate for what to do about it.
+Who competes for pharma plants? We checked thirteen vendors' own websites. In refrigerant monitoring, the job ThermGAS does, none of those sites names a U.S. pharmaceutical customer. MSA shows one pharma case, GSK, at a site in the UK. Only CTI and Toxalert even list pharma as an industry. Specialists in other gases look different: PureAire lists pharma clients for oxygen monitoring, and Draeger has a pharma page. One rule may matter: from January 2027, EPA requires automatic leak detection on large existing refrigeration systems. Over to my teammate for what to do about it.
 
-> **Clicks:** No click. Point down the left column.
-> **Key facts:** 1,877 plants. $135.8B in 178 projects started in 2026. 543 projects on the map is a different, wider count. 4 mega-projects. 2 plants in production.
+> **Clicks:** Starts on refrigerant rivals. Click once for the other gases. In the express version press the down arrow.
+> **Key facts:** 13 vendors checked. MSA: GSK case, UK site. CTI: $1,691 to $2,041 per sensor. PureAire: from $2,255. EPA rule: 1,500 lb or more, existing systems by January 1, 2027.
 > **Hand over:** "Over to my teammate for what to do about it."
 
 ## Speaker 3: Recommendations
@@ -186,10 +186,10 @@ What do we actually know about each rival? Three levels. What the vendor says: a
 
 *20 seconds, ends by 2:00, 1 click on this slide.*
 
-Thank you. One clarification. ThermGAS serves two jobs. Battery DMC, the new application you just heard about. And the established business: refrigerant and specialty-gas monitoring in pharma plants, data centers and chip fabs. Different rivals, not analysed in depth. The market work is about this second job.
+Thank you. One clarification. ThermGAS serves two jobs. Battery DMC, the new application you just heard about. And the established business: refrigerant and specialty-gas monitoring in pharma plants, data centers and chip fabs. Different rivals, which we cover on slide eight. The market work is about this second job.
 
 > **Clicks:** Click once when you say: on the right.
-> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business. Its rivals were not analysed in depth.
+> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business. Its pharma rivals are on slide 8.
 
 ### 06. Pharma plants concentrate in California and four East Coast states
 
@@ -209,14 +209,14 @@ How many of those plants matter? The Census counts 1,877 plants in our two indus
 > **Clicks:** Click once when you say: we draw the line at fifty.
 > **Key facts:** 1,877 plants in codes 325412 and 325414. 492 have fewer than 5 staff. 665 have 50 or more.
 
-### 08. Pharma is one of four growth markets, each with a different signal
+### 08. No refrigerant rival we checked names a U.S. pharma customer
 
-*22 seconds, ends by 3:20, no clicks.*
+*22 seconds, ends by 3:20, 1 click on this slide.*
 
-Pharma is one of four growth markets, each with a different signal: plant counts for pharma, construction dollars for data centers, four mega-projects for chips, two producing plants for batteries. Different units, so we do not rank them. Over to my teammate for what to do about it.
+Who competes for pharma plants? Among the refrigerant-monitor vendors we checked, none names a U.S. pharmaceutical customer on its site. Oxygen and safety specialists, PureAire and Draeger, do target pharma. And from January 2027, EPA requires automatic leak detection on large existing refrigeration systems. Over to my teammate for what to do about it.
 
-> **Clicks:** No click. Point down the left column.
-> **Key facts:** 1,877 plants. $135.8B in 178 projects started in 2026. 543 projects on the map is a different, wider count. 4 mega-projects. 2 plants in production.
+> **Clicks:** Starts on refrigerant rivals. Click once for the other gases. In the express version press the down arrow.
+> **Key facts:** 13 vendors checked. MSA: GSK case, UK site. CTI: $1,691 to $2,041 per sensor. PureAire: from $2,255. EPA rule: 1,500 lb or more, existing systems by January 1, 2027.
 > **Hand over:** "Over to my teammate for what to do about it."
 
 ## Speaker 3: Recommendations
@@ -264,7 +264,7 @@ To close: we ask you to consider one step. Approve the thirty-day evidence sprin
 Press Q for the questions slide. Its links open the live dashboard, and "Back to presentation" returns to the slide.
 
 - **How did you pick the pharma industry codes?** From the official Census definitions: 325412 covers finished dosage forms and 325414 covers vaccines and blood fractions. The choice is our reasoning, labeled Inferred.
-- **Who are the rivals in pharma?** A different set from the battery rivals, for example MSA in refrigerant monitoring. We did not analyse them in depth; that is a gap in this research.
+- **Does any rival have a U.S. pharma customer?** None of the thirteen vendor sites we read names one for refrigerant monitoring. MSA shows GSK, at a UK site. PureAire lists pharma clients for oxygen monitors. Not found on a website is not proof there are none.
 - **Why 543 data center projects on the map but 178 in the text?** 543 is every project in a public tracker: announced, planned and under construction. 178 is a separate count of projects that started construction from January to September 2026.
 - **Why no price comparison, market share or market size?** ThermGAS prices are not public and no market share is published. We chose not to estimate them.
 

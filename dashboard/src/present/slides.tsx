@@ -320,7 +320,7 @@ function SceneCooling() {
 function Jobs({ step, print }: SlideProps) {
   const s = print ? 1 : step;
   return (
-    <Frame id="jobs" print={print} src={['S02', 'M19', 'M18', 'S100']} foot="The competitor analysis covers the battery job. The market analysis covers the established business.">
+    <Frame id="jobs" print={print} src={['S02', 'M19', 'M18', 'S100']} foot="Slides 3 and 4 cover the battery rivals. Slide 8 covers the rivals in pharma plants.">
       <div className="jb-grid">
         <section className="jb jb-a">
           <div className="jb-tag">New application</div>
@@ -340,7 +340,7 @@ function Jobs({ step, print }: SlideProps) {
           <dl>
             <dt>Measures</dt><dd>Refrigerant and specialty-gas leaks in cooling plants and process areas</dd>
             <dt>ThermGAS today</dt><dd>Its core line of refrigerant and specialty-gas monitors</dd>
-            <dt>Rivals</dt><dd>A different set, for example <b>MSA</b>. Not analysed in depth here.</dd>
+            <dt>Rivals</dt><dd>A different set: <b>MSA</b>, <b>Honeywell</b>, <b>CTI</b> and others. See slide 8.</dd>
           </dl>
         </section>
       </div>
@@ -411,39 +411,42 @@ function Pharma({ step, print }: SlideProps) {
   );
 }
 
-/* ------------------------------------------------------------------ 08. Four growth markets */
-const nat = /\$([\d.]+)B across (\d+) projects/.exec(market.q3.national.text);
-const producing = (market.q2.markets[1].rows as any[]).filter(r => /mass production started|official production launch/i.test(r.status));
-const Icon = ({ k }: { k: string }) => (
-  <svg viewBox="0 0 64 64" className="fm-ico" aria-hidden>
-    {k === 'dc' && <>{[0, 1, 2].map(i => <rect key={i} x="10" y={10 + i * 16} width="44" height="12" rx="2" />)}{[0, 1, 2].map(i => <circle key={i} cx="18" cy={16 + i * 16} r="1.6" />)}</>}
-    {k === 'pharma' && <><path d="M24,8 h16 v14 l12,26 a6,6 0 0 1 -6,8 h-28 a6,6 0 0 1 -6,-8 l12,-26 z" /><path d="M18,40 h28" /></>}
-    {k === 'fab' && <><rect x="16" y="16" width="32" height="32" rx="3" /><rect x="24" y="24" width="16" height="16" />{[0, 1, 2].map(i => <path key={i} d={`M${22 + i * 10},8 v8 M${22 + i * 10},48 v8 M8,${22 + i * 10} h8 M48,${22 + i * 10} h8`} />)}</>}
-    {k === 'battery' && <><rect x="8" y="20" width="44" height="26" rx="4" /><path d="M52,28 h5 v10 h-5 M24,26 l-6,8 h10 l-6,8" /></>}
-  </svg>
+/* ------------------------------------------------------------------ 08. Who competes in pharma */
+type Claim = { t: string; status: string; sources: string[] };
+type Player = { id: string; name: string; us?: boolean; monitors: string; pharma: Claim; customer: Claim; price: Claim };
+export const PHARMA_RIVALS: { checked: string[]; method: string; groups: { id: string; label: string; note: string; note_short: string; players: Player[]; others: Claim }[]; rule: Claim & { short: string; caveat: string; caveat_sources: string[] }; opening: Claim } = market.q1.rivals;
+const rowSources = (p: Player) => [...new Set([...p.pharma.sources, ...p.customer.sources, ...p.price.sources])];
+const PrCell = ({ c, cls = '' }: { c: Claim; cls?: string }) => (
+  <span className={`pr-c ${cls} ${c.status === 'Unknown' ? 'na' : ''}`}>{c.status === 'Vendor claim' && <Ev k="Vendor claim">Claim</Ev>}{c.t}</span>
 );
-function FourMarkets({ print }: SlideProps) {
-  const cols: { k: string; name: string; why: string; v: string; unit: string; limit: string }[] = [
-    { k: 'pharma', name: 'Pharma plants', why: 'Cold storage and cleanrooms run chiller plants', v: fmt(q1.est), unit: `plants in two Census industry codes. ${fmt(q1.est_50plus)} have 50+ staff.`,
-      limit: 'A count of plants, not of plants that need monitoring.' },
-    { k: 'dc', name: 'Data centers', why: 'Chillers and precision cooling hold refrigerant', v: `$${nat?.[1]}B`, unit: `of construction started, Jan to Sep 2026, in ${nat?.[2]} projects.`,
-      limit: `Not the ${fmt(layerTotal('dc'))} on the map: that is every tracked project, announced, planned or under construction.` },
-    { k: 'fab', name: 'Chip fabs', why: 'Process gases and large chiller plants', v: String(market.q2.markets[0].rows.length), unit: 'CHIPS Act mega-projects tracked.',
-      limit: 'Several fabs slipped. One plant status is not confirmed.' },
-    { k: 'battery', name: 'Battery plants', why: 'DMC solvent vapor in electrolyte rooms', v: String(producing.length), unit: `plants confirmed in production: ${producing.map(r => stateByCode[r.state]?.name ?? r.state).join(' and ')}.`,
-      limit: 'Cancellations and delays. Two plant statuses not confirmed.' },
-  ];
+function PharmaRivals({ step, setStep, print }: SlideProps) {
+  const s = print ? 1 : step;
+  const R = PHARMA_RIVALS;
+  const all = [...new Set(R.groups.flatMap(g => g.players.flatMap(rowSources)).concat(R.rule.sources))];
   return (
-    <Frame id="four" print={print} src={['M02', 'M03', 'M30', 'M31', 'M14', 'S143', 'M21']} foot="Four different units. They cannot be added up or read across as market size.">
-      <div className="fm-grid">
-        <div className="fm-head"><span /><span>Activity signal</span><span>Limit of the data</span></div>
-        {cols.map((c, i) => (
-          <div key={c.k} className={`fm-row sl-in ${i === 0 ? 'fm-lead' : ''}`} style={D(80 + i * 110)}>
-            <div className="fm-name"><Icon k={c.k} /><div><h3>{c.name}</h3><p>{c.why}</p></div></div>
-            <div className="fm-sig"><b>{c.v}</b><span>{c.unit}</span></div>
-            <div className="fm-lim"><p>{c.limit}</p></div>
-          </div>
+    <Frame id="privals" print={print} src={all} foot={`${R.checked.length} vendors' own pages, read on ${market.q1.rivals.as_of}. “None found” means not on those pages; it is not proof there are none.`}>
+      <div className="pr">
+        <div className="pr-row pr-head"><span /><span>Monitors</span><span>Says pharma on its site</span><span>Named pharma customer</span><span>Price</span><span /></div>
+        {R.groups.map((g, gi) => (
+          <section key={g.id} className={`pr-group ${gi <= s ? 'on' : 'off'}`} onClick={e => { if (gi > s) { e.stopPropagation(); setStep(gi); } }}>
+            <div className="pr-glabel"><b>{g.label}</b><span>{g.note_short}</span></div>
+            {g.players.map(p => (
+              <div key={p.id} className={`pr-row ${p.us ? 'us' : ''}`}>
+                <b className="pr-name">{p.name}</b>
+                <span className="pr-c mut">{p.monitors}</span>
+                <PrCell c={p.pharma} cls={/^Yes/.test(p.pharma.t) ? 'yes' : ''} />
+                <PrCell c={p.customer} cls="key" />
+                <PrCell c={p.price} />
+                <span className="pr-src">{rowSources(p).length > 0 && <Src ids={rowSources(p)} />}</span>
+              </div>
+            ))}
+          </section>
         ))}
+        <div className="pr-rule">
+          <span className="pr-rule-k">EPA rule to watch</span>
+          <p>{R.rule.short} <em>Coverage is site by site.</em></p>
+          <Ev k="Verified" />
+        </div>
       </div>
     </Frame>
   );
@@ -616,7 +619,7 @@ function Appendix({ open, print }: SlideProps) {
 
 export const BODY: Record<string, (p: SlideProps) => JSX.Element> = {
   cover: Cover, takeaway: Takeaway, landscape: Landscape, rivals: Rivals, jobs: Jobs, map: UsMap,
-  pharma: Pharma, four: FourMarkets, gaps: Gaps, where: Where, roadmap: Roadmap, decision: Decision, appendix: Appendix,
+  pharma: Pharma, privals: PharmaRivals, gaps: Gaps, where: Where, roadmap: Roadmap, decision: Decision, appendix: Appendix,
 };
 /** Slide ids in order, with the Q&A appendix last. `STEPS[i]` is the number of extra clicks on slide i. */
 export const IDS = [...SLIDES.map(s => s.id), deck.appendix.id];
