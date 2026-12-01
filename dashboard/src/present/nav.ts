@@ -1,8 +1,10 @@
 /** Pure presentation logic: no React, no DOM. Everything here is unit-tested. */
 
 export interface Pos { i: number; step: number }
-export type View = 'audience' | 'presenter' | 'print';
-export type Action = 'next' | 'prev' | 'nextSlide' | 'prevSlide' | 'first' | 'last' | 'overview' | 'fullscreen' | 'notes' | 'appendix' | 'exit';
+export type View = 'audience' | 'presenter' | 'print' | 'lab';
+/** Two scripts for the same slides: the full executive talk and a shorter express run. */
+export type Mode = 'exec' | 'express';
+export type Action = 'next' | 'prev' | 'nextSlide' | 'prevSlide' | 'first' | 'last' | 'overview' | 'fullscreen' | 'notes' | 'appendix' | 'reset' | 'exit';
 
 /** Design size of every slide. The stage is scaled to fit, so nothing reflows between screens. */
 export const STAGE_W = 1600;
@@ -14,7 +16,7 @@ const KEYS: Record<string, Action> = {
   ArrowLeft: 'prev', PageUp: 'prev', Backspace: 'prev',
   ArrowDown: 'nextSlide', ArrowUp: 'prevSlide',
   Home: 'first', End: 'last',
-  o: 'overview', O: 'overview', f: 'fullscreen', F: 'fullscreen', n: 'notes', N: 'notes', q: 'appendix', Q: 'appendix',
+  o: 'overview', O: 'overview', f: 'fullscreen', F: 'fullscreen', n: 'notes', N: 'notes', q: 'appendix', Q: 'appendix', r: 'reset', R: 'reset',
   Escape: 'exit',
 };
 export const keyToAction = (key: string): Action | null => KEYS[key] ?? null;
@@ -34,17 +36,22 @@ export function advance(p: Pos, steps: number[], a: Action): Pos {
     case 'prevSlide': return p.i > 0 ? { i: p.i - 1, step: 0 } : p;
     case 'first': return { i: 0, step: 0 };
     case 'last': return { i: last, step: 0 };
+    case 'reset': return { i: p.i, step: 0 };
     default: return p;
   }
 }
 
 /** #/present?n=3&s=1&view=presenter (n is 1-based, as people say it). */
-export function parsePresent(params: URLSearchParams, steps: number[]): { pos: Pos; view: View } {
-  const view: View = params.get('print') ? 'print' : params.get('view') === 'presenter' ? 'presenter' : 'audience';
-  return { pos: clampPos({ i: (Number(params.get('n')) || 1) - 1, step: Number(params.get('s')) || 0 }, steps), view };
+export function parsePresent(params: URLSearchParams, steps: number[]): { pos: Pos; view: View; mode: Mode } {
+  const view: View = params.get('print') ? 'print' : params.get('lab') ? 'lab' : params.get('view') === 'presenter' ? 'presenter' : 'audience';
+  const mode: Mode = params.get('m') === 'express' ? 'express' : 'exec';
+  return { pos: clampPos({ i: (Number(params.get('n')) || 1) - 1, step: Number(params.get('s')) || 0 }, steps), view, mode };
 }
-export const presentHash = (p: Pos, view: View = 'audience') =>
-  `#/present?n=${p.i + 1}${p.step ? `&s=${p.step}` : ''}${view === 'presenter' ? '&view=presenter' : view === 'print' ? '&print=1' : ''}`;
+export const presentHash = (p: Pos, view: View = 'audience', mode: Mode = 'exec') =>
+  `#/present?n=${p.i + 1}${p.step ? `&s=${p.step}` : ''}${mode === 'express' ? '&m=express' : ''}${view === 'presenter' ? '&view=presenter' : view === 'print' ? '&print=1' : view === 'lab' ? '&lab=1' : ''}`;
+
+/** Pacing against the plan, as in a speaker view: ahead (can slow down), on track, or behind (speed up). */
+export const pace = (elapsed: number, planned: number, slack = 10): 'ahead' | 'ok' | 'behind' => (elapsed > planned + slack ? 'behind' : elapsed < planned - 2 * slack ? 'ahead' : 'ok');
 
 /** Largest scale at which the 16:9 stage fits the window above the control bar. */
 export const fitScale = (vw: number, vh: number, bar = BAR_H) => Math.max(0.1, Math.min(vw / STAGE_W, (vh - bar) / STAGE_H));

@@ -35,6 +35,7 @@ npm run dev
 | **Home** | The two headline findings, readable in 10 seconds |
 | **Competitive** (starts with a 4-keyword summary) | Four views: *Who competes* (threat matrix), *Compare products* (ThermGAS vs up to 3, plus battlecards), *All companies* (profiles, sources), *What to do* (SWOT, positioning, recommendations) |
 | **Market** (starts with a 4-keyword summary) | One interactive U.S. map with five layers (data centers, pharma plants, battery plants, semiconductor fabs, competitors). **Click a state to open its state view**: a county map showing where the market is (shaded counties, labeled hot spots, battery plants and fabs as markers), a ranked list of counties, a county detail card, and all tables with sources. Three report views: *Pharma (Q1)* NAICS and establishment counts, *Fabs & batteries (Q2)* named projects, *Data centers (Q3)* six states compared |
+| **Presentation** (`#/present`) | A 12-slide interactive deck for three speakers (four slides each) on a fixed 16:9 stage: click steps, competitive matrix, U.S. map with layers and state close-ups, funnel, 90-day plan, presenter view in a second window, two scripts (5 and 7.5 minutes), PDF copy (`#/present?print=1`). The three visual directions that were explored are at `#/present?lab=1`. Script: `docs/Presentation_Script.md`. |
 | **Sources & Method** | 90-source register, raw tables, CSV/JSON export, methodology, data gaps |
 
 Old links (#/overview, #/map, #/battlecard, #/strategy, #/competitors) still work and redirect to the new pages.
