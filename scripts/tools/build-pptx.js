@@ -2,9 +2,10 @@
 // live deck, so it looks identical), with both speaker scripts in the notes.
 // The pictures are not editable text. The web deck at #/present stays the master.
 //
-// Usage (from dashboard/, with the dev or preview server running):
-//   bash ../scripts/tools/shoot.sh http://localhost:5173/ docs/presentation-preview/hd 1920 1080 "&clean=1"   (run from the repo root)
-//   node ../scripts/tools/build-pptx.js
+// Usage, from the repo root, with the dev or preview server running:
+//   bash scripts/tools/shoot.sh http://localhost:5173/ docs/presentation-preview/hd 1920 1080 "&clean=1"
+//   node scripts/tools/build-pptx.js
+// The second command works from any folder; the first writes its pictures relative to where it is run.
 const fs = require('fs');
 const path = require('path');
 const root = path.join(__dirname, '..', '..');
