@@ -229,12 +229,14 @@ export default function Present({ params }: { params: URLSearchParams }) {
     );
   }
 
-  const scale = fitScale(size.w, size.h);
+  // ?clean=1 shows the slide alone, with no control bar: used to capture images for the PowerPoint copy.
+  const clean = params.get('clean') === '1';
+  const scale = fitScale(size.w, size.h, clean ? 0 : BAR_H);
   return (
     <div className="pz" role="region" aria-label="Presentation">
-      <div className="pz-main"><Stage key={pos.i} i={pos.i} step={pos.step} scale={scale} setStep={setStep} open={open} act={act} onAdvance={() => act('next')} /></div>
+      <div className="pz-main"><Stage key={pos.i} i={pos.i} step={pos.step} scale={scale} setStep={setStep} open={open} act={act} print={clean} onAdvance={() => act('next')} /></div>
       {notes && <div className="pz-notes" role="note"><b>{sp?.label ?? 'Q&A'} · {M.label}</b>{say}</div>}
-      {bar}{over}
+      {!clean && bar}{over}
     </div>
   );
 }
