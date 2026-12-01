@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "data": "node ../scripts/build-data.js && node ../scripts/tools/build-xlsx.js && node ../scripts/tools/build-script.js && node scripts/build-map.mjs",
+    "data": "node ../scripts/build-data.js && node ../scripts/tools/build-xlsx.js && node ../scripts/tools/build-script.js && node ../scripts/tools/build-sources.js && node scripts/build-map.mjs",
     "dev": "vite --port 5173",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --port 4173",

@@ -33,6 +33,12 @@ console.log(`pages: ${pages} | page box: ${box}`);
 console.log(`link annotations: ${uris.length} | distinct links: ${distinct.length}`);
 console.log(`links that are sources in the database: ${matched.length}`);
 console.log(`other links: ${other.length ? other.join(', ') : 'none'}`);
-const ok = pages === 12 && matched.length > 0 && other.every(u => u.includes('thermgas-competitive-intelligence'));
+// Second argument "sources": the file is the source list, so every source must appear as a link.
+const listMode = process.argv[3] === 'sources';
+const missing = sources.filter(s => !distinct.includes(s.url)).map(s => s.id);
+if (listMode) console.log(`sources with a clickable link: ${sources.length - missing.length} of ${sources.length}${missing.length ? ` | missing: ${missing.join(', ')}` : ''}`);
+const ok = listMode
+  ? missing.length === 0 && other.length === 0
+  : pages === 12 && matched.length > 0 && other.every(u => u.includes('thermgas-competitive-intelligence'));
 console.log(ok ? 'PASS' : 'FAIL');
 process.exit(ok ? 0 : 1);
