@@ -71,6 +71,7 @@ export default function Home() {
         <div className="cta-row">
           <a className="btn-cta" href="#/competitive">See who competes</a>
           <a className="btn-cta outline" href="#/market">Explore the market map</a>
+          <a className="btn-cta dark" href="#/present">Start Presentation ▶</a>
           <a className="btn-link" href={XLSX_URL} download>Download the data (Excel) ↓</a>
         </div>
       </section>
@@ -81,7 +82,7 @@ export default function Home() {
             <span className="feature-tag">1 · Competitive</span>
             <span className="feature-go">See who competes →</span>
           </div>
-          <h2>Two verified direct competitors. <span>No one has a public U.S. battery-plant reference.</span></h2>
+          <h2>Two verified direct competitors. <span>We found no vendor with a public U.S. battery-plant reference.</span></h2>
           <div className="chips">
             {direct.map(d => <span key={d.id} className="chip chip-direct"><i />{d.name.replace(/ \(.*\)/, '')}</span>)}
             <span className="chip chip-indirect"><i />Honeywell · event detection</span>

@@ -14,7 +14,7 @@
       "TracePoint 1000",
       "Haloguard IR"
     ],
-    "company_size": "Not Publicly Available",
+    "company_size": "Private company; Thermal Gas Systems was founded in the late 1980s (company page). Staff and sales figures Not Publicly Available, so its size relative to competitors is Unknown.",
     "us_presence": "U.S. headquarters and manufacturer; notable-installations list names organizations across North America (company claim, refrigerant applications).",
     "battery_experience": "Published DMC application note (2026) and battery webpage; no public battery-plant customer reference found.",
     "relationship": "Subject of analysis",
@@ -27,7 +27,8 @@
       "S04",
       "S05",
       "S06",
-      "S07"
+      "S07",
+      "S217"
     ]
   },
   {
@@ -45,7 +46,7 @@
       "FALCO 2 11.7 eV",
       "TVOC 2"
     ],
-    "company_size": "Not Publicly Available",
+    "company_size": "Private UK company; Hive Technologies Group Limited holds 75% or more (Companies House). Staff and turnover not confirmed: the filed 2025 accounts were not read.",
     "us_presence": "ION Science Inc. office (4153 Bluebonnet Dr, Stafford, TX 77477). Official Where-to-Buy page tags U.S. distributors in CT, IL, FL, UT, NJ, GA, TX, CA, LA, MA (company-to-state pairing not machine-readable; to be confirmed).",
     "battery_experience": "FALCO 2 11.7 lists 'Li-ion Battery Manufacturing and Storage' among typical applications; publishes DMC response factors (11.7 eV RF 1.50; 10.6 eV RF 60).",
     "relationship": "Closest direct competitor: fixed DMC-capable VOC monitor explicitly marketed to Li-ion battery manufacturing.",
@@ -57,7 +58,8 @@
       "S22",
       "S23",
       "S24",
-      "S25"
+      "S25",
+      "S214"
     ]
   },
   {
@@ -77,7 +79,7 @@
       "SD-1GP / SD-1GH (diffusion)",
       "GADMS Lite remote monitoring"
     ],
-    "company_size": "Not Publicly Available",
+    "company_size": "Listed in Tokyo (7734). Net sales 55.21 billion yen for the year ended March 2026; 1,465 consolidated employees (company page).",
     "us_presence": "RKI Instruments office in Union City, CA (verified on RKI site). PK Safety (CA) is RKI's #1 distributor and factory-authorized service center (verified); AFC International (DeMotte, IN) is a large RKI distributor (Inferred, search excerpt). Full U.S. distributor list not published.",
     "battery_experience": "Official Riken Keiki battery page: electrolyte-filling monitors for DMC/EMC/DEC; >10,000 detectors operating at Li-ion production sites worldwide; 20+ years in Li-ion; case study of a ppm-level range customised for an electrolyte-filling customer. Also NMP duct monitors (SD-2500/2600), testing (GD-70D) and separator (FI-900).",
     "relationship": "Direct competitor with the broadest battery-process portfolio (drying, filling, testing, separator). DMC-specific detection limits not published.",
@@ -88,7 +90,8 @@
       "S51",
       "S52",
       "S53",
-      "S54"
+      "S54",
+      "S213"
     ]
   },
   {
@@ -106,7 +109,7 @@
       "Li-ion Tamer (Gen2+/Gen3) off-gas sensors",
       "RAEGuard 2 PID"
     ],
-    "company_size": "Not collected (large public company; figures not used in this analysis)",
+    "company_size": "Net sales $37,442 million and approximately 101,000 employees for fiscal 2025 (10-K, read on a mirror), before the Honeywell Aerospace spin-off completed on 2026-06-29. Li-ion Tamer stays with the remaining company. Post-spin figures not collected.",
     "us_presence": "Products sold in U.S. via Honeywell Building Automation and resellers (e.g., Instrumart list price). Li-ion Tamer Gen2+ holds a California State Fire Marshal listing (Jan 2025).",
     "battery_experience": "Li-ion Tamer acquired from Nexceris (July 2025); detects electrolyte solvent vapor off-gas events in battery racks/ESS; UL 2075 recognition for electrolyte solvent vapor (DEC, DMC, EMC) reported. Honeywell markets an integrated \"Gigafactory Fire Solution\" built around Li-ion Tamer Gen 3 + VESDA for battery production plants (S38, S43). Public U.S. reference: Alamitos Energy Center BESS, Long Beach CA (S39).",
     "relationship": "Event detection (cell venting) rather than DMC concentration monitoring; strong brand and fire-system channel.",
@@ -124,7 +127,9 @@
       "S38",
       "S39",
       "S43",
-      "S44"
+      "S44",
+      "S215",
+      "S216"
     ]
   },
   {

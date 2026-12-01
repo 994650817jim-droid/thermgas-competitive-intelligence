@@ -576,6 +576,258 @@
     "type": "News"
   },
   {
+    "id": "S213",
+    "publisher": "Riken Keiki Co., Ltd.",
+    "title": "Company overview (net sales 55.21 billion yen for the year ended March 2026; 1,465 consolidated employees; established 1939; head office Tokyo)",
+    "url": "https://www.rikenkeiki.co.jp/company/overview",
+    "source_date": "N/A",
+    "access_date": "2026-11-30",
+    "type": "Company page"
+  },
+  {
+    "id": "S214",
+    "publisher": "UK Companies House",
+    "title": "ION Science Limited (02359038): persons with significant control (Hive Technologies Group Limited holds 75% or more, notified 2019-05-31)",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/02359038/persons-with-significant-control",
+    "source_date": "N/A",
+    "access_date": "2026-11-30",
+    "type": "Government register"
+  },
+  {
+    "id": "S215",
+    "publisher": "Boardroom Alpha (mirror of Honeywell Form 10-K filed with the SEC)",
+    "title": "Honeywell International Inc. Form 10-K for fiscal year 2025 (net sales $37,442 million; approximately 101,000 employees; principal offices Charlotte, NC). Read on a mirror, not on sec.gov.",
+    "url": "https://www.boardroomalpha.com/sec/hon-10-k-2026-02-17-0000773840-26-000013",
+    "source_date": "2026-02-17",
+    "access_date": "2026-11-30",
+    "type": "Regulatory filing (mirror)"
+  },
+  {
+    "id": "S216",
+    "publisher": "Honeywell",
+    "title": "Honeywell Aerospace completes spin-off from Honeywell Technologies and begins trading on Nasdaq",
+    "url": "https://honeywell.com/us/en/news/press-releases/2026/06/honeywell-aerospace-completes-spin-off-from-honeywell-technologies-and-begins-trading-on-nasdaq",
+    "source_date": "2026-06-29",
+    "access_date": "2026-11-30",
+    "type": "Company press release"
+  },
+  {
+    "id": "S217",
+    "publisher": "ThermGAS",
+    "title": "Company history (Thermal Gas Systems founded in the late 1980s; later acquired by ThermGAS; no staff or sales figures given)",
+    "url": "https://thermgas.com/pages/company-history",
+    "source_date": "N/A",
+    "access_date": "2026-11-30",
+    "type": "Company page"
+  },
+  {
+    "id": "S218",
+    "publisher": "ThermGAS",
+    "title": "Medical & Laboratory industry page (hospitals, pharmacies and research laboratories; names no pharmaceutical manufacturer or customer)",
+    "url": "https://thermgas.com/medical-laboratory/",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company industry page"
+  },
+  {
+    "id": "S219",
+    "publisher": "ThermGAS",
+    "title": "HALOGUARD Master Gas List, alphabetical (PDF created 2026-09-21; lists ethylene oxide; does not list hydrogen peroxide, peracetic acid or oxygen)",
+    "url": "https://thermgas.com/wp-content/uploads/2026/09/HALOGUARD-Master-Gas-List-Alphabetical.pdf",
+    "source_date": "2026-09-21",
+    "access_date": "2026-12-01",
+    "type": "Company document"
+  },
+  {
+    "id": "S220",
+    "publisher": "ThermGAS",
+    "title": "Oxyguard oxygen depletion monitor (single point, 0-25% O2, alarms at 19.5% and 16.0%)",
+    "url": "https://thermgas.com/oxyguard-oxygen-depletion-monitor-2/",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company product page"
+  },
+  {
+    "id": "S221",
+    "publisher": "Bacharach (MSA Safety), distributor-hosted",
+    "title": "Multi-Zone refrigerant monitor data sheet MKTG00089 Rev 4 (aspirated NDIR; 4 to 16 zones, expandable to 48 points; 1 ppm; Modbus, BACnet, LonWorks)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Bacharch_Multi-Zone_Datasheet.pdf",
+    "source_date": "2021",
+    "access_date": "2026-12-01",
+    "type": "Company data sheet (distributor-hosted)"
+  },
+  {
+    "id": "S222",
+    "publisher": "Global Test Supply",
+    "title": "Bacharach 3015-5043 Multi-Zone 4-zone halogen gas monitor (sale $8,626.56; regular $9,585.07)",
+    "url": "https://www.globaltestsupply.com/product/bacharach-3015-5043-halogen-gas-monitor",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Reseller listing"
+  },
+  {
+    "id": "S223",
+    "publisher": "MSA Safety",
+    "title": "Pharmaceutical manufacturer reduces carbon footprint (GSK UK R&D hub: two 16-channel Parasense GRM2 infrared systems, 128 points)",
+    "url": "https://blog.msasafety.com/pharmaceutical-manufacturer-reduces-carbon-footprint/",
+    "source_date": "2019-01-10",
+    "access_date": "2026-12-01",
+    "type": "Company blog (case study)"
+  },
+  {
+    "id": "S224",
+    "publisher": "MSA Safety",
+    "title": "Refrigerant leak detection: mid-year refrigerant management check-in 2026 (cold storage warehouses, mechanical rooms, chillers)",
+    "url": "https://blog.msasafety.com/refrigerant-leak-detection-mid-year-refrigerant-managment-check-in-2026/",
+    "source_date": "2026-07-15",
+    "access_date": "2026-12-01",
+    "type": "Company blog"
+  },
+  {
+    "id": "S225",
+    "publisher": "Honeywell",
+    "title": "301IRF refrigerant gas detector (infrared, 0-1,000 ppm; works with the 301EM-20 controller, up to 20 sensors; chillers and mechanical rooms)",
+    "url": "https://automation.honeywell.com/us/en/products/gas-and-flame-detection/fixed-gas-and-flame-detection/fixed-gas-detectors/301irf-refrigerant-gas-detector",
+    "source_date": "2022",
+    "access_date": "2026-12-01",
+    "type": "Company product page"
+  },
+  {
+    "id": "S226",
+    "publisher": "Calibration Technologies (CTI)",
+    "title": "Gas detectors for the pharmaceutical industry (recommends GG-NH3, GG-CO2 and GG-R)",
+    "url": "https://ctigas.com/pharmaceuticals/",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company industry page"
+  },
+  {
+    "id": "S227",
+    "publisher": "Calibration Technologies (CTI)",
+    "title": "Fixed gas detectors, synthetic refrigerant (GG-R NDIR detector $1,691 to $2,041; Columbia, Missouri)",
+    "url": "https://ctigas.com/product-category/fixed-gas-detectors/?gas%5B%5D=synthetic-refrigerant",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company product listing"
+  },
+  {
+    "id": "S228",
+    "publisher": "Copeland",
+    "title": "Refrigerant Leak Detection System (RLDS: aspirated NDIR, 4 to 16 zones, 1 ppm; cold rooms, machinery rooms, food retail)",
+    "url": "https://www.copeland.com/en-us/products/controls-monitoring-systems/facility-controls-electronics/refrigerant-leak-detectors/refrigerant-leak-detection-system-rlds",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company product page"
+  },
+  {
+    "id": "S229",
+    "publisher": "Critical Environment Technologies (CETCI)",
+    "title": "Applications (chiller rooms, cold storage, laboratories, hospitals; head office Delta, British Columbia)",
+    "url": "https://www.critical-environment.com/applications",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company page"
+  },
+  {
+    "id": "S230",
+    "publisher": "Toxalert",
+    "title": "TOX-REFRIG refrigerant monitor (mechanical rooms, refrigerated warehouses, blood banks; pharmaceuticals listed as an industry on the home page; Loretto, Minnesota)",
+    "url": "https://toxalert.com/listing/refrig.html",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company product page"
+  },
+  {
+    "id": "S231",
+    "publisher": "PureAire Monitoring Systems",
+    "title": "Pharmaceutical industry page (oxygen deficiency monitors for pharmaceutical manufacturing and cryogenic storage; Lake Zurich, Illinois)",
+    "url": "https://www.pureairemonitoring.com/pharmaceutical/",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company industry page"
+  },
+  {
+    "id": "S232",
+    "publisher": "PureAire Monitoring Systems",
+    "title": "Clients (list includes Abbott Pharmaceuticals PR, Hospira, OSI Pharmaceuticals, Cederburg Pharmaceuticals, Alcon Labs)",
+    "url": "https://www.pureairemonitoring.com/clients/",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company client list"
+  },
+  {
+    "id": "S233",
+    "publisher": "PureAire Monitoring Systems",
+    "title": "Oxygen monitors (15 models, $2,255 to $6,485)",
+    "url": "https://www.pureairemonitoring.com/product-category/oxygen-monitors-o2/",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company product listing"
+  },
+  {
+    "id": "S234",
+    "publisher": "ChemDAQ",
+    "title": "Industries (food and beverage, healthcare, protein processing, medical device, logistics; pharmaceutical not listed)",
+    "url": "https://chemdaq.com/industries",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company page"
+  },
+  {
+    "id": "S235",
+    "publisher": "ChemDAQ",
+    "title": "Home page (customer logos include Abbott Laboratories, Alcon, B. Braun, ICU Medical, Boston Scientific; Pittsburgh, Pennsylvania)",
+    "url": "https://www.chemdaq.com/",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company page"
+  },
+  {
+    "id": "S236",
+    "publisher": "Draeger, Inc.",
+    "title": "Pharmaceutical industry safety (U.S. page: hundreds of pharmaceutical plants rely on Draeger; no plant named)",
+    "url": "https://www.draeger.com/en-us_us/Safety/Pharma-Industry",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company industry page"
+  },
+  {
+    "id": "S237",
+    "publisher": "Oxigraf",
+    "title": "O2iM oxygen safety monitor (laboratories, industrial facilities, cryogenic storage; Colton, California; pharma not named)",
+    "url": "https://www.oxigraf.com/products/o2im-oxygen-deficiency-monitor",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Company product page"
+  },
+  {
+    "id": "S238",
+    "publisher": "U.S. EPA",
+    "title": "Emissions Reduction and Reclamation program: automatic leak detection fact sheet (commercial and industrial process refrigeration with a full charge of 1,500 lb or more; existing appliances by January 1, 2027)",
+    "url": "https://www.epa.gov/system/files/documents/2026-01/er-r-fact-sheet-ald-2026-01-13.pdf",
+    "source_date": "2026-01-13",
+    "access_date": "2026-12-01",
+    "type": "Government fact sheet"
+  },
+  {
+    "id": "S239",
+    "publisher": "Legal Information Institute, Cornell (mirror of the eCFR)",
+    "title": "40 CFR 84.108, automatic leak detection systems (text of the rule; comfort cooling not listed)",
+    "url": "https://www.law.cornell.edu/cfr/text/40/84.108",
+    "source_date": "N/A",
+    "access_date": "2026-12-01",
+    "type": "Regulation text (mirror)"
+  },
+  {
+    "id": "S240",
+    "publisher": "ASHRAE",
+    "title": "Standard 15-2022, Addendum o (a refrigerant detector in each refrigerating machinery room)",
+    "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/15_2022_o_20240731.pdf",
+    "source_date": "2024-07-31",
+    "access_date": "2026-12-01",
+    "type": "Standard (addendum)"
+  },
+  {
     "id": "M01",
     "publisher": "U.S. Census Bureau",
     "title": "2022 NAICS Descriptions (official definitions for 3254, 325411-325414)",

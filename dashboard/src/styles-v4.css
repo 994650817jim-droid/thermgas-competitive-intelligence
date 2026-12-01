@@ -1,0 +1,84 @@
+/* v4: plain-language Competitive page and presentation mode. */
+
+/* ---------- Rivals at a glance ---------- */
+.ls-glance .card-head { margin-bottom: 12px; align-items: center; }
+.ls-wrap { overflow-x: auto; }
+.ls-table { table-layout: fixed; min-width: 860px; font-size: 14.5px; line-height: 1.5; }
+.ls-table thead th { position: static; white-space: normal; vertical-align: top; padding: 14px; background: #fff; border-bottom: 2px solid var(--line-strong); }
+.ls-table thead th:first-child, .ls-table tbody th { width: 136px; }
+.ls-table tbody th { text-align: left; vertical-align: top; padding: 14px; font: 600 13px/1.4 Inter, sans-serif; color: var(--ink); background: #fff; border-bottom: 1px solid var(--line); position: static; white-space: normal; }
+.ls-table td { padding: 14px; color: var(--ink-body); }
+.ls-table tbody tr:last-child th, .ls-table tbody tr:last-child td { border-bottom: 0; }
+.ls-table .ls-us, .ls-table thead th.ls-us { background: var(--brand-tint); }
+.ls-table thead th.ls-us { border-bottom-color: var(--brand); }
+.ls-name { display: block; font: 600 17px/1.25 Poppins, sans-serif; color: var(--ink-strong); }
+.ls-us .ls-name { color: var(--brand); }
+.ls-tag { display: block; font-size: 12.5px; font-weight: 500; color: var(--muted); margin: 2px 0 8px; }
+.ls-src { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.ls-table td a { font-weight: 600; text-decoration: none; }
+.ls-table td a:hover { text-decoration: underline; }
+.ls-foot { margin: 12px 0 0; }
+
+.ls-actions { list-style: none; counter-reset: ls; margin: 0 0 14px; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.ls-actions li { counter-increment: ls; display: grid; grid-template-columns: 30px 1fr; column-gap: 12px; font-size: 14.5px; line-height: 1.5; }
+.ls-actions li::before { content: counter(ls); grid-row: span 2; width: 30px; height: 30px; border-radius: 50%; background: var(--brand); color: #fff; font: 600 14px/30px Poppins, sans-serif; text-align: center; }
+.ls-actions b { color: var(--ink-strong); font-weight: 600; }
+.ls-actions span { grid-column: 2; }
+
+.tm-plain-x { text-align: center; font-size: 13px; font-weight: 600; color: var(--ink); margin-top: 6px; }
+.tm-plain-y { font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+
+@media (min-width: 861px) and (max-width: 1100px) { .grid.g2.ls-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .ls-table { font-size: 13.5px; } .ls-table td, .ls-table th { padding: 10px; } }
+
+/* ---------- Present button in the top bar ---------- */
+.nav-present { flex: none; text-decoration: none; background: var(--brand); color: #fff; border: 1px solid var(--brand); border-radius: 3px; padding: 8px 16px; font: 600 14px Inter, sans-serif; white-space: nowrap; }
+.nav-present:hover { background: var(--brand-dark); border-color: var(--brand-dark); }
+
+/* ---------- One-screen rival cards ---------- */
+.rv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.rv-card { display: flex; flex-direction: column; gap: 10px; background: #fff; border: 1px solid #E3E8EF; border-radius: 6px; padding: 20px 22px; box-shadow: 0 1px 3px rgba(16, 38, 77, .08); }
+.rv-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.rv-top h3 { font-size: 21px; color: var(--ink-strong); }
+.rv-top .threat { flex: none; }
+.rv-is { margin: 0 0 4px; font-size: 15px; color: var(--muted); }
+.rv-line { margin: 0; display: grid; grid-template-columns: 22px 1fr; gap: 10px; font-size: 15.5px; line-height: 1.45; align-items: start; }
+.rv-line i { width: 22px; height: 22px; border-radius: 50%; font: 700 15px/22px Inter, sans-serif; text-align: center; font-style: normal; }
+.rv-plus i { background: var(--ok-bg); color: var(--ok); }
+.rv-minus i { background: #FDECEC; color: var(--t-high); }
+.rv-line b { color: var(--ink-strong); font-weight: 600; }
+.rv-foot { margin-top: auto; padding-top: 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; }
+.rv-foot a { font-weight: 600; text-decoration: none; }
+.rv-foot a:hover { text-decoration: underline; }
+.rv-us { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; background: var(--brand-tint); border: 1px solid var(--brand-tint-2); border-top: 3px solid var(--brand); border-radius: 6px; padding: 20px 22px; }
+.rv-us-col { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.rv-us-h { font: 600 18px Poppins, sans-serif; color: var(--brand); }
+.rv-us-h span { font: 500 12.5px Inter, sans-serif; color: var(--muted); margin-left: 8px; }
+.rv-do { margin: 0; padding-left: 22px; font-size: 15.5px; line-height: 1.45; color: var(--ink-strong); font-weight: 500; display: flex; flex-direction: column; gap: 6px; }
+.toolbar a.btn { text-decoration: none; }
+@media (max-width: 900px) { .rv-grid, .rv-us { grid-template-columns: 1fr; } }
+
+/* ---------- Competitor map ---------- */
+.map-svg .st.cm-sel { stroke: var(--ink-strong); stroke-width: 2.5; }
+.cm-plant circle { fill: #fff; stroke: var(--c-direct); stroke-width: 2; }
+.cm-plant text { font-size: 11px; font-weight: 700; fill: var(--c-direct); }
+.cm-plant { pointer-events: none; }
+.cm-home { font-size: 20px; fill: #F5B800; stroke: #8A6500; stroke-width: .6; pointer-events: none; }
+.cm-plant-sw { background: #fff !important; border: 2px solid var(--c-direct); border-radius: 50% !important; }
+.cm-home-sw { color: #F5B800; margin-right: 4px; }
+.cm-list { list-style: none; margin: 0; padding: 0; }
+.cm-list li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
+.cm-list li:first-child { border-top: 0; padding-top: 0; }
+.cm-list b { color: var(--ink-strong); }
+.cm-kind { font-size: 12.5px; color: var(--muted); margin-left: 6px; }
+.cm-val { margin-top: 4px; font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 6px; }
+.cm-meta { display: flex; gap: 6px; margin-top: 6px; }
+.cm-st { border: 1px solid var(--line-strong); background: #fff; border-radius: 4px; padding: 2px 8px; font: 600 12.5px Inter, sans-serif; color: var(--brand); }
+.cm-st:hover { border-color: var(--brand); background: var(--brand-tint); }
+
+.rv-win i { background: var(--brand-tint-2); color: var(--brand); }
+.rv-win { padding-top: 10px; border-top: 1px dashed var(--line-strong); }
+
+.btn-cta.dark { background: #14213D; border-color: #14213D; }
+.btn-cta.dark:hover { background: #0B1730; border-color: #0B1730; }
+@media (max-width: 1320px) { .nav-present { order: 1; margin-left: auto; padding: 6px 14px; } .topbar-inner .nav { order: 2; } }

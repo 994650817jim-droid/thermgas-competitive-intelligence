@@ -190,7 +190,284 @@
       "M01",
       "M02",
       "M03"
-    ]
+    ],
+    "rivals": {
+      "as_of": "2026-12-01",
+      "question": "Who competes with ThermGAS for gas monitoring in U.S. pharmaceutical plants?",
+      "short": "No refrigerant-monitor vendor we checked names a U.S. pharmaceutical customer on its site. An oxygen specialist and a broad safety vendor do target pharma.",
+      "method": "Read each vendor's own product, industry and customer pages on 2026-12-01. \"None found\" means not found on those pages; it does not prove there are no customers.",
+      "checked": [
+        "MSA Safety / Bacharach",
+        "Honeywell",
+        "Danfoss",
+        "Calibration Technologies (CTI)",
+        "Critical Environment Technologies (CETCI)",
+        "Copeland",
+        "INFICON",
+        "Toxalert",
+        "Sensor Electronics",
+        "PureAire Monitoring Systems",
+        "Oxigraf",
+        "ChemDAQ",
+        "Draeger"
+      ],
+      "groups": [
+        {
+          "id": "refrigerant",
+          "label": "Refrigerant leaks",
+          "note": "The job ThermGAS does in pharma plants: chiller plants, mechanical rooms, cold storage.",
+          "players": [
+            {
+              "id": "thermgas",
+              "name": "ThermGAS",
+              "us": true,
+              "monitors": "Photoacoustic IR, 24 points",
+              "pharma": {
+                "t": "No: hospitals, pharmacies, labs",
+                "status": "Verified",
+                "sources": [
+                  "S218"
+                ]
+              },
+              "customer": {
+                "t": "None; lists universities",
+                "status": "Verified",
+                "sources": [
+                  "S07"
+                ]
+              },
+              "price": {
+                "t": "Not public",
+                "status": "Verified",
+                "sources": [
+                  "S03",
+                  "S04"
+                ]
+              }
+            },
+            {
+              "id": "msa",
+              "name": "MSA / Bacharach",
+              "monitors": "Aspirated IR, 16 to 48 points",
+              "pharma": {
+                "t": "No: cold storage, chillers",
+                "status": "Verified",
+                "sources": [
+                  "S224"
+                ]
+              },
+              "customer": {
+                "t": "GSK, at a UK research site (2019)",
+                "status": "Verified",
+                "sources": [
+                  "S223"
+                ]
+              },
+              "price": {
+                "t": "About $8,600, 4 zones",
+                "status": "Verified",
+                "sources": [
+                  "S222"
+                ]
+              }
+            },
+            {
+              "id": "honeywell",
+              "name": "Honeywell",
+              "monitors": "IR sensors, 20 per controller",
+              "pharma": {
+                "t": "No: chillers, mechanical rooms",
+                "status": "Verified",
+                "sources": [
+                  "S225"
+                ]
+              },
+              "customer": {
+                "t": "None found",
+                "status": "Unknown",
+                "sources": []
+              },
+              "price": {
+                "t": "Not confirmed",
+                "status": "Unknown",
+                "sources": []
+              }
+            },
+            {
+              "id": "cti",
+              "name": "CTI",
+              "monitors": "NDIR point sensors",
+              "pharma": {
+                "t": "Yes: a pharma page",
+                "status": "Verified",
+                "sources": [
+                  "S226"
+                ]
+              },
+              "customer": {
+                "t": "None found",
+                "status": "Unknown",
+                "sources": []
+              },
+              "price": {
+                "t": "$1,691 to $2,041 each",
+                "status": "Verified",
+                "sources": [
+                  "S227"
+                ]
+              }
+            },
+            {
+              "id": "copeland",
+              "name": "Copeland",
+              "monitors": "Aspirated NDIR, 4 to 16 zones",
+              "pharma": {
+                "t": "No: cold rooms, food retail",
+                "status": "Verified",
+                "sources": [
+                  "S228"
+                ]
+              },
+              "customer": {
+                "t": "None found",
+                "status": "Unknown",
+                "sources": []
+              },
+              "price": {
+                "t": "Not found",
+                "status": "Unknown",
+                "sources": []
+              }
+            }
+          ],
+          "others": {
+            "t": "Also checked: Danfoss, CETCI, INFICON, Toxalert, Sensor Electronics. Of these only Toxalert lists pharmaceuticals as an industry; none names a pharma customer.",
+            "status": "Verified",
+            "sources": [
+              "S229",
+              "S230"
+            ]
+          },
+          "note_short": "The ThermGAS job in pharma plants: chillers, mechanical rooms, cold storage."
+        },
+        {
+          "id": "other",
+          "label": "Other gases in the same plants",
+          "note": "Specialists a pharma plant also buys from. ThermGAS covers oxygen with Oxyguard; its gas list names ethylene oxide but not hydrogen peroxide.",
+          "players": [
+            {
+              "id": "pureaire",
+              "name": "PureAire",
+              "monitors": "Oxygen deficiency",
+              "pharma": {
+                "t": "Yes: a pharma page",
+                "status": "Verified",
+                "sources": [
+                  "S231"
+                ]
+              },
+              "customer": {
+                "t": "Abbott Pharmaceuticals PR, Hospira, others",
+                "status": "Verified",
+                "sources": [
+                  "S232"
+                ]
+              },
+              "price": {
+                "t": "$2,255 to $6,485",
+                "status": "Verified",
+                "sources": [
+                  "S233"
+                ]
+              }
+            },
+            {
+              "id": "chemdaq",
+              "name": "ChemDAQ",
+              "monitors": "Sterilant gases",
+              "pharma": {
+                "t": "No: healthcare, medical devices",
+                "status": "Verified",
+                "sources": [
+                  "S234"
+                ]
+              },
+              "customer": {
+                "t": "Logos incl. Abbott Laboratories, Alcon",
+                "status": "Verified",
+                "sources": [
+                  "S235"
+                ]
+              },
+              "price": {
+                "t": "Not public",
+                "status": "Unknown",
+                "sources": []
+              }
+            },
+            {
+              "id": "draeger",
+              "name": "Draeger",
+              "monitors": "Broad toxic gas and oxygen",
+              "pharma": {
+                "t": "Yes: a pharma page",
+                "status": "Verified",
+                "sources": [
+                  "S236"
+                ]
+              },
+              "customer": {
+                "t": "Claims hundreds of plants; none named",
+                "status": "Vendor claim",
+                "sources": [
+                  "S236"
+                ]
+              },
+              "price": {
+                "t": "Not public",
+                "status": "Unknown",
+                "sources": []
+              }
+            }
+          ],
+          "others": {
+            "t": "Also checked: Oxigraf (oxygen; names laboratories and cryogenic storage, not pharma).",
+            "status": "Verified",
+            "sources": [
+              "S237"
+            ]
+          },
+          "note_short": "ThermGAS covers oxygen with Oxyguard; sterilants are outside its line."
+        }
+      ],
+      "rule": {
+        "t": "EPA requires automatic leak detection on commercial and industrial process refrigeration holding 1,500 lb or more of HFC refrigerant. Existing systems must comply by January 1, 2027. Office and comfort cooling is not covered.",
+        "status": "Verified",
+        "sources": [
+          "S238",
+          "S239"
+        ],
+        "caveat": "Whether a given pharma plant's system is covered is decided site by site. Machinery rooms also need a refrigerant detector under ASHRAE 15.",
+        "caveat_sources": [
+          "S240"
+        ],
+        "short": "Automatic leak detection on commercial and process refrigeration holding 1,500 lb or more of HFCs. Existing systems by January 1, 2027. Comfort cooling not covered."
+      },
+      "opening": {
+        "t": "Refrigerant plus oxygen monitoring from one supplier is a pitch to test with pharma buyers. It is not proven.",
+        "status": "Inferred",
+        "sources": [
+          "S04",
+          "S220"
+        ]
+      },
+      "not_verified": [
+        "Any U.S. pharmaceutical customer for any refrigerant-monitor vendor.",
+        "Honeywell, Danfoss, Copeland, INFICON and CETCI prices; ThermGAS prices are not public.",
+        "Whether ThermGAS sells a monitor calibrated for ethylene oxide (its gas list gives the name only).",
+        "Several vendor pages were blocked during the check (Danfoss, Kele, Zoro)."
+      ]
+    }
   },
   "q2": {
     "question": "Growth markets: semiconductors and batteries",

@@ -705,6 +705,258 @@
       "link_checked": "2026-11-17"
     },
     {
+      "id": "S213",
+      "publisher": "Riken Keiki Co., Ltd.",
+      "title": "Company overview (net sales 55.21 billion yen for the year ended March 2026; 1,465 consolidated employees; established 1939; head office Tokyo)",
+      "url": "https://www.rikenkeiki.co.jp/company/overview",
+      "source_date": "N/A",
+      "access_date": "2026-11-30",
+      "type": "Company page"
+    },
+    {
+      "id": "S214",
+      "publisher": "UK Companies House",
+      "title": "ION Science Limited (02359038): persons with significant control (Hive Technologies Group Limited holds 75% or more, notified 2019-05-31)",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02359038/persons-with-significant-control",
+      "source_date": "N/A",
+      "access_date": "2026-11-30",
+      "type": "Government register"
+    },
+    {
+      "id": "S215",
+      "publisher": "Boardroom Alpha (mirror of Honeywell Form 10-K filed with the SEC)",
+      "title": "Honeywell International Inc. Form 10-K for fiscal year 2025 (net sales $37,442 million; approximately 101,000 employees; principal offices Charlotte, NC). Read on a mirror, not on sec.gov.",
+      "url": "https://www.boardroomalpha.com/sec/hon-10-k-2026-02-17-0000773840-26-000013",
+      "source_date": "2026-02-17",
+      "access_date": "2026-11-30",
+      "type": "Regulatory filing (mirror)"
+    },
+    {
+      "id": "S216",
+      "publisher": "Honeywell",
+      "title": "Honeywell Aerospace completes spin-off from Honeywell Technologies and begins trading on Nasdaq",
+      "url": "https://honeywell.com/us/en/news/press-releases/2026/06/honeywell-aerospace-completes-spin-off-from-honeywell-technologies-and-begins-trading-on-nasdaq",
+      "source_date": "2026-06-29",
+      "access_date": "2026-11-30",
+      "type": "Company press release"
+    },
+    {
+      "id": "S217",
+      "publisher": "ThermGAS",
+      "title": "Company history (Thermal Gas Systems founded in the late 1980s; later acquired by ThermGAS; no staff or sales figures given)",
+      "url": "https://thermgas.com/pages/company-history",
+      "source_date": "N/A",
+      "access_date": "2026-11-30",
+      "type": "Company page"
+    },
+    {
+      "id": "S218",
+      "publisher": "ThermGAS",
+      "title": "Medical & Laboratory industry page (hospitals, pharmacies and research laboratories; names no pharmaceutical manufacturer or customer)",
+      "url": "https://thermgas.com/medical-laboratory/",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company industry page"
+    },
+    {
+      "id": "S219",
+      "publisher": "ThermGAS",
+      "title": "HALOGUARD Master Gas List, alphabetical (PDF created 2026-09-21; lists ethylene oxide; does not list hydrogen peroxide, peracetic acid or oxygen)",
+      "url": "https://thermgas.com/wp-content/uploads/2026/09/HALOGUARD-Master-Gas-List-Alphabetical.pdf",
+      "source_date": "2026-09-21",
+      "access_date": "2026-12-01",
+      "type": "Company document"
+    },
+    {
+      "id": "S220",
+      "publisher": "ThermGAS",
+      "title": "Oxyguard oxygen depletion monitor (single point, 0-25% O2, alarms at 19.5% and 16.0%)",
+      "url": "https://thermgas.com/oxyguard-oxygen-depletion-monitor-2/",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company product page"
+    },
+    {
+      "id": "S221",
+      "publisher": "Bacharach (MSA Safety), distributor-hosted",
+      "title": "Multi-Zone refrigerant monitor data sheet MKTG00089 Rev 4 (aspirated NDIR; 4 to 16 zones, expandable to 48 points; 1 ppm; Modbus, BACnet, LonWorks)",
+      "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Bacharch_Multi-Zone_Datasheet.pdf",
+      "source_date": "2021",
+      "access_date": "2026-12-01",
+      "type": "Company data sheet (distributor-hosted)"
+    },
+    {
+      "id": "S222",
+      "publisher": "Global Test Supply",
+      "title": "Bacharach 3015-5043 Multi-Zone 4-zone halogen gas monitor (sale $8,626.56; regular $9,585.07)",
+      "url": "https://www.globaltestsupply.com/product/bacharach-3015-5043-halogen-gas-monitor",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Reseller listing"
+    },
+    {
+      "id": "S223",
+      "publisher": "MSA Safety",
+      "title": "Pharmaceutical manufacturer reduces carbon footprint (GSK UK R&D hub: two 16-channel Parasense GRM2 infrared systems, 128 points)",
+      "url": "https://blog.msasafety.com/pharmaceutical-manufacturer-reduces-carbon-footprint/",
+      "source_date": "2019-01-10",
+      "access_date": "2026-12-01",
+      "type": "Company blog (case study)"
+    },
+    {
+      "id": "S224",
+      "publisher": "MSA Safety",
+      "title": "Refrigerant leak detection: mid-year refrigerant management check-in 2026 (cold storage warehouses, mechanical rooms, chillers)",
+      "url": "https://blog.msasafety.com/refrigerant-leak-detection-mid-year-refrigerant-managment-check-in-2026/",
+      "source_date": "2026-07-15",
+      "access_date": "2026-12-01",
+      "type": "Company blog"
+    },
+    {
+      "id": "S225",
+      "publisher": "Honeywell",
+      "title": "301IRF refrigerant gas detector (infrared, 0-1,000 ppm; works with the 301EM-20 controller, up to 20 sensors; chillers and mechanical rooms)",
+      "url": "https://automation.honeywell.com/us/en/products/gas-and-flame-detection/fixed-gas-and-flame-detection/fixed-gas-detectors/301irf-refrigerant-gas-detector",
+      "source_date": "2022",
+      "access_date": "2026-12-01",
+      "type": "Company product page"
+    },
+    {
+      "id": "S226",
+      "publisher": "Calibration Technologies (CTI)",
+      "title": "Gas detectors for the pharmaceutical industry (recommends GG-NH3, GG-CO2 and GG-R)",
+      "url": "https://ctigas.com/pharmaceuticals/",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company industry page"
+    },
+    {
+      "id": "S227",
+      "publisher": "Calibration Technologies (CTI)",
+      "title": "Fixed gas detectors, synthetic refrigerant (GG-R NDIR detector $1,691 to $2,041; Columbia, Missouri)",
+      "url": "https://ctigas.com/product-category/fixed-gas-detectors/?gas%5B%5D=synthetic-refrigerant",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company product listing"
+    },
+    {
+      "id": "S228",
+      "publisher": "Copeland",
+      "title": "Refrigerant Leak Detection System (RLDS: aspirated NDIR, 4 to 16 zones, 1 ppm; cold rooms, machinery rooms, food retail)",
+      "url": "https://www.copeland.com/en-us/products/controls-monitoring-systems/facility-controls-electronics/refrigerant-leak-detectors/refrigerant-leak-detection-system-rlds",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company product page"
+    },
+    {
+      "id": "S229",
+      "publisher": "Critical Environment Technologies (CETCI)",
+      "title": "Applications (chiller rooms, cold storage, laboratories, hospitals; head office Delta, British Columbia)",
+      "url": "https://www.critical-environment.com/applications",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company page"
+    },
+    {
+      "id": "S230",
+      "publisher": "Toxalert",
+      "title": "TOX-REFRIG refrigerant monitor (mechanical rooms, refrigerated warehouses, blood banks; pharmaceuticals listed as an industry on the home page; Loretto, Minnesota)",
+      "url": "https://toxalert.com/listing/refrig.html",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company product page"
+    },
+    {
+      "id": "S231",
+      "publisher": "PureAire Monitoring Systems",
+      "title": "Pharmaceutical industry page (oxygen deficiency monitors for pharmaceutical manufacturing and cryogenic storage; Lake Zurich, Illinois)",
+      "url": "https://www.pureairemonitoring.com/pharmaceutical/",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company industry page"
+    },
+    {
+      "id": "S232",
+      "publisher": "PureAire Monitoring Systems",
+      "title": "Clients (list includes Abbott Pharmaceuticals PR, Hospira, OSI Pharmaceuticals, Cederburg Pharmaceuticals, Alcon Labs)",
+      "url": "https://www.pureairemonitoring.com/clients/",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company client list"
+    },
+    {
+      "id": "S233",
+      "publisher": "PureAire Monitoring Systems",
+      "title": "Oxygen monitors (15 models, $2,255 to $6,485)",
+      "url": "https://www.pureairemonitoring.com/product-category/oxygen-monitors-o2/",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company product listing"
+    },
+    {
+      "id": "S234",
+      "publisher": "ChemDAQ",
+      "title": "Industries (food and beverage, healthcare, protein processing, medical device, logistics; pharmaceutical not listed)",
+      "url": "https://chemdaq.com/industries",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company page"
+    },
+    {
+      "id": "S235",
+      "publisher": "ChemDAQ",
+      "title": "Home page (customer logos include Abbott Laboratories, Alcon, B. Braun, ICU Medical, Boston Scientific; Pittsburgh, Pennsylvania)",
+      "url": "https://www.chemdaq.com/",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company page"
+    },
+    {
+      "id": "S236",
+      "publisher": "Draeger, Inc.",
+      "title": "Pharmaceutical industry safety (U.S. page: hundreds of pharmaceutical plants rely on Draeger; no plant named)",
+      "url": "https://www.draeger.com/en-us_us/Safety/Pharma-Industry",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company industry page"
+    },
+    {
+      "id": "S237",
+      "publisher": "Oxigraf",
+      "title": "O2iM oxygen safety monitor (laboratories, industrial facilities, cryogenic storage; Colton, California; pharma not named)",
+      "url": "https://www.oxigraf.com/products/o2im-oxygen-deficiency-monitor",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Company product page"
+    },
+    {
+      "id": "S238",
+      "publisher": "U.S. EPA",
+      "title": "Emissions Reduction and Reclamation program: automatic leak detection fact sheet (commercial and industrial process refrigeration with a full charge of 1,500 lb or more; existing appliances by January 1, 2027)",
+      "url": "https://www.epa.gov/system/files/documents/2026-01/er-r-fact-sheet-ald-2026-01-13.pdf",
+      "source_date": "2026-01-13",
+      "access_date": "2026-12-01",
+      "type": "Government fact sheet"
+    },
+    {
+      "id": "S239",
+      "publisher": "Legal Information Institute, Cornell (mirror of the eCFR)",
+      "title": "40 CFR 84.108, automatic leak detection systems (text of the rule; comfort cooling not listed)",
+      "url": "https://www.law.cornell.edu/cfr/text/40/84.108",
+      "source_date": "N/A",
+      "access_date": "2026-12-01",
+      "type": "Regulation text (mirror)"
+    },
+    {
+      "id": "S240",
+      "publisher": "ASHRAE",
+      "title": "Standard 15-2022, Addendum o (a refrigerant detector in each refrigerating machinery room)",
+      "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/15_2022_o_20240731.pdf",
+      "source_date": "2024-07-31",
+      "access_date": "2026-12-01",
+      "type": "Standard (addendum)"
+    },
+    {
       "id": "M01",
       "publisher": "U.S. Census Bureau",
       "title": "2022 NAICS Descriptions (official definitions for 3254, 325411-325414)",
@@ -1007,7 +1259,7 @@
         "TracePoint 1000",
         "Haloguard IR"
       ],
-      "company_size": "Not Publicly Available",
+      "company_size": "Private company; Thermal Gas Systems was founded in the late 1980s (company page). Staff and sales figures Not Publicly Available, so its size relative to competitors is Unknown.",
       "us_presence": "U.S. headquarters and manufacturer; notable-installations list names organizations across North America (company claim, refrigerant applications).",
       "battery_experience": "Published DMC application note (2026) and battery webpage; no public battery-plant customer reference found.",
       "relationship": "Subject of analysis",
@@ -1020,7 +1272,8 @@
         "S04",
         "S05",
         "S06",
-        "S07"
+        "S07",
+        "S217"
       ]
     },
     {
@@ -1038,7 +1291,7 @@
         "FALCO 2 11.7 eV",
         "TVOC 2"
       ],
-      "company_size": "Not Publicly Available",
+      "company_size": "Private UK company; Hive Technologies Group Limited holds 75% or more (Companies House). Staff and turnover not confirmed: the filed 2025 accounts were not read.",
       "us_presence": "ION Science Inc. office (4153 Bluebonnet Dr, Stafford, TX 77477). Official Where-to-Buy page tags U.S. distributors in CT, IL, FL, UT, NJ, GA, TX, CA, LA, MA (company-to-state pairing not machine-readable; to be confirmed).",
       "battery_experience": "FALCO 2 11.7 lists 'Li-ion Battery Manufacturing and Storage' among typical applications; publishes DMC response factors (11.7 eV RF 1.50; 10.6 eV RF 60).",
       "relationship": "Closest direct competitor: fixed DMC-capable VOC monitor explicitly marketed to Li-ion battery manufacturing.",
@@ -1050,7 +1303,8 @@
         "S22",
         "S23",
         "S24",
-        "S25"
+        "S25",
+        "S214"
       ]
     },
     {
@@ -1070,7 +1324,7 @@
         "SD-1GP / SD-1GH (diffusion)",
         "GADMS Lite remote monitoring"
       ],
-      "company_size": "Not Publicly Available",
+      "company_size": "Listed in Tokyo (7734). Net sales 55.21 billion yen for the year ended March 2026; 1,465 consolidated employees (company page).",
       "us_presence": "RKI Instruments office in Union City, CA (verified on RKI site). PK Safety (CA) is RKI's #1 distributor and factory-authorized service center (verified); AFC International (DeMotte, IN) is a large RKI distributor (Inferred, search excerpt). Full U.S. distributor list not published.",
       "battery_experience": "Official Riken Keiki battery page: electrolyte-filling monitors for DMC/EMC/DEC; >10,000 detectors operating at Li-ion production sites worldwide; 20+ years in Li-ion; case study of a ppm-level range customised for an electrolyte-filling customer. Also NMP duct monitors (SD-2500/2600), testing (GD-70D) and separator (FI-900).",
       "relationship": "Direct competitor with the broadest battery-process portfolio (drying, filling, testing, separator). DMC-specific detection limits not published.",
@@ -1081,7 +1335,8 @@
         "S51",
         "S52",
         "S53",
-        "S54"
+        "S54",
+        "S213"
       ]
     },
     {
@@ -1099,7 +1354,7 @@
         "Li-ion Tamer (Gen2+/Gen3) off-gas sensors",
         "RAEGuard 2 PID"
       ],
-      "company_size": "Not collected (large public company; figures not used in this analysis)",
+      "company_size": "Net sales $37,442 million and approximately 101,000 employees for fiscal 2025 (10-K, read on a mirror), before the Honeywell Aerospace spin-off completed on 2026-06-29. Li-ion Tamer stays with the remaining company. Post-spin figures not collected.",
       "us_presence": "Products sold in U.S. via Honeywell Building Automation and resellers (e.g., Instrumart list price). Li-ion Tamer Gen2+ holds a California State Fire Marshal listing (Jan 2025).",
       "battery_experience": "Li-ion Tamer acquired from Nexceris (July 2025); detects electrolyte solvent vapor off-gas events in battery racks/ESS; UL 2075 recognition for electrolyte solvent vapor (DEC, DMC, EMC) reported. Honeywell markets an integrated \"Gigafactory Fire Solution\" built around Li-ion Tamer Gen 3 + VESDA for battery production plants (S38, S43). Public U.S. reference: Alamitos Energy Center BESS, Long Beach CA (S39).",
       "relationship": "Event detection (cell venting) rather than DMC concentration monitoring; strong brand and fire-system channel.",
@@ -1117,7 +1372,9 @@
         "S38",
         "S39",
         "S43",
-        "S44"
+        "S44",
+        "S215",
+        "S216"
       ]
     },
     {
@@ -4548,7 +4805,154 @@
         "code": "NV",
         "note": "Tesla Sparks (largest single plant in list); NevadaNano HQ; Panasonic link to KS."
       }
-    ]
+    ],
+    "roadmap": {
+      "status_note": "Proposed by the student research team. Not approved. Owner entries are suggested roles, not named people or commitments.",
+      "decision": {
+        "question": "Should ThermGAS commit to a validation-first U.S. battery pilot program, starting with a 30-day evidence sprint before any pilot hardware or sales spend?",
+        "proposal": "30-day evidence sprint, then decide on a pilot (research team's proposal)",
+        "upside": "Fixes the credibility gaps before any money is spent on a site, and keeps a clear go or no-go at day 30.",
+        "downside": "Needs ThermGAS engineering time for the tests. Cost and effort were not estimated in this research.",
+        "short": "Approve a 30-day evidence step before any pilot or sales spend",
+        "note": "Whether customer conversations must wait for the sprint is a management choice; the research does not assume either way."
+      },
+      "phases": [
+        {
+          "id": "P1",
+          "days": "Days 0-30",
+          "name": "Fix the evidence",
+          "items": [
+            {
+              "task": "Resolve 0.5 vs 1 ppm; run DMC calibration and interferent tests; publish the spec; add DMC to the Master Gas List",
+              "owner_role": "Product / Applications Engineering lead",
+              "deliverable": "Test-conditioned DMC spec sheet",
+              "rec": "R1"
+            },
+            {
+              "task": "Write the hazardous-area position for classified rooms",
+              "owner_role": "Engineering lead + safety reviewer",
+              "deliverable": "One-page installation position",
+              "rec": "R3"
+            },
+            {
+              "task": "Request quotes: FALCO lamp and service, Riken filling monitors; get ThermGAS configuration price",
+              "owner_role": "Business Development lead",
+              "deliverable": "Quote file with sources",
+              "rec": "R4"
+            },
+            {
+              "task": "Re-verify status of candidate plants (HL-GA, Queen Creek, SK Commerce, Toyota NC, Panasonic KS) and UBE Louisiana start-up",
+              "owner_role": "Research analyst (student team)",
+              "deliverable": "Updated facility evidence in data/*.json",
+              "rec": "R6"
+            },
+            {
+              "task": "Schedule 5-8 EHS / process-engineer interviews",
+              "owner_role": "Business Development lead",
+              "deliverable": "Interview guide and schedule",
+              "rec": "R2"
+            }
+          ],
+          "success": [
+            "Spec sheet issued with stated test conditions",
+            "Hazardous-area position written",
+            "At least one competitor quote received",
+            "Interviews scheduled"
+          ],
+          "gate": {
+            "name": "Go / No-Go #1 (Day 30)",
+            "go": "Spec and hazardous-area position are complete AND interferent results do not contradict the selectivity claim.",
+            "no_go": "Lab results contradict the claim, or engineering cannot support the work. Stop and reposition before any customer pilot.",
+            "threshold_status": "Assumption"
+          }
+        },
+        {
+          "id": "P2",
+          "days": "Days 31-60",
+          "name": "Test the message and line up a site",
+          "items": [
+            {
+              "task": "Complete the interviews; test the 'concentration layer complements event detection' message",
+              "owner_role": "Business Development lead",
+              "deliverable": "Interview summary: who owns electrolyte-room monitoring, what is budgeted",
+              "rec": "R2"
+            },
+            {
+              "task": "Approach Georgia / Southeast plants with verified or planned production for a pilot",
+              "owner_role": "Business Development lead + executive sponsor",
+              "deliverable": "At least two candidate sites and named customer contacts",
+              "rec": "R5"
+            },
+            {
+              "task": "Draft the pilot protocol: readings, nuisance alarms, maintenance log, success criteria",
+              "owner_role": "Field / Applications engineer",
+              "deliverable": "Pilot protocol for customer sign-off",
+              "rec": "R5"
+            },
+            {
+              "task": "Verify competitor channels in TN, KY, MI, KS, NC",
+              "owner_role": "Research analyst (student team)",
+              "deliverable": "Updated state evidence",
+              "rec": "R6"
+            }
+          ],
+          "success": [
+            "Interview findings recorded, including who budgets",
+            "Customer contact identified at two candidate sites",
+            "Pilot protocol drafted"
+          ],
+          "gate": {
+            "name": "Go / No-Go #2 (Day 60)",
+            "go": "A site agrees in principle to the protocol AND interviews do not show the message is rejected.",
+            "no_go": "No site agrees or buyers reject the message. Pivot: revisit the target segment (for example the Louisiana DMC-producer segment) or the positioning.",
+            "threshold_status": "Assumption"
+          }
+        },
+        {
+          "id": "P3",
+          "days": "Days 61-90",
+          "name": "Start the pilot",
+          "items": [
+            {
+              "task": "Install the analyzer; record a baseline against the customer's existing detector",
+              "owner_role": "Field / Applications engineer",
+              "deliverable": "Installation record and baseline readings",
+              "rec": "R5"
+            },
+            {
+              "task": "Weekly log of readings, nuisance alarms and maintenance events",
+              "owner_role": "Field / Applications engineer",
+              "deliverable": "Pilot log",
+              "rec": "R5"
+            },
+            {
+              "task": "Build the lifecycle-cost comparison from real quotes",
+              "owner_role": "Business Development lead + finance",
+              "deliverable": "Documented comparison with sources",
+              "rec": "R4"
+            },
+            {
+              "task": "Prepare an early readout for management",
+              "owner_role": "Executive sponsor",
+              "deliverable": "Readout and decision on continuing",
+              "rec": "R5"
+            }
+          ],
+          "success": [
+            "Analyzer running at one site",
+            "Baseline and first weeks of logs recorded",
+            "Comparison built only from documented inputs"
+          ],
+          "gate": {
+            "name": "Go / No-Go #3 (Day 90)",
+            "go": "Pilot is operating without a safety or access objection AND the log shows usable data. Continue to the full 60-90 day readout.",
+            "no_go": "Site withdraws, a safety objection is raised, or data is unusable. Stop spending; document lessons.",
+            "threshold_status": "Assumption"
+          }
+        }
+      ],
+      "note_after_90": "A 60-90 day pilot started inside this plan would finish after Day 90. The full readout and any commercial decision fall outside this 90-day window."
+    }
   },
   "excluded": [
     {
@@ -4780,7 +5184,284 @@
         "M01",
         "M02",
         "M03"
-      ]
+      ],
+      "rivals": {
+        "as_of": "2026-12-01",
+        "question": "Who competes with ThermGAS for gas monitoring in U.S. pharmaceutical plants?",
+        "short": "No refrigerant-monitor vendor we checked names a U.S. pharmaceutical customer on its site. An oxygen specialist and a broad safety vendor do target pharma.",
+        "method": "Read each vendor's own product, industry and customer pages on 2026-12-01. \"None found\" means not found on those pages; it does not prove there are no customers.",
+        "checked": [
+          "MSA Safety / Bacharach",
+          "Honeywell",
+          "Danfoss",
+          "Calibration Technologies (CTI)",
+          "Critical Environment Technologies (CETCI)",
+          "Copeland",
+          "INFICON",
+          "Toxalert",
+          "Sensor Electronics",
+          "PureAire Monitoring Systems",
+          "Oxigraf",
+          "ChemDAQ",
+          "Draeger"
+        ],
+        "groups": [
+          {
+            "id": "refrigerant",
+            "label": "Refrigerant leaks",
+            "note": "The job ThermGAS does in pharma plants: chiller plants, mechanical rooms, cold storage.",
+            "players": [
+              {
+                "id": "thermgas",
+                "name": "ThermGAS",
+                "us": true,
+                "monitors": "Photoacoustic IR, 24 points",
+                "pharma": {
+                  "t": "No: hospitals, pharmacies, labs",
+                  "status": "Verified",
+                  "sources": [
+                    "S218"
+                  ]
+                },
+                "customer": {
+                  "t": "None; lists universities",
+                  "status": "Verified",
+                  "sources": [
+                    "S07"
+                  ]
+                },
+                "price": {
+                  "t": "Not public",
+                  "status": "Verified",
+                  "sources": [
+                    "S03",
+                    "S04"
+                  ]
+                }
+              },
+              {
+                "id": "msa",
+                "name": "MSA / Bacharach",
+                "monitors": "Aspirated IR, 16 to 48 points",
+                "pharma": {
+                  "t": "No: cold storage, chillers",
+                  "status": "Verified",
+                  "sources": [
+                    "S224"
+                  ]
+                },
+                "customer": {
+                  "t": "GSK, at a UK research site (2019)",
+                  "status": "Verified",
+                  "sources": [
+                    "S223"
+                  ]
+                },
+                "price": {
+                  "t": "About $8,600, 4 zones",
+                  "status": "Verified",
+                  "sources": [
+                    "S222"
+                  ]
+                }
+              },
+              {
+                "id": "honeywell",
+                "name": "Honeywell",
+                "monitors": "IR sensors, 20 per controller",
+                "pharma": {
+                  "t": "No: chillers, mechanical rooms",
+                  "status": "Verified",
+                  "sources": [
+                    "S225"
+                  ]
+                },
+                "customer": {
+                  "t": "None found",
+                  "status": "Unknown",
+                  "sources": []
+                },
+                "price": {
+                  "t": "Not confirmed",
+                  "status": "Unknown",
+                  "sources": []
+                }
+              },
+              {
+                "id": "cti",
+                "name": "CTI",
+                "monitors": "NDIR point sensors",
+                "pharma": {
+                  "t": "Yes: a pharma page",
+                  "status": "Verified",
+                  "sources": [
+                    "S226"
+                  ]
+                },
+                "customer": {
+                  "t": "None found",
+                  "status": "Unknown",
+                  "sources": []
+                },
+                "price": {
+                  "t": "$1,691 to $2,041 each",
+                  "status": "Verified",
+                  "sources": [
+                    "S227"
+                  ]
+                }
+              },
+              {
+                "id": "copeland",
+                "name": "Copeland",
+                "monitors": "Aspirated NDIR, 4 to 16 zones",
+                "pharma": {
+                  "t": "No: cold rooms, food retail",
+                  "status": "Verified",
+                  "sources": [
+                    "S228"
+                  ]
+                },
+                "customer": {
+                  "t": "None found",
+                  "status": "Unknown",
+                  "sources": []
+                },
+                "price": {
+                  "t": "Not found",
+                  "status": "Unknown",
+                  "sources": []
+                }
+              }
+            ],
+            "others": {
+              "t": "Also checked: Danfoss, CETCI, INFICON, Toxalert, Sensor Electronics. Of these only Toxalert lists pharmaceuticals as an industry; none names a pharma customer.",
+              "status": "Verified",
+              "sources": [
+                "S229",
+                "S230"
+              ]
+            },
+            "note_short": "The ThermGAS job in pharma plants: chillers, mechanical rooms, cold storage."
+          },
+          {
+            "id": "other",
+            "label": "Other gases in the same plants",
+            "note": "Specialists a pharma plant also buys from. ThermGAS covers oxygen with Oxyguard; its gas list names ethylene oxide but not hydrogen peroxide.",
+            "players": [
+              {
+                "id": "pureaire",
+                "name": "PureAire",
+                "monitors": "Oxygen deficiency",
+                "pharma": {
+                  "t": "Yes: a pharma page",
+                  "status": "Verified",
+                  "sources": [
+                    "S231"
+                  ]
+                },
+                "customer": {
+                  "t": "Abbott Pharmaceuticals PR, Hospira, others",
+                  "status": "Verified",
+                  "sources": [
+                    "S232"
+                  ]
+                },
+                "price": {
+                  "t": "$2,255 to $6,485",
+                  "status": "Verified",
+                  "sources": [
+                    "S233"
+                  ]
+                }
+              },
+              {
+                "id": "chemdaq",
+                "name": "ChemDAQ",
+                "monitors": "Sterilant gases",
+                "pharma": {
+                  "t": "No: healthcare, medical devices",
+                  "status": "Verified",
+                  "sources": [
+                    "S234"
+                  ]
+                },
+                "customer": {
+                  "t": "Logos incl. Abbott Laboratories, Alcon",
+                  "status": "Verified",
+                  "sources": [
+                    "S235"
+                  ]
+                },
+                "price": {
+                  "t": "Not public",
+                  "status": "Unknown",
+                  "sources": []
+                }
+              },
+              {
+                "id": "draeger",
+                "name": "Draeger",
+                "monitors": "Broad toxic gas and oxygen",
+                "pharma": {
+                  "t": "Yes: a pharma page",
+                  "status": "Verified",
+                  "sources": [
+                    "S236"
+                  ]
+                },
+                "customer": {
+                  "t": "Claims hundreds of plants; none named",
+                  "status": "Vendor claim",
+                  "sources": [
+                    "S236"
+                  ]
+                },
+                "price": {
+                  "t": "Not public",
+                  "status": "Unknown",
+                  "sources": []
+                }
+              }
+            ],
+            "others": {
+              "t": "Also checked: Oxigraf (oxygen; names laboratories and cryogenic storage, not pharma).",
+              "status": "Verified",
+              "sources": [
+                "S237"
+              ]
+            },
+            "note_short": "ThermGAS covers oxygen with Oxyguard; sterilants are outside its line."
+          }
+        ],
+        "rule": {
+          "t": "EPA requires automatic leak detection on commercial and industrial process refrigeration holding 1,500 lb or more of HFC refrigerant. Existing systems must comply by January 1, 2027. Office and comfort cooling is not covered.",
+          "status": "Verified",
+          "sources": [
+            "S238",
+            "S239"
+          ],
+          "caveat": "Whether a given pharma plant's system is covered is decided site by site. Machinery rooms also need a refrigerant detector under ASHRAE 15.",
+          "caveat_sources": [
+            "S240"
+          ],
+          "short": "Automatic leak detection on commercial and process refrigeration holding 1,500 lb or more of HFCs. Existing systems by January 1, 2027. Comfort cooling not covered."
+        },
+        "opening": {
+          "t": "Refrigerant plus oxygen monitoring from one supplier is a pitch to test with pharma buyers. It is not proven.",
+          "status": "Inferred",
+          "sources": [
+            "S04",
+            "S220"
+          ]
+        },
+        "not_verified": [
+          "Any U.S. pharmaceutical customer for any refrigerant-monitor vendor.",
+          "Honeywell, Danfoss, Copeland, INFICON and CETCI prices; ThermGAS prices are not public.",
+          "Whether ThermGAS sells a monitor calibrated for ethylene oxide (its gas list gives the name only).",
+          "Several vendor pages were blocked during the check (Danfoss, Kele, Zoro)."
+        ]
+      }
     },
     "q2": {
       "question": "Growth markets: semiconductors and batteries",

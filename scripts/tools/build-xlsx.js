@@ -12,6 +12,8 @@ const sources = J('sources.json').map(s => ({ ...s, link_check: (lcj[s.id] || {}
 const competitors = J('competitors.json'), products = J('products.json');
 const evidence = J('state_evidence.json').rows, facilities = J('facilities.json').rows;
 const market = J('market_sizing.json'), ms = J('market_states.json').states, states = J('states.json');
+const analysis = J('analysis.json');
+const deck = JSON.parse(fs.readFileSync(path.join(root, 'dashboard', 'src', 'present', 'notes.json'), 'utf8'));
 const BLUE = 'FF1F60C4', TINT = 'FFF3F7FF', INK = 'FF454545';
 
 const wb = new ExcelJS.Workbook();
@@ -66,12 +68,16 @@ rd.getColumn(1).width = 28; rd.getColumn(2).width = 110;
 const lines = [
   ['ThermGAS Market Intelligence: evidence workbook', ''],
   ['Status', 'Independent student research, Northeastern University MSBA. Not an official ThermGAS publication.'],
-  ['Evidence as of', `${market.meta.as_of} (competitive evidence as of 2026-11-07)`],
+  ['Evidence as of', `${market.meta.as_of} (battery competitive evidence 2026-11-07; pharma rivals ${(market.q1.rivals || {}).as_of || 'n/a'}; sources last checked ${sources.map(x => x.access_date).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().pop()})`],
   ['How to use', 'Each sheet is one table. Every row has source IDs and a clickable source link. Use the filter arrows in row 4 to sort and search.'],
   ['Labels', 'Verified = read in the cited source. Inferred = team reasoning or conflicting evidence. Not Verified / Insufficient Evidence = nothing found (it does not mean "no competition").'],
   ['Important limits', 'Data center figures are announced investment from a secondary tracker, not spending. Pharma counts are Census establishments with paid employees, not sites that need leak detection. No market shares, revenues or prices were estimated.'],
   ['', ''],
   ['Sheet', 'Contents'],
+  ['Presentation', 'The 12 slides: speaker, headline and the key facts each slide states (start here if an executive asks where a number came from)'],
+  ['Battery_threats', 'Competitive (battery DMC): every product placed on the threat matrix, the two rules behind it, and the reason'],
+  ['Pharma_rivals', 'Competitive (pharma): who sells gas monitoring to pharma plants, what each vendor says, named customers, prices, and the EPA rule'],
+  ['Plan_30_60_90', 'Recommendations: the proposed 90-day plan, deliverables, suggested owner roles and go / no-go tests (a proposal, not approved)'],
   ['Pharma_NAICS', 'Q1: the four NAICS 3254 codes, official Census definitions, establishments and employee-size counts, decision'],
   ['Pharma_by_state', 'Q1: establishments by state for NAICS 325412 + 325414 (Census CBP 2023)'],
   ['Semiconductor_fabs', 'Q2: named U.S. fab projects, investment, status, sources'],
@@ -192,10 +198,59 @@ sheet('Watch_outs', 'Watch-outs: risks, openings and data cautions', 'Things to 
   { h: 'What to know', k: 'text', w: 90, wrap: 1 }, { h: 'Evidence level', k: 'status', w: 26, wrap: 1 }, { h: 'Source IDs', k: r => ids(r.sources).join(', '), w: 16 }, { h: 'Primary source', k: r => link(first(r.sources)), w: 50 },
 ], J('watchouts.json').items);
 
+// ---------------- Executive add-ons ----------------
+sheet('Presentation', 'The presentation: 12 slides and the facts each one states', `Two scripts: ${deck.modes.exec.name} (${deck.modes.exec.target_seconds / 60} min) and ${deck.modes.express.name} (${deck.modes.express.target_seconds / 60} min). Sources for each slide are in the PDF copy and on the Sources sheet.`, [
+  { h: 'Slide', k: 'n', w: 7 }, { h: 'Speaker', k: 'speaker', w: 30, wrap: 1 }, { h: 'Headline', k: 'title', w: 60, wrap: 1 }, { h: 'Key facts stated', k: 'key', w: 80, wrap: 1 },
+  { h: 'Seconds (executive / express)', k: r => `${r.seconds} / ${r.seconds_express}`, w: 16 }, { h: 'Clicks', k: 'steps', w: 8 },
+], deck.slides.map((x, i) => ({ ...x, n: i + 1, speaker: (d => `${d.label}: ${d.section}`)(deck.speakers.find(p => p.n === x.speaker)) })));
+
+const prod = Object.fromEntries(products.map(p => [p.id, p]));
+const level = t => analysis.threat_rules.matrix[`${t.task_overlap}|${t.battery_gtm}`];
+const LV = ['High', 'Elevated', 'Moderate', 'Low'];
+sheet('Battery_threats', 'Competitive (battery DMC): threat levels', `Two written rules, no numeric score. Same job: ${analysis.threat_rules.dimensions.task_overlap.High} Battery go-to-market (High): ${analysis.threat_rules.dimensions.battery_gtm.High} This measures marketing and sales presence, not sales.`, [
+  { h: 'Company', k: r => (competitors.find(c => c.id === r.company) || {}).name || r.company, w: 30, wrap: 1 }, { h: 'Product', k: r => (prod[r.product] || {}).model || r.product, w: 36, wrap: 1 },
+  { h: 'Same job as ThermGAS', k: 'task_overlap', w: 12 }, { h: 'Battery marketing + U.S. channel', k: 'battery_gtm', w: 16 }, { h: 'Threat level', k: level, w: 12 },
+  { h: 'Why it sits here', k: 'why', w: 80, wrap: 1 }, { h: 'Source IDs', k: r => ids(r.sources).join(', '), w: 16 }, { h: 'Primary source', k: r => link(first(r.sources)), w: 50 },
+], [...analysis.threats].sort((a, b) => LV.indexOf(level(a)) - LV.indexOf(level(b))));
+
+const R = market.q1.rivals;
+if (R) {
+  const rows = [];
+  R.groups.forEach(g => {
+    g.players.forEach(p => rows.push({ group: g.label, name: p.name, monitors: p.monitors, pharma: p.pharma, customer: p.customer, price: p.price }));
+    rows.push({ group: g.label, name: 'Also checked', monitors: '', pharma: { t: g.others.t, status: g.others.status, sources: g.others.sources }, customer: { t: '', status: '', sources: [] }, price: { t: '', status: '', sources: [] } });
+  });
+  rows.push({ group: 'Rule to watch', name: 'U.S. EPA (40 CFR 84.108)', monitors: '', pharma: { t: R.rule.t + ' ' + R.rule.caveat, status: R.rule.status, sources: [...R.rule.sources, ...R.rule.caveat_sources] }, customer: { t: '', status: '', sources: [] }, price: { t: '', status: '', sources: [] } });
+  rows.push({ group: 'Opening to test', name: 'ThermGAS', monitors: '', pharma: R.opening, customer: { t: '', status: '', sources: [] }, price: { t: '', status: '', sources: [] } });
+  const allIds = r => [...new Set([...r.pharma.sources, ...r.customer.sources, ...r.price.sources])];
+  sheet('Pharma_rivals', `Competitive (pharma): ${R.question}`, `${R.short} ${R.method} Not verified: ${R.not_verified.join(' ')}`, [
+    { h: 'Group', k: 'group', w: 22, wrap: 1 }, { h: 'Vendor', k: 'name', w: 24, wrap: 1 }, { h: 'Monitors', k: 'monitors', w: 30, wrap: 1 },
+    { h: 'Says pharma on its site', k: r => r.pharma.t, w: 50, wrap: 1 }, { h: 'Evidence', k: r => r.pharma.status, w: 12 },
+    { h: 'Named pharma customer', k: r => r.customer.t, w: 40, wrap: 1 }, { h: 'Evidence ', k: r => r.customer.status, w: 12 },
+    { h: 'Price', k: r => r.price.t, w: 24, wrap: 1 }, { h: 'Evidence  ', k: r => r.price.status, w: 12 },
+    { h: 'Source IDs', k: r => allIds(r).join(', '), w: 22, wrap: 1 }, { h: 'All source links', k: r => allIds(r).map(i => S[i] && S[i].url).join('\n'), w: 70, wrap: 1 },
+  ], rows);
+}
+
+const plan = [];
+(analysis.roadmap ? analysis.roadmap.phases : []).forEach(p => {
+  p.items.forEach(it => plan.push({ days: p.days, phase: p.name, task: it.task, deliverable: it.deliverable, owner: it.owner_role, gate: '' }));
+  plan.push({ days: p.days, phase: p.name, task: `${p.gate.name}`, deliverable: `Go: ${p.gate.go}`, owner: '', gate: `No-go: ${p.gate.no_go}` });
+});
+if (plan.length) sheet('Plan_30_60_90', 'Recommendations: proposed 30 / 60 / 90 day plan', analysis.roadmap.status_note, [
+  { h: 'Days', k: 'days', w: 12 }, { h: 'Phase', k: 'phase', w: 26, wrap: 1 }, { h: 'Task or decision point', k: 'task', w: 60, wrap: 1 },
+  { h: 'Deliverable / go test', k: 'deliverable', w: 60, wrap: 1 }, { h: 'Suggested owner role', k: 'owner', w: 34, wrap: 1 }, { h: 'No-go test', k: 'gate', w: 60, wrap: 1 },
+], plan);
+
 sheet('Sources', 'Source register', 'Every number in the dashboard cites one of these IDs. Source date = date of the document; access date = when the team read it.', [
   { h: 'ID', k: 'id', w: 7 }, { h: 'Publisher', k: 'publisher', w: 32, wrap: 1 }, { h: 'Title', k: 'title', w: 70, wrap: 1 }, { h: 'Type', k: 'type', w: 28, wrap: 1 },
   { h: 'Source date', k: 'source_date', w: 20, wrap: 1 }, { h: 'Accessed', k: 'access_date', w: 12 }, { h: 'Link', k: r => ({ text: r.url, hyperlink: r.url }), w: 70 }, { h: 'Link check', k: 'link_check', w: 34, wrap: 1 }, { h: 'Checked on', k: 'link_checked', w: 12 },
 ], sources);
+
+// Executive sheets first, right after README; the rest keep their order.
+const FRONT = ['README', 'Presentation', 'Battery_threats', 'Pharma_rivals', 'Plan_30_60_90'];
+const rank = w => (FRONT.includes(w.name) ? FRONT.indexOf(w.name) : FRONT.length + wb.worksheets.indexOf(w));
+[...wb.worksheets].sort((x, y) => rank(x) - rank(y)).forEach((w, i) => { w.orderNo = i; });
 
 const file = 'ThermGAS_Market_Intelligence_Data.xlsx';
 const outDirs = [path.join(root, 'data', 'export'), path.join(root, 'dashboard', 'public', 'export')];

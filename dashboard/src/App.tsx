@@ -5,6 +5,9 @@ import Home from './pages/Home';
 import Competitive from './pages/Competitive';
 import Market from './pages/Market';
 import Sources from './pages/Sources';
+import Present from './pages/Present';
+import { parseRoute } from './route';
+import { readReturn, presentHash } from './present/nav';
 
 const PAGES = [
   { path: 'home', label: 'Home', C: Home },
@@ -13,25 +16,8 @@ const PAGES = [
   { path: 'sources', label: 'Sources & Method', C: Sources },
 ];
 
-/** Old page names keep working: they map to a page plus a sub-view. */
-const ALIAS: Record<string, { path: string; v?: string }> = {
-  overview: { path: 'home' },
-  competitors: { path: 'competitive', v: 'list' },
-  battlecard: { path: 'competitive', v: 'compare' },
-  strategy: { path: 'competitive', v: 'strategy' },
-  map: { path: 'market' },
-};
-
-/** Hash routing: #/page?key=value */
-export function parseHash() {
-  const h = window.location.hash.replace(/^#\/?/, '');
-  const [raw, qs] = h.split('?');
-  const params = new URLSearchParams(qs ?? '');
-  let path = raw || 'home';
-  const a = ALIAS[path];
-  if (a) { path = a.path; if (a.v && !params.get('v')) params.set('v', a.v); }
-  return { path, params };
-}
+/** Hash routing: #/page?key=value (rules and old-name aliases live in route.ts). */
+export const parseHash = () => parseRoute(window.location.hash);
 export function go(path: string, params: Record<string, string> = {}) {
   const qs = new URLSearchParams(params).toString();
   window.location.hash = `/${path}${qs ? `?${qs}` : ''}`;
@@ -46,6 +32,8 @@ export default function App() {
   }, []);
   const page = PAGES.find(p => p.path === route.path) ?? PAGES[0];
   const Page = page.C;
+  if (route.path === 'present') return <SourceProvider><Present params={route.params} /></SourceProvider>;
+  const back = readReturn(sessionStorage);
   return (
     <SourceProvider>
       <header className="topbar">
@@ -62,6 +50,7 @@ export default function App() {
           <nav className="nav" aria-label="Main">
             {PAGES.map(p => <a key={p.path} href={`#/${p.path}`} className={p.path === page.path ? 'active' : ''}>{p.label}</a>)}
           </nav>
+          <a className="nav-present" href="#/present">Present ▶</a>
         </div>
       </header>
       <div className="disclaimer-bar">
@@ -71,6 +60,7 @@ export default function App() {
         </div>
       </div>
       <main><Page params={route.params} /></main>
+      {back && <button className="pz-return" onClick={() => { window.location.hash = presentHash(back); }}>← Back to presentation</button>}
       <footer className="foot">
         Built from a traceable evidence database. Every number links to a dated source. "Not Verified / Insufficient Evidence" means no public evidence was found; it does not mean "no competition". No market shares, revenues or prices have been estimated.
       </footer>
