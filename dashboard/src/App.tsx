@@ -5,6 +5,7 @@ import Home from './pages/Home';
 import Competitive from './pages/Competitive';
 import Market from './pages/Market';
 import Sources from './pages/Sources';
+import Present from './pages/Present';
 
 const PAGES = [
   { path: 'home', label: 'Home', C: Home },
@@ -46,6 +47,7 @@ export default function App() {
   }, []);
   const page = PAGES.find(p => p.path === route.path) ?? PAGES[0];
   const Page = page.C;
+  if (route.path === 'present') return <Present params={route.params} />;
   return (
     <SourceProvider>
       <header className="topbar">
@@ -62,6 +64,7 @@ export default function App() {
           <nav className="nav" aria-label="Main">
             {PAGES.map(p => <a key={p.path} href={`#/${p.path}`} className={p.path === page.path ? 'active' : ''}>{p.label}</a>)}
           </nav>
+          <a className="nav-present" href="#/present">Present ▶</a>
         </div>
       </header>
       <div className="disclaimer-bar">

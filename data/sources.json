@@ -576,6 +576,51 @@
     "type": "News"
   },
   {
+    "id": "S213",
+    "publisher": "Riken Keiki Co., Ltd.",
+    "title": "Company overview (net sales 55.21 billion yen for the year ended March 2026; 1,465 consolidated employees; established 1939; head office Tokyo)",
+    "url": "https://www.rikenkeiki.co.jp/company/overview",
+    "source_date": "N/A",
+    "access_date": "2026-11-30",
+    "type": "Company page"
+  },
+  {
+    "id": "S214",
+    "publisher": "UK Companies House",
+    "title": "ION Science Limited (02359038): persons with significant control (Hive Technologies Group Limited holds 75% or more, notified 2019-05-31)",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/02359038/persons-with-significant-control",
+    "source_date": "N/A",
+    "access_date": "2026-11-30",
+    "type": "Government register"
+  },
+  {
+    "id": "S215",
+    "publisher": "Boardroom Alpha (mirror of Honeywell Form 10-K filed with the SEC)",
+    "title": "Honeywell International Inc. Form 10-K for fiscal year 2025 (net sales $37,442 million; approximately 101,000 employees; principal offices Charlotte, NC). Read on a mirror, not on sec.gov.",
+    "url": "https://www.boardroomalpha.com/sec/hon-10-k-2026-02-17-0000773840-26-000013",
+    "source_date": "2026-02-17",
+    "access_date": "2026-11-30",
+    "type": "Regulatory filing (mirror)"
+  },
+  {
+    "id": "S216",
+    "publisher": "Honeywell",
+    "title": "Honeywell Aerospace completes spin-off from Honeywell Technologies and begins trading on Nasdaq",
+    "url": "https://honeywell.com/us/en/news/press-releases/2026/06/honeywell-aerospace-completes-spin-off-from-honeywell-technologies-and-begins-trading-on-nasdaq",
+    "source_date": "2026-06-29",
+    "access_date": "2026-11-30",
+    "type": "Company press release"
+  },
+  {
+    "id": "S217",
+    "publisher": "ThermGAS",
+    "title": "Company history (Thermal Gas Systems founded in the late 1980s; later acquired by ThermGAS; no staff or sales figures given)",
+    "url": "https://thermgas.com/pages/company-history",
+    "source_date": "N/A",
+    "access_date": "2026-11-30",
+    "type": "Company page"
+  },
+  {
     "id": "M01",
     "publisher": "U.S. Census Bureau",
     "title": "2022 NAICS Descriptions (official definitions for 3254, 325411-325414)",
