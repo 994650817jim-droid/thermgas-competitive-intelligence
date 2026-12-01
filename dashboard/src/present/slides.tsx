@@ -30,7 +30,7 @@ const D = (ms: number) => ({ ['--d' as any]: `${ms}ms` });
 export type Tone = 'navy' | 'night' | 'paper' | 'white';
 /** The three directions explored before the mix was chosen (see #/present?lab=1). */
 export type Theme = 'A' | 'B' | 'C';
-const TONE: Record<string, Tone> = { cover: 'navy', decision: 'navy', map: 'night' };
+const TONE: Record<string, Tone> = { cover: 'navy', conclusion: 'navy', map: 'night' };
 const THEME_TONE: Record<Theme, (id: string) => Tone> = {
   A: id => (id === 'cover' ? 'navy' : 'paper'),
   B: () => 'night',
@@ -159,7 +159,7 @@ function Takeaway({ print }: SlideProps) {
   const rows: { n: string; h: string; t: string; ev: Evidence }[] = [
     { n: String(direct.length), h: 'direct rivals in battery DMC monitoring', t: direct.map(d => shortName(d.id).replace(' / RKI', '')).join(' and '), ev: 'Verified' },
     { n: '0', h: 'named U.S. battery-plant cases in reviewed sources', t: 'Public search result, not proof that no customers exist.', ev: 'Unknown' },
-    { n: fmt(q1.est_50plus), h: 'larger pharma plants: a first outreach list', t: `Of ${fmt(q1.est)} U.S. plants. A list to call, not a market size.`, ev: 'Inferred' },
+    { n: fmt(q1.est_50plus), h: 'pharma establishments with 50+ employees', t: `Of ${fmt(q1.est)} U.S. establishments. Not verified detector buyers.`, ev: 'Inferred' },
   ];
   return (
     <Frame id="takeaway" print={print} src={['S22', 'S52', 'S39', 'M02', 'M03', 'S223']}>
@@ -402,7 +402,7 @@ function Pharma({ step, print }: SlideProps) {
         </div>
         <ol className="ph-chain">
           <li className="on"><b>{fmt(q1.est)}</b><div><h3>plants in two Census industry codes</h3><p>{codes.map(c => `${c.title.replace(/ \(.*\)/, '').replace(' Manufacturing', '')}: ${fmt(c.est)}`).join('. ')}.</p></div><Ev k="Verified" /></li>
-          <li className={s >= 1 ? 'on' : 'off'}><b>{fmt(q1.est_50plus)}</b><div><h3>have 50 or more staff</h3><p>Our proxy for a plant with its own chiller plant.</p></div><Ev k="Inferred" /></li>
+          <li className={s >= 1 ? 'on' : 'off'}><b>{fmt(q1.est_50plus)}</b><div><h3>have 50 or more staff</h3><p>Employee count does not establish chiller ownership.</p></div><Ev k="Inferred" /></li>
           <li className={s >= 1 ? 'on gap' : 'off gap'}><b>?</b><div><h3>have refrigerant systems that need monitoring</h3><p>No public data found.</p></div><Ev k="Unknown" /></li>
           <li className={s >= 1 ? 'on gap' : 'off gap'}><b>?</b><div><h3>have a buyer who budgets for it</h3><p>No public data found. Interviews would answer this.</p></div><Ev k="Unknown" /></li>
         </ol>
@@ -443,7 +443,7 @@ function PharmaRivals({ step, setStep, print }: SlideProps) {
           </section>
         ))}
         <div className="pr-rule">
-          <span className="pr-rule-k">EPA rule to watch</span>
+          <span className="pr-rule-k">Regulatory scope</span>
           <p>{R.rule.short} <em>Coverage is site by site.</em></p>
           <Ev k="Verified" />
         </div>
