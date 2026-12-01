@@ -165,25 +165,31 @@ describe('pharma numbers', () => {
 
 describe('deck content', () => {
   const all = deck.slides;
-  it('has exactly twelve slides, four per speaker, in speaker order', () => {
+  it('has exactly twelve slides, with the short opening assigned to speaker one', () => {
     expect(all).toHaveLength(12);
-    expect(all.map(s => s.speaker)).toEqual([1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]);
+    expect(all.map(s => s.speaker)).toEqual([1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3]);
     expect(new Set(all.map(s => s.id)).size).toBe(12);
   });
   it('gives competitors and pharma the weight the brief asks for', () => {
-    expect(all.filter(s => s.speaker === 1).map(s => s.id)).toEqual(['cover', 'takeaway', 'landscape', 'rivals']);
-    expect(all.filter(s => s.speaker === 2).map(s => s.id)).toEqual(['jobs', 'map', 'pharma', 'privals']);
-    expect(deck.speakers.map(s => s.section)).toEqual(['Competitors', 'Pharma and the U.S. market', 'Recommendations']);
+    expect(all.filter(s => s.speaker === 1).map(s => s.id)).toEqual(['cover', 'takeaway']);
+    expect(all.filter(s => s.speaker === 2).map(s => s.id)).toEqual(['landscape', 'rivals', 'jobs', 'map', 'pharma']);
+    expect(all.filter(s => s.speaker === 3).map(s => s.id)).toEqual(['privals', 'compare', 'case', 'evidence', 'conclusion']);
+    expect(deck.speakers.map(s => s.section)).toEqual(['Introduction and main findings', 'Competitive landscape and pharmaceutical market', 'Pharma competitors, evidence and conclusions']);
   });
-  it('has two scripts: about 7.5 minutes and about 5 minutes, split evenly', () => {
-    expect(all.reduce((a, s) => a + s.seconds, 0)).toBe(deck.modes.exec.target_seconds);
-    expect(all.reduce((a, s) => a + s.seconds_express, 0)).toBe(deck.modes.express.target_seconds);
-    expect(deck.modes.exec.target_seconds).toBeGreaterThanOrEqual(420); expect(deck.modes.exec.target_seconds).toBeLessThanOrEqual(480);
-    expect(deck.modes.express.target_seconds).toBe(300);
-    for (const n of [1, 2, 3]) {
-      expect(all.filter(s => s.speaker === n).reduce((a, s) => a + s.seconds, 0)).toBe(150);
-      expect(all.filter(s => s.speaker === n).reduce((a, s) => a + s.seconds_express, 0)).toBe(100);
-    }
+  it('has a 10-minute main presentation, with 1:30 / 4:00 / 4:30 speaker shares', () => {
+    expect(all.reduce((a, x) => a + x.seconds, 0)).toBe(600);
+    expect(all.reduce((a, x) => a + x.seconds_express, 0)).toBe(420);
+    expect(deck.modes.exec.target_seconds).toBe(600);
+    expect(deck.modes.express.target_seconds).toBe(420);
+    const totals = [1, 2, 3].map(n => all.filter(x => x.speaker === n).reduce((a, x) => a + x.seconds, 0));
+    expect(totals).toEqual([90, 240, 270]);
+  });
+  it('reports research findings, not recommendations or a management request', () => {
+    expect(all.map(x => x.id)).toEqual(['cover', 'takeaway', 'landscape', 'rivals', 'jobs', 'map', 'pharma', 'privals', 'compare', 'case', 'evidence', 'conclusion']);
+    const text = JSON.stringify(all);
+    expect(text).not.toMatch(/we recommend|approve a 30-day|90-day action|pilot spending|where thermgas can win/i);
+    expect(text).toMatch(/GSK/);
+    expect(text).toMatch(/pharma/);
   });
   it('can be spoken at a calm pace in both versions', () => {
     all.forEach(s => {
@@ -194,7 +200,7 @@ describe('deck content', () => {
   });
   it('gives every slide click cues and key facts, and hands over in words', () => {
     all.forEach(s => { expect(s.cue.length, s.id).toBeGreaterThan(10); expect(s.key.length, s.id).toBeGreaterThan(10); });
-    for (const i of [3, 7]) { const h = (all[i] as any).handoff as string; expect(h).toBeTruthy(); expect(all[i].say).toContain(h); expect(all[i].express).toContain(h); }
+    for (const i of [1, 6]) { const h = (all[i] as any).handoff as string; expect(h).toBeTruthy(); expect(all[i].say).toContain(h); expect(all[i].express).toContain(h); }
   });
   it('has no placeholder names or leftovers', () => {
     const strings: string[] = [];
@@ -204,21 +210,22 @@ describe('deck content', () => {
   });
   it('quotes only numbers that are in the data', () => {
     const say = (id: string) => { const s = all.find(x => x.id === id)!; return `${s.title} ${s.say} ${s.express} ${s.key}`; };
-    expect(say('landscape')).toContain('eleven'); expect(competitors.filter(c => c.id !== 'thermgas')).toHaveLength(11);
+    expect(competitors.filter(c => c.id !== 'thermgas')).toHaveLength(11);
     expect(say('takeaway')).toContain(`${q1.est_50plus}`); expect(say('takeaway')).toContain(q1.est.toLocaleString('en-US'));
     for (const p of PHARMA_TOP) expect(say('map'), p.code).toContain(`${p.n}`);
     expect(say('map')).toContain(`${layerValue('pharma', 'GA')}`);
-    expect(say('pharma')).toContain(`${q1.est_50plus}`); expect(say('pharma')).toContain(`${q1.size['<5']}`);
+    expect(say('pharma')).toContain(`${q1.est_50plus}`);
     expect(market.q3.national.text).toContain('$135.8B across 178 projects');
     expect(market.q2.markets[0].rows).toHaveLength(4);
     expect((market.q2.markets[1].rows as any[]).filter(r => /mass production started|official production launch/i.test(r.status))).toHaveLength(2);
-    expect(states.find(s => s.code === 'GA')!.battery_cell_plants).toBe(3); expect(say('where')).toContain('41');
-    expect(analysis.roadmap.phases.map((p: any) => p.days)).toEqual(['Days 0-30', 'Days 31-60', 'Days 61-90']);
+    expect(states.find(s => s.code === 'GA')!.battery_cell_plants).toBe(3);
+    expect(say('case')).toMatch(/128 monitoring points/);
+    expect(say('evidence')).toMatch(/January 2027/);
   });
   it('tells the two data center counts apart wherever both appear', () => {
     expect(layerTotal('dc')).not.toBe(178);
     expect(LAYERS.find(l => l.k === 'dc')!.note).toMatch(/wider count than the 178 projects/);
-    expect(deck.appendix.questions.some(q => /543/.test(q.q) && /178/.test(q.q))).toBe(layerTotal('dc') === 543);
+    expect(deck.appendix.questions.some(q => /pharma|pharmaceutical/i.test(q.q))).toBe(true);
   });
 });
 
@@ -232,7 +239,7 @@ describe('claims stay within the evidence', () => {
   it('says "marketed to", not "sold to", where the evidence is marketing and a sales channel', () => {
     const txt = JSON.stringify(deck);
     expect(txt).not.toMatch(/already s(old|ell)s? to U\.S\. battery plants|is it already sold/i);
-    expect(deck.slides.find(s => s.id === 'landscape')!.say).toMatch(/not proof of sales/);
+    expect(deck.slides.find(s => s.id === 'landscape')!.say).toMatch(/not actual sales/);
     expect(analysis.threat_rules.dimensions.battery_gtm.High).toMatch(/marketing AND verified U\.S\./);
   });
   it('does not rank company size or performance without figures', () => {
@@ -245,8 +252,8 @@ describe('claims stay within the evidence', () => {
   it('never turns "not found" into "does not exist", and gives no market size, forecast or assumed cost', () => {
     const txt = JSON.stringify(deck).toLowerCase();
     expect(txt).not.toMatch(/has no customers|no customers exist|tam of|addressable market of|revenue of \$|roi of|cheapest/);
-    expect(txt).toContain('we found no vendor with a public u.s. battery-plant customer');
-    expect(txt).toContain('not a market size');
+    expect(txt).toContain('did not identify a named u.s. battery-plant customer');
+    expect(txt).toContain('not the number of qualified customers');
     const d = analysis.roadmap.decision;
     expect(`${d.upside} ${d.downside}`).not.toMatch(/cheapest|delays customer contact/i);
     expect(d.downside).toMatch(/not estimated/);
@@ -285,9 +292,9 @@ describe('pharma rivals', () => {
     // No refrigerant rival's customer cell names a U.S. site; the one named case (GSK) is in the UK.
     expect(refr.filter((p: any) => !p.us && /\bU\.S\.|United States|America/.test(p.customer.t))).toHaveLength(0);
     expect(refr.find((p: any) => p.id === 'msa').customer.t).toMatch(/GSK.*UK/);
-    expect(say()).toMatch(/GSK, at a site in the UK/);
+    expect(say()).toMatch(/MSA.*UK|UK.*pharma/i);
     expect(R.rule.t).toMatch(/1,500 lb/); expect(R.rule.t).toMatch(/January 1, 2027/); expect(R.rule.t).toMatch(/comfort cooling is not covered/);
-    expect(say()).toMatch(/January 2027/);
+    expect(deck.slides.find(s => s.id === 'evidence')!.say).toMatch(/January 2027/);
     expect(R.rule.sources).toEqual(expect.arrayContaining(['S238', 'S239']));
   });
 });

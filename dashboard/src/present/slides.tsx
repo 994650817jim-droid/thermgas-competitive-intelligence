@@ -30,7 +30,7 @@ const D = (ms: number) => ({ ['--d' as any]: `${ms}ms` });
 export type Tone = 'navy' | 'night' | 'paper' | 'white';
 /** The three directions explored before the mix was chosen (see #/present?lab=1). */
 export type Theme = 'A' | 'B' | 'C';
-const TONE: Record<string, Tone> = { cover: 'navy', decision: 'navy', map: 'night' };
+const TONE: Record<string, Tone> = { cover: 'navy', conclusion: 'navy', map: 'night' };
 const THEME_TONE: Record<Theme, (id: string) => Tone> = {
   A: id => (id === 'cover' ? 'navy' : 'paper'),
   B: () => 'night',
@@ -158,11 +158,11 @@ const q1 = market.q1.adopted_summary;
 function Takeaway({ print }: SlideProps) {
   const rows: { n: string; h: string; t: string; ev: Evidence }[] = [
     { n: String(direct.length), h: 'direct rivals in battery DMC monitoring', t: direct.map(d => shortName(d.id).replace(' / RKI', '')).join(' and '), ev: 'Verified' },
-    { n: '0', h: 'public U.S. battery-plant customers found, for any vendor', t: 'Not found after search. That is not proof none exist.', ev: 'Unknown' },
-    { n: fmt(q1.est_50plus), h: 'larger pharma plants: a first outreach list', t: `Of ${fmt(q1.est)} U.S. plants. A list to call, not a market size.`, ev: 'Inferred' },
+    { n: '0', h: 'named U.S. battery-plant cases in reviewed sources', t: 'Public search result, not proof that no customers exist.', ev: 'Unknown' },
+    { n: fmt(q1.est_50plus), h: 'pharma establishments with 50+ employees', t: `Of ${fmt(q1.est)} U.S. establishments. Not verified detector buyers.`, ev: 'Inferred' },
   ];
   return (
-    <Frame id="takeaway" print={print} src={['S22', 'S52', 'S39', 'M02', 'M03']}>
+    <Frame id="takeaway" print={print} src={['S22', 'S52', 'S39', 'M02', 'M03', 'S223']}>
       <div className="tk-grid">
         <ol className="tk-list">
           {rows.map((r, i) => (
@@ -174,9 +174,9 @@ function Takeaway({ print }: SlideProps) {
           ))}
         </ol>
         <aside className="tk-first sl-in" style={D(520)}>
-          <span>Validate first</span>
-          <p>One tested DMC detection figure.</p>
-          <em>ThermGAS pages show two: 0.5 ppm and 1 ppm. <Src ids={['S01', 'S02']} /></em>
+          <span>Documented pharma use</span>
+          <p>GSK · UK research site</p>
+          <em>MSA/Parasense published a refrigerant-monitoring case study (2019). <Src ids={['S223']} /></em>
         </aside>
       </div>
     </Frame>
@@ -287,7 +287,7 @@ function Rivals({ step, setStep, print }: SlideProps) {
         {row(0, 'What the vendor says', 'Vendor claim', undefined, r => say(r.says))}
         {row(0, 'U.S. sales presence', 'Verified', undefined, r => say(r.here))}
         {row(1, 'Named U.S. battery-plant customer', 'Unknown', 'Not found', r => say(r.customer), 'rv-key')}
-        {row(2, 'Where ThermGAS can win', 'Inferred', undefined, r => rivalFor(r.product)?.short.win, 'rv-win')}
+        {row(2, 'What remains unverified', 'Unknown', undefined, r => ({ ionscience: 'Comparable DMC selectivity and verified site results', riken: 'Comparable DMC limit and named U.S. installation', honeywell: 'Directly comparable DMC concentration readings' } as Record<string, string>)[r.id], 'rv-win')}
       </div>
     </Frame>
   );
@@ -402,7 +402,7 @@ function Pharma({ step, print }: SlideProps) {
         </div>
         <ol className="ph-chain">
           <li className="on"><b>{fmt(q1.est)}</b><div><h3>plants in two Census industry codes</h3><p>{codes.map(c => `${c.title.replace(/ \(.*\)/, '').replace(' Manufacturing', '')}: ${fmt(c.est)}`).join('. ')}.</p></div><Ev k="Verified" /></li>
-          <li className={s >= 1 ? 'on' : 'off'}><b>{fmt(q1.est_50plus)}</b><div><h3>have 50 or more staff</h3><p>Our proxy for a plant with its own chiller plant.</p></div><Ev k="Inferred" /></li>
+          <li className={s >= 1 ? 'on' : 'off'}><b>{fmt(q1.est_50plus)}</b><div><h3>have 50 or more staff</h3><p>Employee count does not establish chiller ownership.</p></div><Ev k="Inferred" /></li>
           <li className={s >= 1 ? 'on gap' : 'off gap'}><b>?</b><div><h3>have refrigerant systems that need monitoring</h3><p>No public data found.</p></div><Ev k="Unknown" /></li>
           <li className={s >= 1 ? 'on gap' : 'off gap'}><b>?</b><div><h3>have a buyer who budgets for it</h3><p>No public data found. Interviews would answer this.</p></div><Ev k="Unknown" /></li>
         </ol>
@@ -443,7 +443,7 @@ function PharmaRivals({ step, setStep, print }: SlideProps) {
           </section>
         ))}
         <div className="pr-rule">
-          <span className="pr-rule-k">EPA rule to watch</span>
+          <span className="pr-rule-k">Regulatory scope</span>
           <p>{R.rule.short} <em>Coverage is site by site.</em></p>
           <Ev k="Verified" />
         </div>
@@ -452,99 +452,97 @@ function PharmaRivals({ step, setStep, print }: SlideProps) {
   );
 }
 
-/* ------------------------------------------------------------------ 09. Advantages vs evidence gaps */
-function Gaps({ print }: SlideProps) {
-  const claims: { h: string; s: string[] }[] = [
-    { h: 'Targets DMC itself, not every solvent in the room', s: ['S02'] },
-    { h: 'No lamp or depletable sensor to replace', s: ['S02', 'S09'] },
-    { h: 'Up to 24 sample points from one analyzer', s: ['S04'] },
-  ];
-  const open: { h: string; t: string; ev: Evidence; s: string[] }[] = [
-    { h: 'DMC detection limit', t: '0.5 ppm on one page, 1 ppm on another', ev: 'Verified', s: ['S01', 'S02'] },
-    { h: 'Flammable-area safety rating', t: 'None found on ThermGAS product pages', ev: 'Unknown', s: ['S03', 'S04'] },
-    { h: 'Price', t: 'Not public', ev: 'Unknown', s: [] },
-    { h: 'U.S. battery customer case', t: 'None found, for any vendor', ev: 'Unknown', s: ['S39'] },
-    { h: 'Independent test', t: 'No side-by-side or lab result found', ev: 'Unknown', s: [] },
-  ];
-  return (
-    <Frame id="gaps" print={print} src={['S01', 'S02', 'S03', 'S04', 'S09', 'S39']} foot="Product statements are the vendor's own. No laboratory testing was performed in this research.">
-      <div className="gp">
-        <svg className="gp-scale" viewBox="0 0 1440 96" aria-hidden>
-          <g className="gp-beam"><path d="M150,40 H1290" /><circle cx="150" cy="40" r="9" /><circle cx="1290" cy="40" r="9" /></g>
-          <path d="M720,40 L694,92 H746 Z" className="gp-pivot" /><circle cx="720" cy="40" r="7" className="gp-pin" />
-        </svg>
-        <section className="gp-side gp-l">
-          <header><b>{claims.length}</b><span>product claims</span><Ev k="Vendor claim" /></header>
-          <ul>{claims.map((c, i) => <li key={c.h} className="sl-in" style={D(100 + i * 100)}><p>{c.h}</p><Src ids={c.s} /></li>)}</ul>
-        </section>
-        <section className="gp-side gp-r">
-          <header><b>{open.length}</b><span>questions a buyer cannot yet check</span></header>
-          <ul>{open.map((o, i) => <li key={o.h} className="sl-in" style={D(200 + i * 100)}><p><b>{o.h}</b>{o.t}</p><Ev k={o.ev}>{o.ev === 'Verified' ? 'Conflict verified' : o.ev === 'Unknown' ? 'Not found' : o.ev}</Ev>{o.s.length > 0 && <Src ids={o.s} />}</li>)}</ul>
-        </section>
-      </div>
-    </Frame>
-  );
-}
+/* ------------------------------------------------------------------ 09. Publicly documented product specifications */
+const REFRIGERANT_SYSTEMS = [
+  { id: 'tg', brand: 'ThermGAS', product: 'Haloguard IR', method: 'Photoacoustic infrared', points: 'Up to 24 sample points', note: 'Product-specific gas support and test basis must be checked', ids: ['S04', 'S08'] },
+  { id: 'msa', brand: 'MSA Safety', product: 'Chillgard 5000', method: 'Photoacoustic infrared', points: 'Up to 16 points', note: 'Configuration and gas-dependent performance', ids: ['S100'] },
+  { id: 'bacharach', brand: 'MSA / Bacharach', product: 'Multi-Zone', method: 'Aspirated NDIR', points: '4–16 zones; expandable to 48 points', note: '1 ppm is a vendor-stated specification', ids: ['S221'] },
+  { id: 'copeland', brand: 'Copeland', product: 'RLDS', method: 'Aspirated NDIR', points: '4–16 zones', note: '1 ppm is a vendor-stated specification', ids: ['S228'] },
+] as const;
 
-/* ------------------------------------------------------------------ 10. Where to start, by job */
-function Where({ step, setStep, print }: SlideProps) {
-  const s = print ? 1 : step;
-  const pharma = s >= 1 ? PHARMA_TOP.map(p => p.code) : [];
-  const pilot = PILOT.slice(0, 4);
-  const ga = layerValue('pharma', 'GA');
+function Compare({ print }: SlideProps) {
+  const [active, setActive] = useState<string>('tg');
+  const current = REFRIGERANT_SYSTEMS.find(p => p.id === active) ?? REFRIGERANT_SYSTEMS[0];
   return (
-    <Frame id="where" print={print} src={['S130', 'S143', 'M21', 'M02', 'M03']} foot="The choice and order of states is the research team's judgment, built on verified plant counts.">
-      <div className="wh-grid">
-        <div className="wh-col">
-          <section className="wh-job a" onClick={e => { e.stopPropagation(); setStep(0); }}>
-            <span className="wh-key"><i className="ring" />Battery DMC pilot<Ev k="Inferred" /></span>
-            <ol>{pilot.map(p => <li key={p.code}><b>{stateByCode[p.code].name}</b>{p.why}</li>)}</ol>
-          </section>
-          <section className={`wh-job b ${s === 0 ? 'wait' : ''}`} onClick={e => { e.stopPropagation(); setStep(1); }}>
-            <span className="wh-key"><i className="fill" />Pharma outreach<Ev k="Inferred" /></span>
-            <ol>
-              {PHARMA_TOP.slice(0, 3).map(p => <li key={p.code}><b>{stateByCode[p.code].name}</b>{fmt(p.n)} plants</li>)}
-              <li><b>{PHARMA_TOP.slice(3).map(p => stateByCode[p.code].name).join(', ')}</b>{PHARMA_TOP.slice(3).map(p => fmt(p.n)).join(' and ')} plants</li>
-              <li><b>Georgia</b>{ga} plants, in the home state</li>
-            </ol>
-          </section>
-        </div>
-        <div className="wh-map">
-          <DeckMap id="wh" plain value={c => (pharma.includes(c) ? 3 : 0)} max={3} rings={pilot.map(p => p.code)}
-            labels={{ GA: { text: s >= 1 ? `Georgia: home, ${ga} pharma plants` : 'Georgia: home state', dx: s >= 1 ? 60 : 132, dy: s >= 1 ? 78 : 44 } }} />
-        </div>
-      </div>
-    </Frame>
-  );
-}
-
-/* ------------------------------------------------------------------ 11. 30 / 60 / 90 day plan */
-const phases: any[] = analysis.roadmap.phases;
-function Roadmap({ step, setStep, print }: SlideProps) {
-  const s = print ? phases.length - 1 : step;
-  return (
-    <Frame id="roadmap" print={print} src={['S01', 'S02', 'S22', 'S52', 'S39']} foot={analysis.roadmap.status_note}>
-      <div className="rm">
-        <div className="rm-line" aria-hidden><i style={{ width: `${((s + 1) / phases.length) * 100}%` }} /></div>
-        <div className="rm-grid">
-          {phases.map((p, i) => (
-            <section key={p.id} data-phase={p.id} className={`rm-col ${i <= s ? 'on' : 'off'} ${i === s ? 'cur' : ''}`} onClick={e => { if (i > s) { e.stopPropagation(); setStep(i); } }}>
-              <div className="rm-days"><b>{p.days.replace('Days ', '')}</b><span>days</span></div>
-              <h3>{p.name}</h3>
-              <div className="rm-more">
-                <ul>{p.items.slice(0, 2).map((it: any) => <li key={it.deliverable}>{it.deliverable}<em>{it.owner_role}</em></li>)}</ul>
-                <div className="rm-gate"><span className="rm-dia" aria-hidden /><b>{p.gate.name.replace(/ \(.*\)$/, '')} · day {p.days.split('-')[1]}</b><p><i>Go if</i> {p.gate.go}</p></div>
-              </div>
-            </section>
+    <Frame id="compare" print={print} src={['S04', 'S100', 'S221', 'S228']}
+      foot="All figures are vendor claims. Different gases, options, installations and test conditions prevent a valid product ranking.">
+      <div className="fc-compare">
+        <div className="fc-specs">
+          <div className="fc-spec-head"><span>Product</span><span>Measurement method</span><span>Published coverage</span></div>
+          {REFRIGERANT_SYSTEMS.map(p => (
+            <button key={p.id} type="button" className={'fc-spec-row ' + (p.id === active ? 'selected' : '')}
+              aria-pressed={active === p.id} onClick={() => setActive(p.id)}>
+              <span><b>{p.brand}</b><small>{p.product}</small></span>
+              <span>{p.method}</span>
+              <span>{p.points}</span>
+            </button>
           ))}
+          <p className="fc-spec-hint">Select a row to see its evidence. The numbers are not a standardized performance test.</p>
         </div>
-        {!print && s > 0 && <button className="fn-reset" onClick={() => setStep(0)}>Start again (R)</button>}
+        <aside className="fc-detail" aria-live="polite">
+          <span className="fc-eyebrow">Published product specification</span>
+          <h3>{current.brand}</h3>
+          <p className="fc-product">{current.product}</p>
+          <div className="fc-detail-rule" />
+          <p className="fc-detail-label">Method</p><p className="fc-detail-data">{current.method}</p>
+          <p className="fc-detail-label">Published coverage</p><p className="fc-detail-data">{current.points}</p>
+          <p className="fc-detail-note">{current.note}</p>
+          <div className="fc-source"><Ev k="Vendor claim" /><Src ids={[...current.ids]} /></div>
+        </aside>
       </div>
     </Frame>
   );
 }
 
-/* ------------------------------------------------------------------ 12. Management decision */
+/* ------------------------------------------------------------------ 10. Published evidence from a pharmaceutical site */
+function PharmaCase({ print }: SlideProps) {
+  return (
+    <Frame id="case" print={print} src={['S223']} foot="MSA Safety / Parasense, published 2019. The site is in the United Kingdom, not a U.S. or ThermGAS installation.">
+      <div className="fc-case">
+        <div className="fc-case-left">
+          <span className="fc-eyebrow">Published application example · 2019</span>
+          <h3>GSK research facility</h3>
+          <p className="fc-case-country">UNITED KINGDOM</p>
+          <p className="fc-case-desc">MSA described refrigerant monitoring at a pharmaceutical research site, including integration with the site's refrigerant-management practices.</p>
+          <div className="fc-source"><Ev k="Verified">Published case</Ev><Src ids={['S223']} /></div>
+        </div>
+        <div className="fc-case-right">
+          <div className="fc-case-stat"><b>2</b><span>Parasense monitoring systems</span></div>
+          <div className="fc-case-stat"><b>16</b><span>channels per system</span></div>
+          <div className="fc-case-stat"><b>128</b><span>monitoring points reported in the case</span></div>
+          <div className="fc-case-take"><b>What this establishes</b><p>Refrigerant monitoring has a documented pharmaceutical use case. It does not establish U.S. adoption or ThermGAS sales.</p></div>
+        </div>
+      </div>
+    </Frame>
+  );
+}
+
+/* ------------------------------------------------------------------ 11. Regulation, coverage and evidence limits */
+function EvidenceLimits({ print }: SlideProps) {
+  const facts = [
+    { tag: 'EPA · 40 CFR 84.108', title: 'Automatic detection for certain covered systems', detail: 'Some existing commercial and industrial process refrigeration systems face a January 1, 2027 deadline.', id: ['S238', 'S239'] },
+    { tag: 'SITE-LEVEL TEST', title: 'Not every pharmaceutical facility is covered', detail: 'Applicability depends on system type, refrigerant, charge size and timing. Ordinary comfort cooling is not automatically in scope.', id: ['S238', 'S239'] },
+    { tag: 'CENSUS LIMIT', title: 'Establishments are not installed detectors', detail: 'The 1,877 and 665 counts do not identify equipment, procurement budgets or actual product buyers.', id: ['M01', 'M02', 'M03'] },
+    { tag: 'PERFORMANCE LIMIT', title: 'Vendor specifications are not independent tests', detail: 'Products use different gases and test setups. Public specifications alone cannot establish which performs best.', id: ['S04', 'S100', 'S221', 'S228'] },
+  ];
+  return (
+    <Frame id="evidence" print={print} src={['S238', 'S239', 'M02', 'S04', 'S100', 'S221', 'S228']}
+      foot="2027 is a regulatory date for covered existing refrigeration equipment, not a mandate for all pharmaceutical sites.">
+      <div className="fc-limits">
+        {facts.map((f, i) => (
+          <article className="fc-limit" key={f.tag}>
+            <span className="fc-limit-num">0{i + 1}</span><span className="fc-eyebrow">{f.tag}</span>
+            <h3>{f.title}</h3><p>{f.detail}</p>
+            <div className="fc-limit-src"><Src ids={f.id} /></div>
+          </article>
+        ))}
+      </div>
+      <div className="fc-limits-bottom">What the evidence cannot determine: the total number of U.S. pharma sites currently buying leak-monitoring systems.</div>
+    </Frame>
+  );
+}
+
+/* ------------------------------------------------------------------ 12. Three findings and questions */
 export function qrMatrix(text: string): boolean[][] {
   const q = qrcode(0, 'M'); q.addData(text); q.make();
   const n = q.getModuleCount();
@@ -554,36 +552,32 @@ function Qr({ text }: { text: string }) {
   const m = useMemo(() => qrMatrix(text), [text]);
   const n = m.length;
   return (
-    <svg className="qr" viewBox={`-4 -4 ${n + 8} ${n + 8}`} role="img" aria-label={`QR code for ${text}`} shapeRendering="crispEdges">
+    <svg className="qr" viewBox={'-4 -4 ' + (n + 8) + ' ' + (n + 8)} role="img" aria-label={'QR code for ' + text} shapeRendering="crispEdges">
       <rect x="-4" y="-4" width={n + 8} height={n + 8} fill="#fff" />
-      {m.flatMap((row, y) => row.map((on, x) => (on ? <rect key={`${x}-${y}`} x={x} y={y} width="1" height="1" fill="#0B1B3A" /> : null)))}
+      {m.flatMap((row, y) => row.map((on, x) => (on ? <rect key={x + '-' + y} x={x} y={y} width="1" height="1" fill="#0B1B3A" /> : null)))}
     </svg>
   );
 }
-function Decision({ open, act, print }: SlideProps) {
-  const d = analysis.roadmap.decision;
+function Conclusion({ open, act, print }: SlideProps) {
   return (
-    <Frame id="decision" bare print={print} src={['S01', 'S02']} foot={`${DISCLAIMER}. Recommendations are proposals, not approved company strategy.`}>
-      <div className="dc-grid">
-        <div className="dc-left">
-          <p className="dc-kick sl-in" style={D(60)}>The decision we ask management to consider</p>
-          <h1 className="dc-title sl-in" style={D(140)}>Approve a 30-day evidence sprint, before any pilot or sales spend.</h1>
-          <dl className="dc-pro sl-in" style={D(280)}>
-            <div><dt>What it buys</dt><dd>{d.upside}</dd></div>
-            <div><dt>What it needs</dt><dd>{d.downside}</dd></div>
-          </dl>
-          {!print && (
-            <div className="dc-btns sl-in" style={D(400)}>
-              <button onClick={() => act?.('appendix')}>Questions (Q)</button>
-              <button onClick={() => open('#/home')}>Open the research dashboard ↗</button>
-            </div>
-          )}
-        </div>
-        <div className="dc-qr sl-in" style={D(240)}>
-          <a href={LIVE_URL} target="_blank" rel="noreferrer" aria-label="Open the live dashboard"><Qr text={LIVE_URL} /></a>
-          <p>Scan for the live dashboard</p>
-          <em>{sources.length} dated sources · {competitors.length - 1} competitors · {products.length} products</em>
-        </div>
+    <Frame id="conclusion" bare print={print} src={['M02', 'M03', 'S223', 'S04', 'S100']}
+      foot={DISCLAIMER + '. Source-based findings, not an approved company analysis or strategy.'}>
+      <div className="fc-final">
+        <section className="fc-final-left">
+          <span className="fc-eyebrow">What our public-source research found</span>
+          <h1>Different monitoring jobs. Different rivals. Real pharma use — but unknown U.S. demand.</h1>
+          <ol>
+            <li><b>Competition</b><span>Battery DMC rivals are not the same as pharma refrigerant rivals.</span></li>
+            <li><b>Pharma geography</b><span>1,877 U.S. establishments; 665 with at least 50 employees (Census 2023).</span></li>
+            <li><b>Evidence</b><span>A UK GSK case documents use; U.S. adoption cannot be quantified from these sources.</span></li>
+          </ol>
+          {!print && <div className="fc-final-actions"><button onClick={() => act?.('appendix')}>Open Q&A (Q)</button><button onClick={() => open('#/home')}>Research dashboard ↗</button></div>}
+        </section>
+        <section className="fc-final-right">
+          <a href={LIVE_URL} target="_blank" rel="noreferrer" aria-label="Open the research dashboard"><Qr text={LIVE_URL} /></a>
+          <h3>Full evidence online</h3>
+          <p>{sources.length} dated source entries · dashboards, maps and methodology</p>
+        </section>
       </div>
     </Frame>
   );
@@ -596,8 +590,8 @@ const LINKS: { l: string; d: string; h: string }[] = [
   { l: 'All company profiles', d: `${competitors.length - 1} competitors with sources`, h: '#/competitive?v=list' },
   { l: 'Pharma plants', d: 'Industry codes and counts by state', h: '#/market?v=pharma' },
   { l: 'California county map', d: 'Where the pharma plants are', h: '#/market?v=state&s=CA&layer=pharma' },
-  { l: 'Data centers, six states', d: 'Projects, value and tax position', h: '#/market?v=dc' },
-  { l: 'All recommendations', d: 'Strengths, weaknesses and six actions', h: '#/competitive?v=strategy' },
+  { l: 'Data centers, six states', d: 'Additional market context (not used in this talk)', h: '#/market?v=dc' },
+  { l: 'Industry comparison', d: 'Public specs of four refrigerant-monitoring products', h: '#/competitive?v=compare' },
   { l: 'Sources and method', d: `${sources.length} sources, exports, data gaps`, h: '#/sources' },
 ];
 function Appendix({ open, print }: SlideProps) {
@@ -619,7 +613,7 @@ function Appendix({ open, print }: SlideProps) {
 
 export const BODY: Record<string, (p: SlideProps) => JSX.Element> = {
   cover: Cover, takeaway: Takeaway, landscape: Landscape, rivals: Rivals, jobs: Jobs, map: UsMap,
-  pharma: Pharma, privals: PharmaRivals, gaps: Gaps, where: Where, roadmap: Roadmap, decision: Decision, appendix: Appendix,
+  pharma: Pharma, privals: PharmaRivals, compare: Compare, case: PharmaCase, evidence: EvidenceLimits, conclusion: Conclusion, appendix: Appendix,
 };
 /** Slide ids in order, with the Q&A appendix last. `STEPS[i]` is the number of extra clicks on slide i. */
 export const IDS = [...SLIDES.map(s => s.id), deck.appendix.id];
