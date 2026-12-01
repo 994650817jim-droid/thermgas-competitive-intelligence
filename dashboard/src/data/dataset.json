@@ -4605,9 +4605,10 @@
    "decision": {
     "question": "Should ThermGAS commit to a validation-first U.S. battery pilot program, starting with a 30-day evidence sprint before any pilot hardware or sales spend?",
     "proposal": "30-day evidence sprint, then decide on a pilot (research team's proposal)",
-    "upside": "Cheapest way to fix the credibility gaps before spending on a site; keeps a clear Go / No-Go at Day 30.",
-    "downside": "Delays customer contact by about a month; depends on ThermGAS engineering availability.",
-    "short": "Approve a 30-day evidence step before any pilot or sales spend"
+    "upside": "Fixes the credibility gaps before any money is spent on a site, and keeps a clear go or no-go at day 30.",
+    "downside": "Needs ThermGAS engineering time for the tests. Cost and effort were not estimated in this research.",
+    "short": "Approve a 30-day evidence step before any pilot or sales spend",
+    "note": "Whether customer conversations must wait for the sprint is a management choice; the research does not assume either way."
    },
    "phases": [
     {

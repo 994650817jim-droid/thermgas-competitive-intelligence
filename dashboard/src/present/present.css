@@ -332,3 +332,68 @@ button.ap-link:hover b { text-decoration: underline; } .ap-link b { font: 600 21
 .wh-job.rest { opacity: 1; }
 .rm-gate { min-height: 124px; align-content: start; } .rm .fn-reset { top: 34px; bottom: auto; }
 .fn-sum.off { visibility: hidden; }
+
+
+/* ====================================================================== final polish */
+/* projector readability: larger map labels, legends and side lists */
+.sl-rail { font-size: 15px; } .sl-sec { font-size: 14px; } .sl-foot { font-size: 15px; }
+.dm-code { font-size: 12.5px; } .dm-code.dim { opacity: .5; } .dm-st.dim { opacity: .34; }
+.tone-night .dm-code { fill: #B9C7E4; } .tone-night .dm-code.inv { fill: #070F22; }
+.dm-call text { font-size: 17px; } .dm-call line { stroke-width: 2; }
+.mp-row { font-size: 22px; padding: 9px 0; } .mp-row b { font-size: 25px; } .mp-row i { font-size: 15px; }
+.mp-legend { font-size: 15.5px; } .mp-legend i { width: 34px; height: 13px; } .mp-note { font-size: 16px; line-height: 1.42; color: var(--tx); }
+.mp-layers button { font-size: 17.5px; padding: 10px 6px; } .mp-total span { font-size: 19px; color: var(--tx); }
+.wh-job li { font-size: 19px; grid-template-columns: 190px 1fr; padding: 7px 0; } .wh-job li b { font-size: 19.5px; } .wh-key { font-size: 27px; }
+.wh-grid { grid-template-columns: 590px 1fr; gap: 36px; }
+
+/* PDF: real links to each source */
+.sl-links { flex: none; display: flex; gap: 8px; align-items: baseline; font-size: 13.5px; color: var(--mut); }
+.sl-links a { color: var(--acc); text-decoration: underline; font-weight: 600; }
+.dc-qr a { display: block; }
+
+/* takeaway: a four-figure number needs a smaller size */
+.tk-list li > b.sm { font-size: 92px; } .tk-list li { grid-template-columns: 210px 1fr auto; }
+
+/* 04 evidence ladder for the three rivals */
+.rv { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.rv-row { flex: 1; display: grid; grid-template-columns: 300px repeat(3, minmax(0, 1fr)); column-gap: 30px; align-items: center; border-bottom: 1px solid var(--line); transition: opacity 400ms; }
+.rv-row.off { opacity: .13; cursor: pointer; }
+.rv-head { flex: none; padding-bottom: 12px; border-bottom: 2px solid var(--fg); align-items: end; }
+.rv-head .rv-cell { display: flex; align-items: center; gap: 14px; } .rv-head h3 { font-size: 31px; }
+.rv-lbl { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; } .rv-lbl b { font: 600 20px/1.25 Poppins, sans-serif; color: var(--fg); }
+.rv-cell { font-size: 19.5px; line-height: 1.38; color: var(--tx); }
+.rv-key { background: #FBF3E3; margin: 0 -18px; padding: 0 18px; border-bottom-color: #E8D3A6; } .rv-key .rv-cell { color: var(--fg); font-weight: 500; }
+.rv-win .rv-cell { color: var(--acc); font-weight: 600; }
+
+/* 07 pharma: size mix and the chain to a first outreach list */
+.ph-grid { flex: 1; display: grid; grid-template-columns: 700px 1fr; gap: 56px; min-height: 0; }
+.ph-chart { position: relative; display: flex; flex-direction: column; }
+.ph-cap { font: 600 13.5px Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); padding-bottom: 10px; border-bottom: 2px solid var(--fg); margin-bottom: 6px; }
+.ph-row { flex: 1; display: grid; grid-template-columns: 150px 1fr 70px; gap: 14px; align-items: center; font-size: 19px; padding-right: 150px; }
+.ph-row span { color: var(--tx); } .ph-row i { height: 62%; min-height: 14px; background: var(--r3); transition: background-color 450ms, opacity 450ms; } .ph-row b { font: 600 20px Poppins, sans-serif; font-variant-numeric: tabular-nums; }
+.ph-chart.split .ph-row.small i { background: #B4BFD0; } .ph-chart.split .ph-row.small { color: var(--mut); } .ph-chart.split .ph-row.small b, .ph-chart.split .ph-row.small span { color: var(--mut); }
+.ph-chart.split .ph-row.big i { background: var(--acc); }
+.ph-brace { position: absolute; right: 0; bottom: 0; height: 54%; width: 136px; border-left: 3px solid var(--acc); padding-left: 14px; display: flex; flex-direction: column; justify-content: center; opacity: 0; transition: opacity 450ms; }
+.ph-chart.split .ph-brace { opacity: 1; } .ph-brace b { font: 600 46px/1 Poppins, sans-serif; color: var(--acc); letter-spacing: -.03em; } .ph-brace span { font-size: 15.5px; line-height: 1.3; margin-top: 6px; }
+.ph-chain { display: flex; flex-direction: column; }
+.ph-chain li { flex: 1; display: grid; grid-template-columns: 150px 1fr auto; gap: 20px; align-items: center; border-top: 1px solid var(--line); transition: opacity 450ms; } .ph-chain li:last-child { border-bottom: 1px solid var(--line); }
+.ph-chain li.off { opacity: .13; }
+.ph-chain li > b { font: 600 60px/1 Poppins, sans-serif; letter-spacing: -.03em; color: var(--acc); } .ph-chain li.gap > b { color: var(--na); }
+.ph-chain h3 { font-size: 24px; line-height: 1.22; } .ph-chain p { font-size: 17.5px; color: var(--mut); margin-top: 4px; }
+
+/* 08 four markets, slimmer: signal and limit only */
+.fm-head, .fm-row { grid-template-columns: 420px 1.25fr 1fr; gap: 36px; }
+.fm-name > div p { font-size: 16.5px; color: var(--mut); margin-top: 2px; } .fm-name h3 { font-size: 28px; }
+.fm-sig { grid-template-columns: 210px 1fr; } .fm-sig b { font-size: 60px; min-width: 0; } .fm-sig > span { font-size: 18.5px; line-height: 1.34; }
+.fm-lim p { font-size: 18.5px; }
+.fm-row.lead { background: var(--acc-soft); margin: 0 -18px; padding: 0 18px; } .fm-row.lead .fm-sig b { color: var(--acc); }
+
+/* 11 roadmap: two deliverables per phase leave room to read the gate */
+.rm-col li { font-size: 20px; padding: 12px 0; } .rm-col li em { font-size: 16px; } .rm-gate p { font-size: 17px; } .rm-gate b { font-size: 14.5px; }
+
+/* fixes after the rendered review of the polish pass */
+.fm-row.lead { background: none; margin: 0; padding: 0; }
+.fm-row.fm-lead { background: var(--acc-soft); margin: 0 -18px; padding: 0 18px; } .fm-row.fm-lead .fm-sig b { color: var(--acc); }
+.mp-map { position: relative; } .mp-map .mp-back { position: absolute; left: 0; bottom: 0; background: var(--bg); }
+.mp-side { gap: 12px; } .mp-total b { font-size: 70px; } .mp-row { font-size: 21px; padding: 7px 0; } .mp-row b { font-size: 23px; }
+.wh-key .ev { margin-left: auto; } .wh-job li { padding: 6px 0; } .wh-col { gap: 14px; }

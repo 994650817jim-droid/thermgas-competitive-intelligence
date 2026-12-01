@@ -4,8 +4,8 @@ import usmap from '../data/usmap.json';
 /** Map layers used in the presentation. Every value is read from the research data, never typed in. */
 export type Layer = 'dc' | 'pharma' | 'battery' | 'fab';
 export const LAYERS: { k: Layer; label: string; unit: string; sources: string[]; note: string }[] = [
-  { k: 'dc', label: 'Data centers', unit: 'projects', sources: ['M31'], note: 'Projects in a public tracker, compiled April 2026: announced, planned and under construction.' },
-  { k: 'pharma', label: 'Pharma plants', unit: 'plants', sources: ['M02', 'M03'], note: `Census County Business Patterns 2023, industry codes 325412 and 325414. State figures add to ${market.q1.adopted_summary.states_sum.toLocaleString('en-US')} of the ${market.q1.adopted_summary.est.toLocaleString('en-US')} national total, because some state cells are not published.` },
+  { k: 'dc', label: 'Data centers', unit: 'projects', sources: ['M31'], note: 'Every project in a public tracker (April 2026): announced, planned or under construction. A wider count than the 178 projects that started construction in Jan to Sep 2026.' },
+  { k: 'pharma', label: 'Pharma plants', unit: 'plants', sources: ['M02', 'M03'], note: `Census County Business Patterns 2023, two industry codes. States add to ${market.q1.adopted_summary.states_sum.toLocaleString('en-US')} of the ${market.q1.adopted_summary.est.toLocaleString('en-US')} national total: some state cells are not published.` },
   { k: 'battery', label: 'Battery plants', unit: 'plants', sources: ['S130'], note: 'U.S. DOE list of active and planned cell plants. Some are delayed or idle.' },
   { k: 'fab', label: 'Chip fabs', unit: 'projects', sources: ['M14'], note: 'Named CHIPS Act mega-projects tracked in this research.' },
 ];
@@ -29,6 +29,13 @@ export const topStates = (layer: Layer, n = 5) =>
 export const RAMP = ['#DCE8FA', '#A9C6F2', '#6F9EE3', '#3A75CF', '#17489A'];
 export const rampIndex = (v: number, max: number) => (v <= 0 ? -1 : Math.min(4, Math.floor(Math.sqrt(v / max) * 4.99)));
 export const shade = (v: number, max: number) => { const i = rampIndex(v, max); return i < 0 ? null : RAMP[i]; };
+
+/** Pharma: the five states with the most plants, and the national size mix (Census CBP 2023, codes 325412 + 325414). */
+export const PHARMA_TOP: { code: string; n: number }[] = (market.q1.adopted_summary.top_states as any[]).slice(0, 5).map(t => ({ code: t.state, n: t.est }));
+const SIZE_ORDER = ['<5', '5-9', '10-19', '20-49', '50-99', '100-249', '250-499', '500-999', '1000+'];
+export const PHARMA_SIZES: { label: string; n: number; big: boolean }[] = SIZE_ORDER.map(k => ({
+  label: k === '<5' ? 'Under 5' : k === '1000+' ? '1,000 or more' : k.replace('-', ' to '), n: (market.q1.adopted_summary.size as Record<string, number>)[k], big: !['<5', '5-9', '10-19', '20-49'].includes(k),
+}));
 
 /** Data center outreach: the three states the research recommends first, in presentation order. */
 export const FOCUS = ['TX', 'VA', 'GA'] as const;

@@ -6,14 +6,14 @@ Twelve slides, three speakers, four slides each. Open the slides at `#/present`.
 
 | Version | Length | Spoken words | When to use |
 |---|---|---|---|
-| Executive version | 7:30 | 995 | The full talk, with the map and matrix clicks |
-| Express version | 5:00 | 592 | A short slot. Press the down arrow to skip a slide's clicks |
+| Executive version | 7:30 | 1025 | The full talk, with the map and matrix clicks |
+| Express version | 5:00 | 632 | A short slot. Press the down arrow to skip a slide's clicks |
 
 | Speaker | Slides | Section | Executive | Express |
 |---|---|---|---|---|
-| Speaker 1 | 1-4 | Competitive intelligence | 2:30 | 1:40 |
-| Speaker 2 | 5-8 | U.S. market opportunities | 2:30 | 1:40 |
-| Speaker 3 | 9-12 | Strategic recommendations | 2:30 | 1:40 |
+| Speaker 1 | 1-4 | Competitors | 2:30 | 1:40 |
+| Speaker 2 | 5-8 | Pharma and the U.S. market | 2:30 | 1:40 |
+| Speaker 3 | 9-12 | Recommendations | 2:30 | 1:40 |
 
 **Keys.** Right arrow or Space: next click, then next slide. Left arrow: back. Down arrow: skip to the next slide. R: start the current slide again. O: overview. N: notes. Q: questions. F: full screen. Esc: exit. The control bar switches between the two scripts.
 
@@ -21,7 +21,7 @@ Twelve slides, three speakers, four slides each. Open the slides at `#/present`.
 
 # Executive version (7:30)
 
-## Speaker 1: Competitive intelligence
+## Speaker 1: Competitors
 
 ### 01. U.S. Market Intelligence
 
@@ -32,74 +32,74 @@ Good morning. We are three analysts from the Northeastern MSBA program. Over the
 > **Clicks:** No click. Wait for the room, then start.
 > **Key facts:** Independent student research. Public sources only.
 
-### 02. Two direct rivals, no public U.S. customer found, and one step to take first
+### 02. Two direct rivals, no public U.S. customer found, and 665 pharma plants to call first
 
 *35 seconds, ends by 0:55, no clicks.*
 
-Here is the answer first. In battery plants, only two rivals do the same job as ThermGAS, and we found no vendor with a public U.S. customer. So the first reference site is still open. In the established business, data center construction is where activity is highest, and we would start in Texas, Virginia and Georgia. What we recommend validating first is small: one tested detection figure for DMC. Everything else in this talk supports those three points.
+Here is the answer first. In battery plants, only two rivals do the same job as ThermGAS, and we found no vendor with a public U.S. battery-plant customer. So the first reference site is still open. In the established business, we looked hardest at pharmaceutical plants. There are 1,877 in the United States, and the 665 larger ones make a practical first outreach list. And what we recommend validating first is small: one tested detection figure for DMC.
 
 > **Clicks:** No click. Read the headline once, slowly.
-> **Key facts:** 2 direct rivals. 0 public U.S. battery references found. Texas, Virginia, Georgia.
+> **Key facts:** 2 direct rivals. 0 public U.S. battery-plant customers found. 665 of 1,877 pharma plants have 50 or more staff.
 
-### 03. ThermGAS serves two different monitoring jobs
+### 03. Only two rivals do the same job and market it to U.S. battery plants
 
-*40 seconds, ends by 1:35, 1 click on this slide.*
+*45 seconds, ends by 1:40, 3 clicks on this slide.*
 
-Before the detail, one clarification. ThermGAS serves two different monitoring jobs. On the left, battery plants. The job is measuring DMC, a flammable solvent vapor in the electrolyte. This is a new application for ThermGAS, and it is where our competitor analysis applies. On the right, data centers, pharma plants and chip fabs. The job is refrigerant and specialty-gas leak monitoring, the company's established business. The rivals there are different, for example MSA. So we never mix the two.
-
-> **Clicks:** Click once when you say: on the right.
-> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business.
-
-### 04. Only two products do the same job and already sell to U.S. battery plants
-
-*55 seconds, ends by 2:30, 3 clicks on this slide.*
-
-For the battery job we researched eleven companies and placed every product with two questions. Going up: does it do the same job as ThermGAS? Going right: is it already sold to U.S. battery plants? ION Science is first. It lists lithium-ion manufacturing as an application, and it has a Texas office with dealers in ten states. Riken Keiki is second. Its official battery page names electrolyte filling and DMC, and it sells here through RKI in California. Honeywell is different. Its system detects a venting event. It does not report how much DMC is in the room, so it competes for the budget, not the job. One caution: vendors use different units and test conditions, so we do not rank performance. My teammate will now take the market.
+We start with competitors, for one job: monitoring DMC vapor in battery plants. We researched eleven companies and placed every product with two questions. Going up: does it do the same job as ThermGAS? Going right: does the vendor market it to battery plants, and does it have a U.S. sales channel? ION Science and Riken Keiki answer yes to both. Honeywell is different. Its system detects a venting event. It does not report how much DMC is in the room, so it competes for the budget, not the job. Note what the right-hand axis is: marketing and sales presence. It is not proof of sales.
 
 > **Clicks:** Three clicks: ION Science, Riken Keiki, Honeywell. In the express version press the down arrow to skip them.
-> **Key facts:** 11 companies researched. ION Science: Texas office, dealers in 10 states. Riken Keiki: sold through RKI, California.
-> **Hand over:** "My teammate will now take the market."
+> **Key facts:** 11 companies researched. The right-hand axis is marketing plus a U.S. sales channel, not sales.
 
-## Speaker 2: U.S. market opportunities
+### 04. All three market to battery makers. None shows a U.S. battery-plant customer.
 
-### 05. Data center projects cluster in Texas, Georgia and Virginia
+*50 seconds, ends by 2:30, 2 clicks on this slide.*
 
-*35 seconds, ends by 3:05, 2 clicks on this slide.*
+So what do we actually know about each rival? We separate three levels of evidence. First, what the vendor says. ION Science lists lithium-ion battery manufacturing as an application. Riken Keiki's battery page names electrolyte filling and DMC. Honeywell sells its system as a gigafactory fire solution. Second, U.S. presence, which we verified for all three. Third, a named U.S. battery-plant customer. We found none, for anyone. Riken claims over ten thousand detectors worldwide, but names no U.S. plant. That leaves an opening, shown in the last row. One caution: vendors use different units, so we do not rank performance. My teammate will now turn to the market.
 
-Thank you. Now the market for the established business. This map shows data center projects by state. Data centers matter because their cooling plants hold refrigerant. Texas has the most projects, 58. Georgia has 43 and Virginia 41. The buttons switch the same map to pharma plants, battery plants and chip fabs, each with its own unit and source. Grey hatching means we found no data. It does not mean nothing is there.
+> **Clicks:** Click 1: the customer row. Click 2: where ThermGAS can win.
+> **Key facts:** ION Science: Texas office, dealers in 10 states. Riken Keiki: sold through RKI, California. Honeywell: one public U.S. site, an energy-storage facility, not a battery plant.
+> **Hand over:** "My teammate will now turn to the market."
 
-> **Clicks:** Click 1: Texas. Click 2: Georgia and Virginia. Switch a layer only if asked.
-> **Key facts:** Texas 58, Georgia 43, Virginia 41 projects.
+## Speaker 2: Pharma and the U.S. market
 
-### 06. Texas is building now, Virginia has announced the most, Georgia is home
+### 05. ThermGAS serves two different monitoring jobs
 
-*45 seconds, ends by 3:50, 3 clicks on this slide.*
+*30 seconds, ends by 3:00, 1 click on this slide.*
 
-Let us look closer at those three. Texas is building now: 26 projects are under construction, worth about 53 billion dollars. Virginia has the largest announced total of the six states we studied, 162 billion, but 100 billion of that is a single planned campus, so we treat it with care. Georgia is home. Service travel is shortest, nine projects are under construction, and the state is repealing its equipment tax exemption. Side by side, the pattern is clear: Texas leads on what is being built, Virginia on what is announced, Georgia on location. Remember, these are construction dollars, not sales.
+Thank you. Before the market numbers, one clarification. ThermGAS serves two different monitoring jobs. On the left, battery plants and DMC: the new application you just heard about. On the right, the established business: refrigerant and specialty-gas monitoring in pharma plants, data centers and chip fabs. The rivals there are a different set, for example MSA, and we did not analyse them in depth. The market work that follows is about this right-hand side.
 
-> **Clicks:** Starts on Texas. Click: Virginia. Click: Georgia. Click: all three side by side.
-> **Key facts:** Texas 26 under construction, $52.9B. Virginia $162.2B announced, $100B one campus. Georgia 9 under construction.
+> **Clicks:** Click once when you say: on the right.
+> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business. Its rivals were not analysed in depth.
 
-### 07. Four growth markets, four different signals
+### 06. Pharma plants concentrate in California and four East Coast states
 
-*30 seconds, ends by 4:20, no clicks.*
+*35 seconds, ends by 3:35, 2 clicks on this slide.*
 
-Data centers are one of four growth markets. Each has a different signal. Data centers: 135.8 billion dollars of construction started this year. Pharma: 1,877 plants in the Census. Chip fabs: four mega-projects. Batteries: two plants confirmed in production. These use different units, so we do not add them up or rank them as market size. Each also has a limit, shown in the last row.
+We looked hardest at pharmaceutical plants. Why pharma? Finished-dose and biological plants depend on cold storage, cleanrooms and chilled water, which means chiller plants and refrigerant to monitor. That link is our reasoning. The count is from the U.S. Census. California has the most plants, 286. New Jersey, Florida, Massachusetts and New York follow, each above one hundred. Georgia, the home state, has 41. The same map switches to data centers, battery plants and chip fabs.
 
-> **Clicks:** No click. Point along the top row, then the bottom row.
-> **Key facts:** $135.8B, 1,877 plants, 4 mega-projects, 2 plants in production. Not comparable.
+> **Clicks:** Click 1: California. Click 2: the four East Coast states. Switch a layer only if asked.
+> **Key facts:** California 286, New Jersey 147, Florida 123, Massachusetts 115, New York 111, Georgia 41.
 
-### 08. Market activity is not yet a qualified opportunity
+### 07. 665 larger plants make a first outreach list, not a market size
 
-*40 seconds, ends by 5:00, 4 clicks on this slide.*
+*50 seconds, ends by 4:25, 1 click on this slide.*
 
-So how does activity become an opportunity? Step one, market activity. That we can measure. Step two, equipment that needs monitoring. That is our reasoning, based on what these sites contain. Step three, a buyer who budgets for it. Unknown. Step four, a qualified opportunity. Unknown. Step five, a pilot. None yet. We found no public data for any conversion between these steps, so every rate is marked unknown. Interviews are how to fill them in. Over to my teammate for what to do about it.
+How many of those plants matter? The Census counts 1,877 plants in the two industry codes we chose: pharmaceutical preparations and biological products. But most are small. Almost five hundred have fewer than five employees. We draw the line at fifty employees. That leaves 665 plants. We treat size as a proxy: a larger plant is more likely to run its own chiller plant. That is our assumption, not a measured fact. From there, the trail stops. We found no public data on which plants have refrigerant systems that need monitoring, or who budgets for it. So 665 is a first outreach list. It is not a market size.
 
-> **Clicks:** Four clicks, one per step. In the express version press the down arrow to show all at once on the PDF, or click fast.
-> **Key facts:** Every conversion rate is Unknown. No market size or sales forecast is given.
+> **Clicks:** Click once when you say: we draw the line at fifty.
+> **Key facts:** 1,877 plants in codes 325412 and 325414. 492 have fewer than 5 staff. 665 have 50 or more.
+
+### 08. Pharma is one of four growth markets, each with a different signal
+
+*35 seconds, ends by 5:00, no clicks.*
+
+Pharma is one of four growth markets, and each has a different signal. Pharma: 1,877 plants. Data centers: 135.8 billion dollars of construction started this year, in 178 projects. That is a different count from the 543 projects on our map, which come from a tracker of everything announced, planned or under construction. Chip fabs: four mega-projects. Batteries: two plants confirmed in production. Different units, so we do not add them up or rank them. Over to my teammate for what to do about it.
+
+> **Clicks:** No click. Point down the left column.
+> **Key facts:** 1,877 plants. $135.8B in 178 projects started in 2026. 543 projects on the map is a different, wider count. 4 mega-projects. 2 plants in production.
 > **Hand over:** "Over to my teammate for what to do about it."
 
-## Speaker 3: Strategic recommendations
+## Speaker 3: Recommendations
 
 ### 09. Three product claims, five questions a buyer cannot yet check
 
@@ -114,10 +114,10 @@ Thank you. So can ThermGAS win in batteries? On the left are its product claims:
 
 *35 seconds, ends by 6:15, 1 click on this slide.*
 
-Where should ThermGAS play first? The answer depends on the job. For a battery DMC pilot, we suggest Georgia first, because it is home and has three cell plants on the federal list. Kansas and North Carolina have plants already in production. For data center outreach, the order is Texas, Virginia, Georgia. Georgia appears in both, which makes it the natural place to begin. The choice of states is our judgment, built on verified counts.
+Where should ThermGAS start? It depends on the job. For a battery DMC pilot, we suggest Georgia first, because it is home and has three cell plants on the federal list. Kansas and North Carolina have plants already in production. For pharma outreach, the plants are where the map showed: California, New Jersey, Florida, Massachusetts and New York. Georgia has 41 pharma plants, close enough to visit first. The choice of states is our judgment, built on verified counts.
 
-> **Clicks:** Starts on the battery states. Click once for data centers.
-> **Key facts:** Georgia is in both lists. The ranking is the team's judgment.
+> **Clicks:** Starts on the battery states. Click once for pharma.
+> **Key facts:** Georgia: 3 battery plants and 41 pharma plants. The ranking is the team's judgment.
 
 ### 11. A 90-day plan with a decision point every 30 days
 
@@ -126,22 +126,22 @@ Where should ThermGAS play first? The answer depends on the job. For a battery D
 Here is the plan we propose: ninety days, with a decision point every thirty. Days zero to thirty: fix the evidence. Publish one tested DMC specification and write the flammable-area position. The suggested owner is the applications engineering lead. If the lab results contradict the claim, stop here. Days thirty-one to sixty: test the message in five to eight buyer interviews, and line up a pilot site in Georgia or the Southeast. Days sixty-one to ninety: install one analyzer next to the customer's existing detector and log the results. Each phase has a deliverable and a go or no-go test. These are our proposals, not approved company plans.
 
 > **Clicks:** Click 1: days 31 to 60. Click 2: days 61 to 90. Press R to start the timeline again.
-> **Key facts:** Go or no-go at day 30, 60 and 90. Owner entries are suggested roles, not named people.
+> **Key facts:** Go or no-go at day 30, 60 and 90. Owner entries are suggested roles, not named people. The third deliverable of each phase is in the dashboard, not on the slide.
 
 ### 12. One decision: approve a 30-day evidence sprint
 
 *25 seconds, ends by 7:30, no clicks.*
 
-To close. We ask management to consider one small step: approve the thirty-day evidence sprint before any pilot or sales spending. It is the cheapest way to turn a claim into something a buyer can check. Everything you saw is in the live dashboard, and every number links to a dated source. Scan the code to open it. Thank you. We welcome your questions.
+To close. We ask management to consider one step: approve the thirty-day evidence sprint before any pilot or sales spending. It turns a claim into something a buyer can check, before money is spent on a site. We did not estimate what it costs. The live dashboard has everything you saw, with its sources. Scan the code to open it. Thank you. We welcome your questions.
 
 > **Clicks:** Leave this slide up during questions. Press Q for the question links.
-> **Key facts:** The ask is a 30-day step, before any pilot hardware or sales spend.
+> **Key facts:** The ask is a 30-day step. Its cost was not estimated. Whether customer talks wait is management's choice.
 
 ---
 
 # Express version (5:00)
 
-## Speaker 1: Competitive intelligence
+## Speaker 1: Competitors
 
 ### 01. U.S. Market Intelligence
 
@@ -152,74 +152,74 @@ Good morning. We are a student research team from Northeastern. This is independ
 > **Clicks:** No click. Wait for the room, then start.
 > **Key facts:** Independent student research. Public sources only.
 
-### 02. Two direct rivals, no public U.S. customer found, and one step to take first
+### 02. Two direct rivals, no public U.S. customer found, and 665 pharma plants to call first
 
 *22 seconds, ends by 0:34, no clicks.*
 
-Here is the answer first. In battery plants, only two rivals do the same job, and we found no vendor with a public U.S. customer. For data centers, start in Texas, Virginia and Georgia. And the first thing to validate is one tested DMC detection figure.
+Here is the answer first. In battery plants, only two rivals do the same job, and we found no vendor with a public U.S. battery-plant customer. In pharma, 665 larger plants make a first outreach list. And the first thing to validate is one tested DMC detection figure.
 
 > **Clicks:** No click. Read the headline once, slowly.
-> **Key facts:** 2 direct rivals. 0 public U.S. battery references found. Texas, Virginia, Georgia.
+> **Key facts:** 2 direct rivals. 0 public U.S. battery-plant customers found. 665 of 1,877 pharma plants have 50 or more staff.
 
-### 03. ThermGAS serves two different monitoring jobs
+### 03. Only two rivals do the same job and market it to U.S. battery plants
 
-*26 seconds, ends by 1:00, 1 click on this slide.*
+*32 seconds, ends by 1:06, 3 clicks on this slide.*
 
-One clarification. ThermGAS serves two different jobs. In battery plants, the job is measuring DMC, a flammable solvent vapor. That is new for ThermGAS, and our competitor analysis covers it. In data centers, pharma and chip fabs, the job is refrigerant and specialty-gas monitoring, the established business. The rivals there are different, so we keep them apart.
-
-> **Clicks:** Click once when you say: on the right.
-> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business.
-
-### 04. Only two products do the same job and already sell to U.S. battery plants
-
-*40 seconds, ends by 1:40, 3 clicks on this slide.*
-
-For the battery job we placed eleven companies with two questions: does the product do the same job, and is it already sold to U.S. battery plants? Only ION Science and Riken Keiki answer yes to both. Honeywell is close, but its system detects a venting event, not how much DMC is in the room. We do not rank performance, because vendors use different units and test conditions. My teammate will now take the market.
+We start with competitors, for one job: DMC vapor in battery plants. We placed eleven companies with two questions: does the product do the same job, and does the vendor market it to battery plants with a U.S. sales channel? Only ION Science and Riken Keiki answer yes to both. Honeywell detects a venting event, not how much DMC is in the room. The chart shows marketing and presence, not proof of sales.
 
 > **Clicks:** Three clicks: ION Science, Riken Keiki, Honeywell. In the express version press the down arrow to skip them.
-> **Key facts:** 11 companies researched. ION Science: Texas office, dealers in 10 states. Riken Keiki: sold through RKI, California.
-> **Hand over:** "My teammate will now take the market."
+> **Key facts:** 11 companies researched. The right-hand axis is marketing plus a U.S. sales channel, not sales.
 
-## Speaker 2: U.S. market opportunities
+### 04. All three market to battery makers. None shows a U.S. battery-plant customer.
 
-### 05. Data center projects cluster in Texas, Georgia and Virginia
+*34 seconds, ends by 1:40, 2 clicks on this slide.*
 
-*24 seconds, ends by 2:04, 2 clicks on this slide.*
+What do we actually know about each rival? Three levels. What the vendor says: all three market to battery makers. U.S. presence, which we verified: all three have it. And a named U.S. battery-plant customer: we found none, for anyone. That gap is the opening for ThermGAS. We do not rank performance, because vendors use different units and test conditions. My teammate will now turn to the market.
 
-Thank you. This map shows data center projects by state. They matter because cooling plants hold refrigerant. Texas has the most, 58. Georgia has 43 and Virginia 41. The same map switches to pharma, batteries and chip fabs. Grey means no data found, not no activity.
+> **Clicks:** Click 1: the customer row. Click 2: where ThermGAS can win.
+> **Key facts:** ION Science: Texas office, dealers in 10 states. Riken Keiki: sold through RKI, California. Honeywell: one public U.S. site, an energy-storage facility, not a battery plant.
+> **Hand over:** "My teammate will now turn to the market."
 
-> **Clicks:** Click 1: Texas. Click 2: Georgia and Virginia. Switch a layer only if asked.
-> **Key facts:** Texas 58, Georgia 43, Virginia 41 projects.
+## Speaker 2: Pharma and the U.S. market
 
-### 06. Texas is building now, Virginia has announced the most, Georgia is home
+### 05. ThermGAS serves two different monitoring jobs
 
-*30 seconds, ends by 2:34, 3 clicks on this slide.*
+*20 seconds, ends by 2:00, 1 click on this slide.*
 
-Texas is building now: 26 projects under construction, about 53 billion dollars. Virginia has the largest announced total of the six states we studied, 162 billion, but 100 billion is one planned campus. Georgia is home, so service travel is shortest, with nine projects under construction. So our order is Texas, Virginia, Georgia. These are construction dollars, not sales.
+Thank you. One clarification. ThermGAS serves two jobs. Battery DMC, the new application you just heard about. And the established business: refrigerant and specialty-gas monitoring in pharma plants, data centers and chip fabs. Different rivals, not analysed in depth. The market work is about this second job.
 
-> **Clicks:** Starts on Texas. Click: Virginia. Click: Georgia. Click: all three side by side.
-> **Key facts:** Texas 26 under construction, $52.9B. Virginia $162.2B announced, $100B one campus. Georgia 9 under construction.
+> **Clicks:** Click once when you say: on the right.
+> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business. Its rivals were not analysed in depth.
 
-### 07. Four growth markets, four different signals
+### 06. Pharma plants concentrate in California and four East Coast states
 
-*20 seconds, ends by 2:54, no clicks.*
+*24 seconds, ends by 2:24, 2 clicks on this slide.*
 
-There are four growth markets, each with a different signal: construction dollars for data centers, plant counts for pharma, four mega-projects for chips, two producing plants for batteries. Different units, so we do not rank them as market size.
+We looked hardest at pharmaceutical plants, because cold storage and cleanrooms mean chiller plants and refrigerant to monitor. That link is our reasoning. The counts are from the Census. California has the most, 286. New Jersey, Florida, Massachusetts and New York follow. Georgia, the home state, has 41.
 
-> **Clicks:** No click. Point along the top row, then the bottom row.
-> **Key facts:** $135.8B, 1,877 plants, 4 mega-projects, 2 plants in production. Not comparable.
+> **Clicks:** Click 1: California. Click 2: the four East Coast states. Switch a layer only if asked.
+> **Key facts:** California 286, New Jersey 147, Florida 123, Massachusetts 115, New York 111, Georgia 41.
 
-### 08. Market activity is not yet a qualified opportunity
+### 07. 665 larger plants make a first outreach list, not a market size
 
-*26 seconds, ends by 3:20, 4 clicks on this slide.*
+*34 seconds, ends by 2:58, 1 click on this slide.*
 
-How does activity become an opportunity? We can measure activity. We can reason about equipment. But who budgets for monitoring, and how many sites qualify, is unknown. We found no public data for those steps, and we did not invent any. Over to my teammate for what to do next.
+How many of those plants matter? The Census counts 1,877 plants in our two industry codes, but most are small. We draw the line at fifty employees, which leaves 665. Size is our proxy for having a chiller plant. That is an assumption. Beyond that we found no public data on which plants need monitoring or who budgets for it. So 665 is a first outreach list, not a market size.
 
-> **Clicks:** Four clicks, one per step. In the express version press the down arrow to show all at once on the PDF, or click fast.
-> **Key facts:** Every conversion rate is Unknown. No market size or sales forecast is given.
+> **Clicks:** Click once when you say: we draw the line at fifty.
+> **Key facts:** 1,877 plants in codes 325412 and 325414. 492 have fewer than 5 staff. 665 have 50 or more.
+
+### 08. Pharma is one of four growth markets, each with a different signal
+
+*22 seconds, ends by 3:20, no clicks.*
+
+Pharma is one of four growth markets, each with a different signal: plant counts for pharma, construction dollars for data centers, four mega-projects for chips, two producing plants for batteries. Different units, so we do not rank them. Over to my teammate for what to do about it.
+
+> **Clicks:** No click. Point down the left column.
+> **Key facts:** 1,877 plants. $135.8B in 178 projects started in 2026. 543 projects on the map is a different, wider count. 4 mega-projects. 2 plants in production.
 > **Hand over:** "Over to my teammate for what to do about it."
 
-## Speaker 3: Strategic recommendations
+## Speaker 3: Recommendations
 
 ### 09. Three product claims, five questions a buyer cannot yet check
 
@@ -234,10 +234,10 @@ So can ThermGAS win? Its claims are plausible: it targets DMC itself, has no lam
 
 *22 seconds, ends by 4:10, 1 click on this slide.*
 
-Where to play first depends on the job. For a battery DMC pilot: Georgia, the home state, then states with plants already producing. For data centers: Texas, Virginia, Georgia. Georgia is in both, so it is the natural place to begin.
+Where to start depends on the job. For a battery DMC pilot: Georgia, the home state, then states with plants already producing. For pharma outreach: California and four East Coast states, with Georgia's 41 plants as a nearby start. The ranking is our judgment.
 
-> **Clicks:** Starts on the battery states. Click once for data centers.
-> **Key facts:** Georgia is in both lists. The ranking is the team's judgment.
+> **Clicks:** Starts on the battery states. Click once for pharma.
+> **Key facts:** Georgia: 3 battery plants and 41 pharma plants. The ranking is the team's judgment.
 
 ### 11. A 90-day plan with a decision point every 30 days
 
@@ -246,16 +246,16 @@ Where to play first depends on the job. For a battery DMC pilot: Georgia, the ho
 We propose ninety days with a decision point every thirty. First, fix the evidence: one tested DMC specification and a flammable-area position. Second, test the message in buyer interviews and line up a pilot site. Third, start one pilot next to the customer's existing detector. Each phase has an owner role, a deliverable and a go or no-go test. These are proposals, not company plans.
 
 > **Clicks:** Click 1: days 31 to 60. Click 2: days 61 to 90. Press R to start the timeline again.
-> **Key facts:** Go or no-go at day 30, 60 and 90. Owner entries are suggested roles, not named people.
+> **Key facts:** Go or no-go at day 30, 60 and 90. Owner entries are suggested roles, not named people. The third deliverable of each phase is in the dashboard, not on the slide.
 
 ### 12. One decision: approve a 30-day evidence sprint
 
 *17 seconds, ends by 5:00, no clicks.*
 
-To close: we ask you to consider one step. Approve the thirty-day evidence sprint before any pilot or sales spending. The live dashboard is behind this code, with every source. Thank you. Questions are welcome.
+To close: we ask you to consider one step. Approve the thirty-day evidence sprint before any pilot or sales spending. We did not estimate its cost. The live dashboard is behind this code, with every source. Thank you. Questions are welcome.
 
 > **Clicks:** Leave this slide up during questions. Press Q for the question links.
-> **Key facts:** The ask is a 30-day step, before any pilot hardware or sales spend.
+> **Key facts:** The ask is a 30-day step. Its cost was not estimated. Whether customer talks wait is management's choice.
 
 ---
 
@@ -264,8 +264,8 @@ To close: we ask you to consider one step. Approve the thirty-day evidence sprin
 Press Q for the questions slide. Its links open the live dashboard, and "Back to presentation" returns to the slide.
 
 - **How did you pick the pharma industry codes?** From the official Census definitions: 325412 covers finished dosage forms and 325414 covers vaccines and blood fractions. The choice is our reasoning, labeled Inferred.
-- **Are the data center numbers audited?** No. They are announced investment from a project tracker. We checked the incentives and flagship projects against state government sources.
-- **Why no price comparison?** ThermGAS prices are not public, and the competitors' lamp prices are not either. A three-year cost needs real quotes.
-- **Why no market share or market size?** None is published for this market, and we chose not to estimate one.
+- **Who are the rivals in pharma?** A different set from the battery rivals, for example MSA in refrigerant monitoring. We did not analyse them in depth; that is a gap in this research.
+- **Why 543 data center projects on the map but 178 in the text?** 543 is every project in a public tracker: announced, planned and under construction. 178 is a separate count of projects that started construction from January to September 2026.
+- **Why no price comparison, market share or market size?** ThermGAS prices are not public and no market share is published. We chose not to estimate them.
 
 *Independent student research, Northeastern University MSBA. Not an official ThermGAS publication. Recommendations are proposals from the research team, not approved company strategy.*
