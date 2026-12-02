@@ -1,3 +1,5 @@
+import { Drivers, Detection, Opportunity, georgiaAudit, tsmcInvestment } from './GrowthMarkets';
+import './growth.css';
 import { createContext, useContext, useMemo, useState, type ReactNode } from 'react';
 import qrcode from 'qrcode-generator';
 import usmap from '../data/usmap.json';
@@ -29,7 +31,7 @@ const D = (ms: number) => ({ ['--d' as any]: `${ms}ms` });
 export type Tone = 'navy' | 'night' | 'paper' | 'white';
 /** The three directions explored before the mix was chosen (see #/present?lab=1). */
 export type Theme = 'A' | 'B' | 'C';
-const TONE: Record<string, Tone> = { cover: 'navy', decision: 'navy', dcmap: 'night', batterymap: 'night' };
+const TONE: Record<string, Tone> = { cover: 'navy', decision: 'navy', dcmap: 'night', batterymap: 'night', aidrivers: 'night', plantdetection: 'night', opportunity: 'night' };
 const THEME_TONE: Record<Theme, (id: string) => Tone> = {
   A: id => (id === 'cover' ? 'navy' : 'paper'),
   B: () => 'night',
@@ -324,8 +326,8 @@ function DataCenterStates({ step, print }: SlideProps) {
   const arr = DC_STATES.map(code => (market.q3.states as any[]).find(x => x.state === code)!);
   const maxUC = Math.max(...arr.map(x => x.uc_b));
   return (
-    <Frame id="dcstates" print={print} src={['M31', 'M32', 'M33', 'M34']}
-      foot="Announced values include long-term plans. Figures represent project tracker estimates, not completed spending or ThermGAS sales.">
+    <Frame id="dcstates" print={print} src={['M31', 'M32', 'M33', 'M34','M47']}
+      foot={<span>Announced values include long-term plans. Figures represent project tracker estimates, not completed spending or ThermGAS sales. {georgiaAudit.text} <Src ids={georgiaAudit.sources} label="M47 · M31"/></span>}>
       <div className="four-dc">
         <div className="four-dc-top">
           {arr.map((s,i)=><article key={s.state} className={'four-dc-card '+(n<i?'four-muted':'')}>
@@ -393,7 +395,7 @@ function BatteryStatus({ step, print }: SlideProps) {
 
 /* ------------------------------------------------------------------ 07. Named semiconductor fab project groups */
 const FABS = [
- {id:'tsmc',brand:'TSMC',where:'Arizona',amount:'$165B',meaning:'Planned total U.S. expansion',state:'First Arizona fab in production; other phases planned.',ids:['M11','M14']},
+ {id:'tsmc',brand:'TSMC',where:'Arizona',amount:tsmcInvestment.text,meaning:'Announced investment in Arizona',state:'First Arizona fab in production; other phases planned.',ids:[...tsmcInvestment.sources,'M14']},
  {id:'ti',brand:'Texas Instruments',where:'Texas and Utah',amount:'>$60B',meaning:'Announced seven-fab U.S. plan',state:'Sherman SM1 reported initial production; later fabs are future phases.',ids:['M10','M14','M17']},
  {id:'micron',brand:'Micron',where:'Idaho and New York',amount:'>$250B',meaning:'Planned across U.S. sites through 2035',state:'Idaho under development; New York schedule moved to 2030.',ids:['M42','M12','M14','M15']},
  {id:'samsung',brand:'Samsung',where:'Taylor, Texas',amount:'>$37B',meaning:'Announced U.S. investment',state:'Timeline changed; current operating status not confirmed.',ids:['M13','M14']},
@@ -401,7 +403,7 @@ const FABS = [
 function FabProjects({ step, print }: SlideProps) {
  const n = print ? 1 : step;
  return (
-   <Frame id="fabs" print={print} src={['M10','M11','M12','M13','M14','M15','M42']}
+   <Frame id="fabs" print={print} src={['M10',...tsmcInvestment.sources,'M12','M13','M14','M15','M42']}
      foot="Different announcement dates, project scopes and stages. Investment plans are not completed expenditures.">
      <div className="four-fabs">{FABS.map((x,i)=><article key={x.id} className={'four-fab '+(i>1&&n===0?'four-muted':'')}>
         <div className="four-fab-head"><b>{x.brand}</b><span>{x.where}</span></div>
@@ -535,6 +537,9 @@ function Appendix({ open, print }: SlideProps) {
 
 export const BODY: Record<string, (p: SlideProps) => JSX.Element> = {
   cover: Cover, takeaway: Takeaway,
+  aidrivers: ({print}) => <Frame id="aidrivers" print={print} src={SLIDES.find(s=>s.id==='aidrivers')?.sources} foot="September spending is a private construction annual rate. Rack comparison: NVIDIA GB200 NVL72 and Uptime’s 2024 survey. Project examples and the DOE count have different coverage."><Drivers/></Frame>,
+  plantdetection: ({print}) => <Frame id="plantdetection" print={print} src={SLIDES.find(s=>s.id==='plantdetection')?.sources} foot="ASHRAE 15 applies to qualifying machinery rooms. A2L mitigation depends on equipment and charge. Detector counts are Riken Keiki’s industry observation."><Detection/></Frame>,
+  opportunity: ({print}) => <Frame id="opportunity" print={print} src={SLIDES.find(s=>s.id==='opportunity')?.sources} foot={<span>{market.ai_growth.ranks.text} <Src ids={market.ai_growth.ranks.sources} label="M46 · M48"/></span>}><Opportunity/></Frame>,
   dcmap: DataCenterMap, dcstates: DataCenterStates, batterymap: BatteryMap,
   batterystatus: BatteryStatus, fabs: FabProjects, fabgases: FabGases,
   landscape: Landscape, rivals: Rivals, presence: CompetitorPresence,

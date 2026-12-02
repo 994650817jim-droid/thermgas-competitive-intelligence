@@ -505,10 +505,11 @@
             "company": "TSMC Arizona",
             "location": "Phoenix, AZ",
             "state": "AZ",
-            "investment": "$165B total planned U.S. investment (incl. $65B ongoing Phoenix investment); CHIPS award up to $11.565B",
+            "investment": "$265B announced investment in Arizona (July 2026)",
             "status": "First Phoenix fab in volume production since late 2024; expansion adds three fabs, two advanced-packaging plants and an R&D center. Second-fab volume production reported for 2027 (secondary).",
             "sources": [
-              "M11",
+              "M44",
+              "M45",
               "M14"
             ]
           },
@@ -830,5 +831,249 @@
     "CBP 2024 files were not yet released; state cells are partly suppressed.",
     "Samsung Taylor, Hyundai-LG Georgia and LG Arizona operating status could not be confirmed from primary sources.",
     "Micron's $250B figure and the Idaho/New York timing come from trade press, not a company release read in full."
-  ]
+  ],
+  "ai_growth": {
+    "tsmc": {
+      "text": "$265B",
+      "sources": [
+        "M44",
+        "M45"
+      ],
+      "status": "Verified"
+    },
+    "construction": {
+      "text": "$96.5B annual rate of U.S. data center construction, Sept 2026, up 90% in a year",
+      "sources": [
+        "M49"
+      ],
+      "status": "Verified"
+    },
+    "capacity": {
+      "text": "7,481 MW under construction in CBRE’s 8 primary markets, H1 2026",
+      "sources": [
+        "M46"
+      ],
+      "status": "Verified"
+    },
+    "rack": {
+      "text": "An AI rack draws about 120 kW versus about 8 kW for a typical rack",
+      "sources": [
+        "S241",
+        "S242"
+      ],
+      "status": "Verified"
+    },
+    "epa": {
+      "text": "46 U.S. electronics manufacturing facilities reported under EPA Subpart I in 2023",
+      "sources": [
+        "M51"
+      ],
+      "status": "Verified"
+    },
+    "window": {
+      "text": "Fab shell construction has peaked; 2026 to 2030 is the tool move-in and ramp window, when gas detection is installed",
+      "sources": [
+        "M52",
+        "M14"
+      ],
+      "status": "Inferred"
+    },
+    "cells": {
+      "text": "20 lithium-ion cell-plant projects tracked across 12 states",
+      "sources": [
+        "S130",
+        "S143",
+        "M21"
+      ],
+      "status": "Verified"
+    },
+    "sites": {
+      "text": "Selected project sites: former BlueOval SK (KY, TN), Gotion (IL), StarPlus (IN)",
+      "sources": [
+        "S142",
+        "M53",
+        "S130"
+      ],
+      "status": "Verified"
+    },
+    "capex": {
+      "text": "Cloud company capital spending: about $720B to $740B guided for 2026",
+      "sources": [
+        "M50"
+      ],
+      "status": "Verified"
+    },
+    "chillers": {
+      "text": "Common entry point: every one of these plants runs a chiller plant, the same job as a cold-storage machinery room.",
+      "sources": [
+        "M19",
+        "S240"
+      ],
+      "status": "Inferred"
+    },
+    "detectors": {
+      "text": "A single fab alone can install hundreds to thousands of gas detectors.",
+      "sources": [
+        "S243"
+      ],
+      "status": "Vendor claim"
+    },
+    "audit": {
+      "text": "Georgia’s broader statewide study estimated 35 under construction and 249 announced as of December 2025. The tracker records 9 under construction.",
+      "sources": [
+        "M47",
+        "M31"
+      ],
+      "status": "Verified"
+    },
+    "ranks": {
+      "text": "Atlanta ranks first by MW under construction among CBRE’s 8 primary markets (H1 2026). Georgia ranks eighth by 2023 state data center electricity use (EPRI).",
+      "sources": [
+        "M46",
+        "M48"
+      ],
+      "status": "Verified"
+    },
+    "comparison": {
+      "text": "DMC ionizes at about 10.5 eV, near the standard 10.6 eV lamp threshold. Its signal is weak, and IPA cleaning solvent can swamp it.",
+      "sources": [
+        "S02",
+        "S20"
+      ],
+      "status": "Verified"
+    },
+    "context": {
+      "construction": "September preliminary, seasonally adjusted annual rate of private construction spending; 90.3% growth year over year.",
+      "capacity": "Atlanta: 2,882 MW under construction, up 52.3% year over year. The eight-market total is rounded to whole MW.",
+      "rack": "NVIDIA GB200 NVL72 full-rack power density compared with Uptime Institute's 2024 rack-density survey.",
+      "window": "August construction spending on computers, electronics and electrical equipment: $52.3B annual rate, versus $95.4B one year earlier. The timing of tool installation varies by project.",
+      "sites": "The DOE project count and the selected operator examples have different coverage. The BlueOval SK joint venture was split, with Kentucky assigned to Ford and Tennessee to SK On."
+    },
+    "plants": [
+      {
+        "name": "Data center",
+        "points": [
+          {
+            "area": "Central chiller plant",
+            "text": "Refrigerants, R-134a moving to R-513A and R-1234ze. Detection is required in machinery rooms under ASHRAE 15.",
+            "sources": [
+              "S240",
+              "M19",
+              "S249"
+            ],
+            "refrigerant": true
+          },
+          {
+            "area": "Data hall cooling units",
+            "text": "New A2L refrigerants (R-32, R-454B) bring leak detection and mitigation requirements.",
+            "sources": [
+              "S247",
+              "S249"
+            ],
+            "refrigerant": true
+          },
+          {
+            "area": "Lithium-ion UPS battery room",
+            "text": "Electrolyte vapor (DMC) is released before thermal runaway.",
+            "sources": [
+              "S02",
+              "S80"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "On-site substation",
+            "text": "SF6 in switchgear, a potent greenhouse gas.",
+            "sources": [
+              "S248"
+            ],
+            "refrigerant": false
+          }
+        ]
+      },
+      {
+        "name": "Battery plant",
+        "points": [
+          {
+            "area": "Electrolyte storage, mixing and transfer",
+            "text": "DMC, a volatile and highly flammable electrolyte solvent.",
+            "sources": [
+              "S02",
+              "S52"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Cell filling",
+            "text": "DMC vapor at the filling machines.",
+            "sources": [
+              "S52",
+              "S02"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Formation and aging",
+            "text": "Leaking or damaged cells release electrolyte vapor.",
+            "sources": [
+              "S52",
+              "S02"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Dry rooms and process chillers",
+            "text": "Large refrigeration systems keep dry rooms at very low humidity.",
+            "sources": [
+              "S250",
+              "S240"
+            ],
+            "refrigerant": true
+          }
+        ]
+      },
+      {
+        "name": "Semiconductor fab",
+        "points": [
+          {
+            "area": "CVD tools",
+            "text": "NF3 cleans deposition chambers every day; it is toxic.",
+            "sources": [
+              "M18",
+              "M51",
+              "S244"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Etch tools",
+            "text": "C4F6 and other fluorocarbons for advanced etching.",
+            "sources": [
+              "M18",
+              "S244"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Gas cabinets and valve boxes",
+            "text": "Hazardous gases are monitored continuously where they are stored and distributed.",
+            "sources": [
+              "S243",
+              "M18"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Facility and sub-fab chillers",
+            "text": "Refrigerants and fluorinated heat transfer fluids.",
+            "sources": [
+              "M51",
+              "S240"
+            ],
+            "refrigerant": true
+          }
+        ]
+      }
+    ]
+  }
 }

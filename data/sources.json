@@ -1106,5 +1106,185 @@
     "source_date": "2023",
     "access_date": "2026-12-02",
     "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_gaz_place_39.txt"
+  },
+  {
+    "id": "M44",
+    "publisher": "TSMC",
+    "title": "Arizona investment totals $265B after the July 2026 expansion",
+    "source_date": "2026-07-16",
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf#page=7",
+    "type": "Company earnings call",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M45",
+    "publisher": "Nexus Semiconductor",
+    "title": "Every major semiconductor fab in the US: 2026 state-by-state guide",
+    "source_date": "2026-09-15",
+    "url": "https://nexussemiconductor.com/insights/industry/every-major-semiconductor-fab-in-the-us-the-2026-state-by-state-guide/",
+    "type": "Industry guide",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M46",
+    "publisher": "CBRE",
+    "title": "North America Data Center Trends, H1 2026: eight primary markets",
+    "source_date": "2026-08-27",
+    "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026",
+    "type": "Primary market survey",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M47",
+    "publisher": "Georgia Department of Audits and Accounts / University of Georgia",
+    "title": "Data center sales and use tax exemption evaluation: statewide project estimates",
+    "source_date": "2025-12",
+    "url": "https://www.audits.ga.gov/ReportSearch/download/33298#page=11",
+    "type": "State-commissioned evaluation",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M48",
+    "publisher": "EPRI",
+    "title": "Powering Intelligence: 2023 state electricity use in MWh/year (Table A1)",
+    "source_date": "2024-05",
+    "url": "https://restservice.epri.com/publicdownload/000000003002028905/0/Product#page=28",
+    "type": "Research report",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M49",
+    "publisher": "FourWeekMBA / U.S. Census Bureau C30",
+    "title": "September 2026 preliminary private data center construction rate and year-over-year comparison",
+    "source_date": "2026-11",
+    "url": "https://fourweekmba.com/ai-us-data-center-construction-hit-a-record-96-5b-rate/",
+    "type": "Reported Census series",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M50",
+    "publisher": "Value Add VC",
+    "title": "Four hyperscalers' calendar-2026 capex guidance ranges as of October 29",
+    "source_date": "2026-10-29",
+    "url": "https://valueaddvc.com/ai-spending",
+    "type": "Company guidance compilation",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M51",
+    "publisher": "U.S. EPA",
+    "title": "GHGRP electronics manufacturing: 2023 Subpart I facility count",
+    "source_date": "2024-08-16",
+    "url": "https://www.epa.gov/ghgreporting/ghgrp-electronics-manufacturing",
+    "type": "Federal reporting data",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M52",
+    "publisher": "AIStockWire / U.S. Census Bureau",
+    "title": "August 2026 construction spending: computers, electronics and electrical equipment",
+    "source_date": "2026-11-01",
+    "url": "https://aistockwire.com/blog/us-data-center-construction-85-billion-ai-growth-cleanspark-clsk-october-2026",
+    "type": "Reported Census series",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "M53",
+    "publisher": "Gotion Illinois",
+    "title": "Manteno battery manufacturing project",
+    "source_date": "N/A",
+    "url": "https://gotionillinois.com/",
+    "type": "Operator site",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S241",
+    "publisher": "NVIDIA",
+    "title": "Blackwell NVL72 full-rack power density and liquid cooling",
+    "source_date": "N/A",
+    "url": "https://blogs.nvidia.com/blog/blackwell-platform-water-efficiency-liquid-cooling-data-centers-ai-factories",
+    "type": "Manufacturer technical article",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S242",
+    "publisher": "Uptime Institute",
+    "title": "Global Data Center Survey 2024: rack density",
+    "source_date": "2024",
+    "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2024.GlobalDataCenterSurvey.Report.pdf#page=10",
+    "type": "Operator survey",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S243",
+    "publisher": "Riken Keiki via AEI",
+    "title": "Gas detection at semiconductor factories: detector counts and monitoring locations",
+    "source_date": "N/A",
+    "url": "https://aei.dempa.net/archives/3639",
+    "type": "Manufacturer interview",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S244",
+    "publisher": "Honeywell",
+    "title": "Midas gas detector with pyrolyzer for NF3 and fluorocarbons",
+    "source_date": "N/A",
+    "url": "https://buildings.honeywell.com/us/en/products/by-category/sensors/air-quality-sensors/midas-gas-detector-with-pyrolyzer",
+    "type": "Manufacturer product information",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S245",
+    "publisher": "Riken Keiki",
+    "title": "PLU-70 pyrolyzer unit used with GD-70D",
+    "source_date": "N/A",
+    "url": "https://product.rikenkeiki.co.jp/english/products/160.html",
+    "type": "Manufacturer product information",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S246",
+    "publisher": "MSA Safety",
+    "title": "Chillgard 5000 refrigerant gas leak monitor: photoacoustic infrared and building automation interfaces",
+    "source_date": "N/A",
+    "url": "https://us.msasafety.com/Chillgard5000",
+    "type": "Manufacturer product information",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S247",
+    "publisher": "UL Solutions",
+    "title": "Inspecting refrigerant detection systems in HVAC equipment",
+    "source_date": "N/A",
+    "url": "https://www.ul.com/thecodeauthority/news/inspecting-refrigerant-detection-systems-hvac-equipment",
+    "type": "Equipment standards guidance",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S248",
+    "publisher": "U.S. EPA",
+    "title": "Sulfur hexafluoride in electrical transmission and distribution equipment",
+    "source_date": "N/A",
+    "url": "https://www.epa.gov/eps-partnership/sulfur-hexafluoride-sf6-basics",
+    "type": "Federal technical guidance",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S249",
+    "publisher": "MSA Safety",
+    "title": "Data center growth brings new demands for refrigerant leak detection",
+    "source_date": "N/A",
+    "url": "https://blog.msasafety.com/refrigerant-leak-detection-data-center-growth-brings-new-demands-for-refrigerant-leak-detection/",
+    "type": "Manufacturer application article",
+    "access_date": "2026-12-02"
+  },
+  {
+    "id": "S250",
+    "publisher": "Munters",
+    "title": "Battery dry rooms: cooling coils and desiccant dehumidification",
+    "type": "Manufacturer application guide",
+    "url": "https://webdh.munters.com/webdh/BrochureUploads/Brochure-%20Battery%20Dry%20Rooms.pdf",
+    "source_date": "2018",
+    "access_date": "2026-12-02"
   }
 ]

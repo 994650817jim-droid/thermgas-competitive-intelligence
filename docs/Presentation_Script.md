@@ -2,18 +2,18 @@
 
 *Generated from `dashboard/src/present/notes.json` by `scripts/tools/build-script.js`. Edit the notes there, then run `npm run data`.*
 
-12 slides, 3 speakers. Open the slides at `#/present`. The research behind them has 123 dated sources.
+15 slides, 3 speakers. Open the slides at `#/present`. The research behind them has 143 dated sources.
 
 | Version | Length | Spoken words | When to use |
 |---|---|---|---|
-| Full findings | 10:00 | 945 | The full talk, with the map and matrix clicks |
-| Short findings | 7:00 | 395 | A short slot. Press the down arrow to skip a slide's clicks |
+| Full findings | 10:00 | 1063 | The full talk, with the map and matrix clicks |
+| Short findings | 7:00 | 451 | A short slot. Press the down arrow to skip a slide's clicks |
 
 | Speaker | Slides | Section | Executive | Express |
 |---|---|---|---|---|
 | Speaker 1 | 1-2 | Introduction & key findings | 1:30 | 1:04 |
-| Speaker 2 | 3-7 | Data centers, batteries & fabs | 4:00 | 2:50 |
-| Speaker 3 | 8-12 | Gas monitoring & competitors | 4:30 | 3:06 |
+| Speaker 2 | 3-10 | Data centers, batteries & fabs | 4:00 | 2:50 |
+| Speaker 3 | 11-15 | Gas monitoring & competitors | 4:30 | 3:06 |
 
 **Keys.** Right arrow or Space: next click, then next slide. Left arrow: back. Down arrow: skip to the next slide. R: start the current slide again. O: overview. N: notes. Q: questions. F: full screen. Esc: exit. The control bar switches between the two scripts.
 
@@ -27,10 +27,10 @@
 
 *60 seconds, ends by 1:00, no clicks.*
 
-Good morning, everyone. Today, we will share the findings from our U.S. market research. We focused on four areas: data centers, battery plants, semiconductor factories, and competitors. For each industry, we looked at where projects are located and what their current status is. For competition, we compared products and the public evidence behind them. Our research uses company documents, government reports, and industry trackers. We catalogued 123 source entries. We will clearly separate announced plans, operating facilities, and actual customer evidence. Now, let me share our main findings.
+Good morning, everyone. Today, we will share the findings from our U.S. market research. We focused on four areas: data centers, battery plants, semiconductor factories, and competitors. For each industry, we looked at where projects are located and what their current status is. For competition, we compared products and the public evidence behind them. Our research uses company documents, government reports, and industry trackers. We catalogued 143 source entries. We will clearly separate announced plans, operating facilities, and actual customer evidence. Now, let me share our main findings.
 
 > **Clicks:** No click. Do not introduce ThermGAS to its own managers.
-> **Key facts:** 123 source entries across the workbook; four research areas.
+> **Key facts:** 143 source entries in the evidence register; four research areas.
 
 ### 02. Three Key Findings Across U.S. Industry
 
@@ -44,55 +44,82 @@ We found three main things. First, Texas leads our data center tracker with 58 p
 
 ## Speaker 2: Data centers, batteries & fabs
 
-### 03. Data Center Projects Cluster in a Few States
+### 03. AI is building three physical markets at once
 
-*45 seconds, ends by 2:15, 2 clicks on this slide.*
+*26 seconds, ends by 1:56, no clicks.*
+
+Trace training, robots and autonomous driving into the buildings they require. Training needs compute and chips. Mobile systems add batteries. The cards give the scale of construction, but a tracked cell project or a corporate investment plan still needs a site-level status check.
+
+> **Clicks:** Trace one driver through its market connections.
+> **Key facts:** Figures describe spending, projects and reporting facilities with distinct scopes.
+
+### 04. Data Center Projects Cluster in a Few States
+
+*31 seconds, ends by 2:27, 2 clicks on this slide.*
 
 Thank you. This map shows projects in a public U.S. data center tracker. Texas leads with 58 projects, followed by Georgia with 43 and Virginia with 41. The dataset includes announced, planned, and under-construction projects, so not all of them are completed facilities. A separate report counts projects that started construction during 2026. Those two project totals use different definitions and should not be combined. This map shows the geographic concentration of activity.
 
 > **Clicks:** Click one: highlight Texas. Click two: Georgia and Virginia.
 > **Key facts:** M31 tracker, not completed-site count.
 
-### 04. Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value
+### 05. Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value
 
-*55 seconds, ends by 3:10, 2 clicks on this slide.*
+*35 seconds, ends by 3:02, 2 clicks on this slide.*
 
 Now we compare the three states. Texas has 26 projects under construction, representing about 52.9 billion dollars in construction value in our tracker. Virginia has the largest announced total among the three states on this slide: 162.2 billion dollars. However, one planned campus accounts for 100 billion of that amount. Georgia has 43 projects overall, with nine under construction. This shows why project totals, announced amounts, and work already underway are different measurements. None of these investment numbers is a ThermGAS sales estimate.
 
 > **Clicks:** Reveal each state in order. Flag Virginia's large planned project.
 > **Key facts:** TX: 26 projects under construction, valued at $52.9B. VA: $162.2B announced. GA: 9 projects under construction.
 
-### 05. Battery Plant Locations Do Not Equal Operating Plants
+### 06. Battery Plant Locations Do Not Equal Operating Plants
 
-*50 seconds, ends by 4:00, 2 clicks on this slide.*
+*35 seconds, ends by 3:37, 2 clicks on this slide.*
 
 Our battery research tracks 20 cell plant projects across 12 states, using an older federal list and later status updates. Georgia, Michigan, and Tennessee each have three projects in that dataset. But a marker on the map does not mean that a facility is currently operating. The records include planned plants, production sites, and projects that have been delayed or changed. The map helps show where battery manufacturing activity was announced. We need the individual status reports to tell which plants are actually producing.
 
 > **Clicks:** First show national distribution, then highlight GA, MI and TN.
 > **Key facts:** 22 facility records: exclude the UBE solvent site and the verified KORE cancellation to count 20 cell-plant records in 12 states.
 
-### 06. Battery Production and Delays Appear Side by Side
+### 07. Battery Production and Delays Appear Side by Side
 
-*45 seconds, ends by 4:45, 1 click on this slide.*
+*27 seconds, ends by 4:04, 1 click on this slide.*
 
 Kansas and North Carolina have documented production milestones. In Ohio, Honda and LG’s joint venture confirmed in July 2026 that its Jeffersonville plant began producing stationary storage cells. In Georgia, the start of cell production was still unconfirmed in our reviewed sources. LG’s revised plan targeted the end of 2026 for Arizona 46-series production. That remains a target in our evidence.
 
 > **Clicks:** Click to reveal operating examples first, then the uncertain projects.
 > **Key facts:** Kansas and North Carolina report production. The reviewed sources give Queen Creek an end-2026 target. The Ohio joint venture separately confirmed ESS cell production.
 
-### 07. Four Major Semiconductor Projects Have Different Timelines
+### 08. Four Major Semiconductor Projects Have Different Timelines
 
-*45 seconds, ends by 5:30, 1 click on this slide.*
+*31 seconds, ends by 4:35, 1 click on this slide.*
 
-For semiconductor manufacturing, we followed four major groups: TSMC, Texas Instruments, Micron, and Samsung. Their published investment plans cover several years, not money already spent. TSMC has production at its first Arizona fab. Texas Instruments has reported progress at Sherman. Micron raised its U.S. plan to more than 250 billion dollars through 2035, spanning several sites. Samsung's Taylor project also has a changing schedule. The evidence shows major investment activity, but the project stage differs by company. My teammate will now discuss gas monitoring and competitors.
+For semiconductor manufacturing, we followed four major groups: TSMC, Texas Instruments, Micron, and Samsung. Their published investment plans cover several years, not money already spent. TSMC has production at its first Arizona fab. Texas Instruments has reported progress at Sherman. Micron raised its U.S. plan to more than 250 billion dollars through 2035, spanning several sites. Samsung's Taylor project also has a changing schedule. The evidence shows major investment activity, but the project stage differs by company.
 
-> **Clicks:** Reveal one company at a time; hand over after the fourth.
+> **Clicks:** Reveal the project groups, then move inside the plants.
 > **Key facts:** Micron raised its U.S. investment plan to more than $250B through 2035. This covers multiple sites.
+
+### 09. Where gas detection is needed inside each plant
+
+*27 seconds, ends by 5:02, no clicks.*
+
+Start with the blue chiller markers. Then trace the orange points into a UPS room, an electrolyte filling line and a fab gas cabinet. The equipment and gas at each point determine the monitoring task. The diagrams illustrate typical arrangements.
+
+> **Clicks:** Follow matching numbers from each cutaway to its legend.
+> **Key facts:** Machinery-room requirements depend on the applicable installation and standard.
+
+### 10. Where ThermGAS’s opportunity is
+
+*28 seconds, ends by 5:30, no clicks.*
+
+Atlanta is a practical starting point for room-level refrigerant coverage. In batteries, the opening is selective DMC monitoring around mixed solvents. The same capability can serve UPS rooms. Fabs need interference data and a reference. My teammate will now discuss gas monitoring and competitors.
+
+> **Clicks:** Point to the qualitative priorities and hand over.
+> **Key facts:** Priority is team judgment. Named customer evidence remains limited.
 > **Hand over:** "My teammate will now discuss gas monitoring and competitors."
 
 ## Speaker 3: Gas monitoring & competitors
 
-### 08. Fabs Use Several Specialized Process Gases
+### 11. Fabs Use Several Specialized Process Gases
 
 *55 seconds, ends by 6:25, 1 click on this slide.*
 
@@ -101,7 +128,7 @@ Thank you. Semiconductor manufacturing uses several specialized gases. ThermGAS'
 > **Clicks:** Reveal process gases first, then cooling. Label claims clearly.
 > **Key facts:** M18 industry page: vendor claim, not fab customer proof.
 
-### 09. Two Close Battery DMC Rivals and a Different Safety System
+### 12. Two Close Battery DMC Rivals and a Different Safety System
 
 *55 seconds, ends by 7:20, 3 clicks on this slide.*
 
@@ -110,7 +137,7 @@ Our competitive matrix focuses on one task: measuring DMC vapor in battery manuf
 > **Clicks:** Three clicks: ION, Riken, Honeywell. Do not generalize to data centers/fabs.
 > **Key facts:** Battery DMC-specific matrix, not an all-market competitor ranking.
 
-### 10. Published Product Claims Differ From Verified Customers
+### 13. Published Product Claims Differ From Verified Customers
 
 *60 seconds, ends by 8:20, 2 clicks on this slide.*
 
@@ -119,7 +146,7 @@ We also separated what vendors publish from what can be confirmed. ION Science d
 > **Clicks:** Click once for named-customer evidence, once for caveats.
 > **Key facts:** Marketing ≠ sold to an identified US factory.
 
-### 11. Publicly Documented U.S. Competitor Presence Is Uneven
+### 14. Publicly Documented U.S. Competitor Presence Is Uneven
 
 *55 seconds, ends by 9:15, 1 click on this slide.*
 
@@ -128,7 +155,7 @@ We mapped locations where competitors publicly list an office, distributor, head
 > **Clicks:** Reveal channel locations, then the caution for blank states.
 > **Key facts:** Local presence records are not market shares or customer locations.
 
-### 12. Four Research Findings and Their Limits
+### 15. Four Research Findings and Their Limits
 
 *45 seconds, ends by 10:00, no clicks.*
 
@@ -150,7 +177,7 @@ To conclude, our research found four things. Data center activity is concentrate
 Good morning. Our research focuses on data centers, battery plants, semiconductor factories, and competitors. We used company information, government sources, and industry trackers. Our goal is to show what we found and what remains uncertain.
 
 > **Clicks:** No click. Do not introduce ThermGAS to its own managers.
-> **Key facts:** 123 source entries across the workbook; four research areas.
+> **Key facts:** 143 source entries in the evidence register; four research areas.
 
 ### 02. Three Key Findings Across U.S. Industry
 
@@ -164,55 +191,82 @@ Three findings: Texas has 58 tracked data center projects; manufacturing project
 
 ## Speaker 2: Data centers, batteries & fabs
 
-### 03. Data Center Projects Cluster in a Few States
+### 03. AI is building three physical markets at once
 
-*30 seconds, ends by 1:34, 2 clicks on this slide.*
+*19 seconds, ends by 1:23, no clicks.*
+
+Follow the arrows from AI uses to data centers, battery plants and fabs. The figures describe different stages of investment.
+
+> **Clicks:** Trace one driver through its market connections.
+> **Key facts:** Figures describe spending, projects and reporting facilities with distinct scopes.
+
+### 04. Data Center Projects Cluster in a Few States
+
+*20 seconds, ends by 1:43, 2 clicks on this slide.*
 
 Texas has 58 tracked data center projects, Georgia 43, and Virginia 41. The tracker also includes planned projects, not just completed buildings. Construction-start counts are a separate measure.
 
 > **Clicks:** Click one: highlight Texas. Click two: Georgia and Virginia.
 > **Key facts:** M31 tracker, not completed-site count.
 
-### 04. Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value
+### 05. Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value
 
-*40 seconds, ends by 2:14, 2 clicks on this slide.*
+*24 seconds, ends by 2:07, 2 clicks on this slide.*
 
 Texas has 26 projects under construction. Among these three states, Virginia has the largest announced total, but one planned campus accounts for 100 billion dollars. Georgia has nine projects underway. These are project estimates, not completed spending.
 
 > **Clicks:** Reveal each state in order. Flag Virginia's large planned project.
 > **Key facts:** TX: 26 projects under construction, valued at $52.9B. VA: $162.2B announced. GA: 9 projects under construction.
 
-### 05. Battery Plant Locations Do Not Equal Operating Plants
+### 06. Battery Plant Locations Do Not Equal Operating Plants
 
-*35 seconds, ends by 2:49, 2 clicks on this slide.*
+*23 seconds, ends by 2:30, 2 clicks on this slide.*
 
 Our dataset tracks 20 battery cell plant projects in 12 states. Georgia, Michigan, and Tennessee each have three. Some are planned, some operating, and some delayed. The markers are not all operating factories.
 
 > **Clicks:** First show national distribution, then highlight GA, MI and TN.
 > **Key facts:** 22 facility records: exclude the UBE solvent site and the verified KORE cancellation to count 20 cell-plant records in 12 states.
 
-### 06. Battery Production and Delays Appear Side by Side
+### 07. Battery Production and Delays Appear Side by Side
 
-*33 seconds, ends by 3:22, 1 click on this slide.*
+*20 seconds, ends by 2:50, 1 click on this slide.*
 
 Panasonic in Kansas and Toyota in North Carolina have documented production milestones. Other battery projects faced delays, pauses, or cancellations. A press announcement is not proof that production started.
 
 > **Clicks:** Click to reveal operating examples first, then the uncertain projects.
 > **Key facts:** Kansas and North Carolina report production. The reviewed sources give Queen Creek an end-2026 target. The Ohio joint venture separately confirmed ESS cell production.
 
-### 07. Four Major Semiconductor Projects Have Different Timelines
+### 08. Four Major Semiconductor Projects Have Different Timelines
 
-*32 seconds, ends by 3:54, 1 click on this slide.*
+*22 seconds, ends by 3:12, 1 click on this slide.*
 
-We looked at TSMC, Texas Instruments, Micron, and Samsung. Some manufacturing has started, while other facilities remain planned or delayed. Investment announcements are not completed spending. Next, we turn to gas monitoring and competition. My teammate will now discuss gas monitoring and competitors.
+We looked at TSMC, Texas Instruments, Micron, and Samsung. Some manufacturing has started, while other facilities remain planned or delayed. Investment announcements are not completed spending. Next, we look inside the plants.
 
-> **Clicks:** Reveal one company at a time; hand over after the fourth.
+> **Clicks:** Reveal the project groups, then move inside the plants.
 > **Key facts:** Micron raised its U.S. investment plan to more than $250B through 2035. This covers multiple sites.
+
+### 09. Where gas detection is needed inside each plant
+
+*20 seconds, ends by 3:32, no clicks.*
+
+Blue markers show refrigeration. Orange markers lead to UPS electrolyte vapor, cell filling and process gases at fab tools and cabinets.
+
+> **Clicks:** Follow matching numbers from each cutaway to its legend.
+> **Key facts:** Machinery-room requirements depend on the applicable installation and standard.
+
+### 10. Where ThermGAS’s opportunity is
+
+*22 seconds, ends by 3:54, no clicks.*
+
+Prioritize data centers, then DMC at battery plants and UPS rooms. Treat fabs as a specialist opportunity. My teammate will now discuss gas monitoring and competitors.
+
+> **Clicks:** Point to the qualitative priorities and hand over.
+> **Key facts:** Priority is team judgment. Named customer evidence remains limited.
 > **Hand over:** "My teammate will now discuss gas monitoring and competitors."
 
 ## Speaker 3: Gas monitoring & competitors
 
-### 08. Fabs Use Several Specialized Process Gases
+### 11. Fabs Use Several Specialized Process Gases
 
 *38 seconds, ends by 4:32, 1 click on this slide.*
 
@@ -221,7 +275,7 @@ ThermGAS lists SF6, NF3, C4F6, and CF4 for semiconductor applications. Refrigera
 > **Clicks:** Reveal process gases first, then cooling. Label claims clearly.
 > **Key facts:** M18 industry page: vendor claim, not fab customer proof.
 
-### 09. Two Close Battery DMC Rivals and a Different Safety System
+### 12. Two Close Battery DMC Rivals and a Different Safety System
 
 *39 seconds, ends by 5:11, 3 clicks on this slide.*
 
@@ -230,7 +284,7 @@ The matrix compares task overlap and public U.S. market presence. ION Science an
 > **Clicks:** Three clicks: ION, Riken, Honeywell. Do not generalize to data centers/fabs.
 > **Key facts:** Battery DMC-specific matrix, not an all-market competitor ranking.
 
-### 10. Published Product Claims Differ From Verified Customers
+### 13. Published Product Claims Differ From Verified Customers
 
 *41 seconds, ends by 5:52, 2 clicks on this slide.*
 
@@ -239,7 +293,7 @@ These three vendors describe battery-related uses. We found U.S. sales presence,
 > **Clicks:** Click once for named-customer evidence, once for caveats.
 > **Key facts:** Marketing ≠ sold to an identified US factory.
 
-### 11. Publicly Documented U.S. Competitor Presence Is Uneven
+### 14. Publicly Documented U.S. Competitor Presence Is Uneven
 
 *38 seconds, ends by 6:30, 1 click on this slide.*
 
@@ -248,7 +302,7 @@ This map uses public offices, service locations, and distributor records. ION Sc
 > **Clicks:** Reveal channel locations, then the caution for blank states.
 > **Key facts:** Local presence records are not market shares or customer locations.
 
-### 12. Four Research Findings and Their Limits
+### 15. Four Research Findings and Their Limits
 
 *30 seconds, ends by 7:00, no clicks.*
 

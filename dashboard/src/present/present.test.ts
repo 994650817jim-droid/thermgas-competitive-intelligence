@@ -150,13 +150,13 @@ describe('four-sector data', () => {
   });
 });
 
-describe('12-slide four-sector deck', () => {
+describe('15-slide four-sector deck', () => {
   const slides=deck.slides;
-  const names=['cover','takeaway','dcmap','dcstates','batterymap','batterystatus','fabs','fabgases','landscape','rivals','presence','decision'];
-  it('has exactly the desired twelve slides and three speaker assignments', () => {
+  const names=['cover','takeaway','aidrivers','dcmap','dcstates','batterymap','batterystatus','fabs','plantdetection','opportunity','fabgases','landscape','rivals','presence','decision'];
+  it('has exactly the desired fifteen slides and three speaker assignments', () => {
     expect(slides.map(s=>s.id)).toEqual(names);
-    expect(slides.map(s=>s.speaker)).toEqual([1,1,2,2,2,2,2,3,3,3,3,3]);
-    expect(new Set(slides.map(s=>s.id)).size).toBe(12);
+    expect(slides.map(s=>s.speaker)).toEqual([1,1,2,2,2,2,2,2,2,2,3,3,3,3,3]);
+    expect(new Set(slides.map(s=>s.id)).size).toBe(15);
   });
   it('allocates 1:30 / 4:00 / 4:30 in the 10-minute script', () => {
     expect(slides.reduce((n,s)=>n+s.seconds,0)).toBe(deck.modes.exec.target_seconds);
@@ -178,7 +178,7 @@ describe('12-slide four-sector deck', () => {
       expect(words(s.say)/s.seconds).toBeLessThan(2.7);
       expect(words(s.express)/s.seconds_express).toBeLessThan(2.7);
     });
-    for(const i of [1,6]){
+    for(const i of [1,9]){
       const h=(slides[i] as any).handoff as string;
       expect(h).toBeTruthy();
       expect(slides[i].say).toContain(h);
@@ -210,6 +210,18 @@ describe('12-slide four-sector deck', () => {
     const t=JSON.stringify(slides).toLowerCase();
     expect(t).not.toMatch(/has no customers|no customers exist|tam of|roi of|addressable market|profit forecast|cheapest/i);
     expect(t).toContain('not proof');
+  });
+  it('keeps the three market slides linked to the current evidence register', () => {
+    const growth = market.ai_growth;
+    expect(growth.tsmc.text).toBe('$265B');
+    expect(market.q2.markets[0].rows[0].investment).toContain(growth.tsmc.text);
+    expect(growth.plants.map((p: {points: unknown[]}) => p.points.length)).toEqual([4, 4, 4]);
+    for (const id of ['aidrivers', 'plantdetection', 'opportunity']) {
+      const slide = slides.find(s => s.id === id)!;
+      expect(slide.speaker).toBe(2);
+      slide.sources.forEach(source => expect(sourceById[source], source).toBeDefined());
+    }
+    expect(slides.filter(s => 'handoff' in s).map(s => s.id)).toEqual(['takeaway', 'opportunity']);
   });
   it('keeps source entries and URLs valid', () => {
     expect(sources.length).toBe(new Set(sources.map(s=>s.id)).size);
