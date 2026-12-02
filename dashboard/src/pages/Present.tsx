@@ -55,7 +55,7 @@ const LAB: { k: Theme; name: string; note: string }[] = [
   { k: 'C', name: 'C · Modern Consulting', note: 'White, hairlines, one blue. Charts and type carry everything.' },
 ];
 function LabView() {
-  const picks = ['cover', 'map', 'landscape'];
+  const picks = ['cover', 'dcmap', 'landscape'];
   const [w, setW] = useState(window.innerWidth);
   useEffect(() => { const on = () => setW(window.innerWidth); window.addEventListener('resize', on); return () => window.removeEventListener('resize', on); }, []);
   const scale = Math.max(0.16, Math.min(0.36, (w - 96) / 3 / STAGE_W));

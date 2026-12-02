@@ -1,6 +1,6 @@
 # Four-sector, findings-only executive presentation
 
-**Review branch only. Not deployed to GitHub Pages.**
+**Release candidate on `feature/four-market-findings-presentation`.** The published site is served from `gh-pages`.
 
 This version refocuses the twelve-slide, 16:9 React presentation on **Data Centers, Battery Plants, Semiconductor Fabs, and Competitors**. The Pharma dashboard and source data remain available in the underlying research application, but there is no Pharma-specific presentation slide. Company strategy, management approval and 90-day plan slides have been removed from the presentation.
 
@@ -47,6 +47,7 @@ Open `#/present`, and verify all 12 slides at 1920×1080 and 1366×768. Check ev
 
 ### Validation status
 
-- **Completed:** source/notes consistency inspection, route/code-structure review, 12-slide count, 10-minute speaker-time arithmetic, and rewritten targeted test assertions.
-- **Not yet completed:** actual TypeScript compiler run, Vitest execution, browser screenshot inspection or PDF export on this review branch. Do not treat the draft as deployed or production-verified.
-- **Production:** neither `gh-pages` nor `main` has been changed. Approval is required before deploy.
+- The release check on 2026-12-02 passed the TypeScript compiler, Vite production build and all 25 Vitest tests. The full script allocates 90, 240 and 270 seconds to the three speakers.
+- Chrome rendered all 12 slides and 15 reveal steps at 1366×768 and 1920×1080. Checks covered the three maps, presenter-window synchronization, short notes, sources, eight Q&A dashboard links with return navigation, theme previews and a 12-page PDF.
+- The complete research JSON and the values in all 19 non-presentation workbook sheets matched the previous Pages deployment. The Pharma dashboard and eight downloadable research files were checked.
+- The Git tag `pages-before-four-markets-20261202` identifies the previous published site. The release command in `dashboard/` is `npm run deploy`. Pages releases retain the previous commit as their parent and refuse a concurrent update.

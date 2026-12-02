@@ -18,7 +18,7 @@ out.push('# Team Presentation: Script');
 out.push('');
 out.push('*Generated from `dashboard/src/present/notes.json` by `scripts/tools/build-script.js`. Edit the notes there, then run `npm run data`.*');
 out.push('');
-out.push(`Twelve slides, three speakers, four slides each. Open the slides at \`#/present\`. The research behind them has ${sources.length} dated sources.`);
+out.push(`${deck.slides.length} slides, ${deck.speakers.length} speakers. Open the slides at \`#/present\`. The research behind them has ${sources.length} dated sources.`);
 out.push('');
 out.push('| Version | Length | Spoken words | When to use |');
 out.push('|---|---|---|---|');
@@ -68,7 +68,7 @@ out.push('Press Q for the questions slide. Its links open the live dashboard, an
 out.push('');
 for (const q of deck.appendix.questions) out.push(`- **${q.q}** ${q.a}`);
 out.push('');
-out.push('*Independent student research, Northeastern University MSBA. Not an official ThermGAS publication. Recommendations are proposals from the research team, not approved company strategy.*');
+out.push('*Independent student research, Northeastern University MSBA. Not an official ThermGAS publication.*');
 out.push('');
 fs.writeFileSync(path.join(root, 'docs', 'Presentation_Script.md'), out.join('\n'));
 console.log(`wrote docs/Presentation_Script.md | ${deck.slides.length} slides | ${VERSIONS.map(v => `${deck.modes[v.k].label}: ${deck.slides.reduce((a, s) => a + words(s[v.text]), 0)} words`).join(' | ')}`);
