@@ -1,7 +1,7 @@
 import { createContext, useContext, useMemo, useState, type ReactNode } from 'react';
 import qrcode from 'qrcode-generator';
 import usmap from '../data/usmap.json';
-import { analysis, competitors, market, products, productById, shortName, sourceById, sources, stateByCode, states, presence, bucketOf } from '../data';
+import { analysis, competitors, market, products, productById, shortName, sourceById, sources, states, presence, bucketOf } from '../data';
 import { threatLevel, type Level } from '../model';
 import { Src } from '../ui';
 import { RIVALS } from '../rivals';
@@ -19,7 +19,6 @@ export const SLIDES = deck.slides;
 export const MAIN = SLIDES.length;
 const speakerOf = (n: number) => deck.speakers.find(s => s.n === n)!;
 const titleOf = (id: string) => SLIDES.find(s => s.id === id)?.title ?? deck.appendix.title;
-const fmt = (n: number) => n.toLocaleString('en-US');
 const two = (n: number) => String(n).padStart(2, '0');
 /** Billions of dollars: $100B, $162.2B. Rounded to one decimal first so 100.00000001 prints as $100B. */
 export const money = (b: number) => { const r = Math.round(b * 10) / 10; return `$${Number.isInteger(r) ? r : r.toFixed(1)}B`; };
