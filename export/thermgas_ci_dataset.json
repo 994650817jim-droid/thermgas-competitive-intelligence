@@ -1353,6 +1353,186 @@
       "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_gaz_place_39.txt",
       "link_check": "OK",
       "link_checked": "2026-12-02"
+    },
+    {
+      "id": "M44",
+      "publisher": "TSMC",
+      "title": "Arizona investment totals $265B after the July 2026 expansion",
+      "source_date": "2026-07-16",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf#page=7",
+      "type": "Company earnings call",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M45",
+      "publisher": "Nexus Semiconductor",
+      "title": "Every major semiconductor fab in the US: 2026 state-by-state guide",
+      "source_date": "2026-09-15",
+      "url": "https://nexussemiconductor.com/insights/industry/every-major-semiconductor-fab-in-the-us-the-2026-state-by-state-guide/",
+      "type": "Industry guide",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M46",
+      "publisher": "CBRE",
+      "title": "North America Data Center Trends, H1 2026: eight primary markets",
+      "source_date": "2026-08-27",
+      "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026",
+      "type": "Primary market survey",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M47",
+      "publisher": "Georgia Department of Audits and Accounts / University of Georgia",
+      "title": "Data center sales and use tax exemption evaluation: statewide project estimates",
+      "source_date": "2025-12",
+      "url": "https://www.audits.ga.gov/ReportSearch/download/33298#page=11",
+      "type": "State-commissioned evaluation",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M48",
+      "publisher": "EPRI",
+      "title": "Powering Intelligence: 2023 state electricity use in MWh/year (Table A1)",
+      "source_date": "2024-05",
+      "url": "https://restservice.epri.com/publicdownload/000000003002028905/0/Product#page=28",
+      "type": "Research report",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M49",
+      "publisher": "FourWeekMBA / U.S. Census Bureau C30",
+      "title": "September 2026 preliminary private data center construction rate and year-over-year comparison",
+      "source_date": "2026-11",
+      "url": "https://fourweekmba.com/ai-us-data-center-construction-hit-a-record-96-5b-rate/",
+      "type": "Reported Census series",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M50",
+      "publisher": "Value Add VC",
+      "title": "Four hyperscalers' calendar-2026 capex guidance ranges as of October 29",
+      "source_date": "2026-10-29",
+      "url": "https://valueaddvc.com/ai-spending",
+      "type": "Company guidance compilation",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M51",
+      "publisher": "U.S. EPA",
+      "title": "GHGRP electronics manufacturing: 2023 Subpart I facility count",
+      "source_date": "2024-08-16",
+      "url": "https://www.epa.gov/ghgreporting/ghgrp-electronics-manufacturing",
+      "type": "Federal reporting data",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M52",
+      "publisher": "AIStockWire / U.S. Census Bureau",
+      "title": "August 2026 construction spending: computers, electronics and electrical equipment",
+      "source_date": "2026-11-01",
+      "url": "https://aistockwire.com/blog/us-data-center-construction-85-billion-ai-growth-cleanspark-clsk-october-2026",
+      "type": "Reported Census series",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "M53",
+      "publisher": "Gotion Illinois",
+      "title": "Manteno battery manufacturing project",
+      "source_date": "N/A",
+      "url": "https://gotionillinois.com/",
+      "type": "Operator site",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S241",
+      "publisher": "NVIDIA",
+      "title": "Blackwell NVL72 full-rack power density and liquid cooling",
+      "source_date": "N/A",
+      "url": "https://blogs.nvidia.com/blog/blackwell-platform-water-efficiency-liquid-cooling-data-centers-ai-factories",
+      "type": "Manufacturer technical article",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S242",
+      "publisher": "Uptime Institute",
+      "title": "Global Data Center Survey 2024: rack density",
+      "source_date": "2024",
+      "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2024.GlobalDataCenterSurvey.Report.pdf#page=10",
+      "type": "Operator survey",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S243",
+      "publisher": "Riken Keiki via AEI",
+      "title": "Gas detection at semiconductor factories: detector counts and monitoring locations",
+      "source_date": "N/A",
+      "url": "https://aei.dempa.net/archives/3639",
+      "type": "Manufacturer interview",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S244",
+      "publisher": "Honeywell",
+      "title": "Midas gas detector with pyrolyzer for NF3 and fluorocarbons",
+      "source_date": "N/A",
+      "url": "https://buildings.honeywell.com/us/en/products/by-category/sensors/air-quality-sensors/midas-gas-detector-with-pyrolyzer",
+      "type": "Manufacturer product information",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S245",
+      "publisher": "Riken Keiki",
+      "title": "PLU-70 pyrolyzer unit used with GD-70D",
+      "source_date": "N/A",
+      "url": "https://product.rikenkeiki.co.jp/english/products/160.html",
+      "type": "Manufacturer product information",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S246",
+      "publisher": "MSA Safety",
+      "title": "Chillgard 5000 refrigerant gas leak monitor: photoacoustic infrared and building automation interfaces",
+      "source_date": "N/A",
+      "url": "https://us.msasafety.com/Chillgard5000",
+      "type": "Manufacturer product information",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S247",
+      "publisher": "UL Solutions",
+      "title": "Inspecting refrigerant detection systems in HVAC equipment",
+      "source_date": "N/A",
+      "url": "https://www.ul.com/thecodeauthority/news/inspecting-refrigerant-detection-systems-hvac-equipment",
+      "type": "Equipment standards guidance",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S248",
+      "publisher": "U.S. EPA",
+      "title": "Sulfur hexafluoride in electrical transmission and distribution equipment",
+      "source_date": "N/A",
+      "url": "https://www.epa.gov/eps-partnership/sulfur-hexafluoride-sf6-basics",
+      "type": "Federal technical guidance",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S249",
+      "publisher": "MSA Safety",
+      "title": "Data center growth brings new demands for refrigerant leak detection",
+      "source_date": "N/A",
+      "url": "https://blog.msasafety.com/refrigerant-leak-detection-data-center-growth-brings-new-demands-for-refrigerant-leak-detection/",
+      "type": "Manufacturer application article",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "S250",
+      "publisher": "Munters",
+      "title": "Battery dry rooms: cooling coils and desiccant dehumidification",
+      "type": "Manufacturer application guide",
+      "url": "https://webdh.munters.com/webdh/BrochureUploads/Brochure-%20Battery%20Dry%20Rooms.pdf",
+      "source_date": "2018",
+      "access_date": "2026-12-02"
     }
   ],
   "competitors": [
@@ -5615,10 +5795,11 @@
               "company": "TSMC Arizona",
               "location": "Phoenix, AZ",
               "state": "AZ",
-              "investment": "$165B total planned U.S. investment (incl. $65B ongoing Phoenix investment); CHIPS award up to $11.565B",
+              "investment": "$265B announced investment in Arizona (July 2026)",
               "status": "First Phoenix fab in volume production since late 2024; expansion adds three fabs, two advanced-packaging plants and an R&D center. Second-fab volume production reported for 2027 (secondary).",
               "sources": [
-                "M11",
+                "M44",
+                "M45",
                 "M14"
               ]
             },
@@ -5940,7 +6121,251 @@
       "CBP 2024 files were not yet released; state cells are partly suppressed.",
       "Samsung Taylor, Hyundai-LG Georgia and LG Arizona operating status could not be confirmed from primary sources.",
       "Micron's $250B figure and the Idaho/New York timing come from trade press, not a company release read in full."
-    ]
+    ],
+    "ai_growth": {
+      "tsmc": {
+        "text": "$265B",
+        "sources": [
+          "M44",
+          "M45"
+        ],
+        "status": "Verified"
+      },
+      "construction": {
+        "text": "$96.5B annual rate of U.S. data center construction, Sept 2026, up 90% in a year",
+        "sources": [
+          "M49"
+        ],
+        "status": "Verified"
+      },
+      "capacity": {
+        "text": "7,481 MW under construction in CBRE’s 8 primary markets, H1 2026",
+        "sources": [
+          "M46"
+        ],
+        "status": "Verified"
+      },
+      "rack": {
+        "text": "An AI rack draws about 120 kW versus about 8 kW for a typical rack",
+        "sources": [
+          "S241",
+          "S242"
+        ],
+        "status": "Verified"
+      },
+      "epa": {
+        "text": "46 U.S. electronics manufacturing facilities reported under EPA Subpart I in 2023",
+        "sources": [
+          "M51"
+        ],
+        "status": "Verified"
+      },
+      "window": {
+        "text": "Fab shell construction has peaked; 2026 to 2030 is the tool move-in and ramp window, when gas detection is installed",
+        "sources": [
+          "M52",
+          "M14"
+        ],
+        "status": "Inferred"
+      },
+      "cells": {
+        "text": "20 lithium-ion cell-plant projects tracked across 12 states",
+        "sources": [
+          "S130",
+          "S143",
+          "M21"
+        ],
+        "status": "Verified"
+      },
+      "sites": {
+        "text": "Selected project sites: former BlueOval SK (KY, TN), Gotion (IL), StarPlus (IN)",
+        "sources": [
+          "S142",
+          "M53",
+          "S130"
+        ],
+        "status": "Verified"
+      },
+      "capex": {
+        "text": "Cloud company capital spending: about $720B to $740B guided for 2026",
+        "sources": [
+          "M50"
+        ],
+        "status": "Verified"
+      },
+      "chillers": {
+        "text": "Common entry point: every one of these plants runs a chiller plant, the same job as a cold-storage machinery room.",
+        "sources": [
+          "M19",
+          "S240"
+        ],
+        "status": "Inferred"
+      },
+      "detectors": {
+        "text": "A single fab alone can install hundreds to thousands of gas detectors.",
+        "sources": [
+          "S243"
+        ],
+        "status": "Vendor claim"
+      },
+      "audit": {
+        "text": "Georgia’s broader statewide study estimated 35 under construction and 249 announced as of December 2025. The tracker records 9 under construction.",
+        "sources": [
+          "M47",
+          "M31"
+        ],
+        "status": "Verified"
+      },
+      "ranks": {
+        "text": "Atlanta ranks first by MW under construction among CBRE’s 8 primary markets (H1 2026). Georgia ranks eighth by 2023 state data center electricity use (EPRI).",
+        "sources": [
+          "M46",
+          "M48"
+        ],
+        "status": "Verified"
+      },
+      "comparison": {
+        "text": "DMC ionizes at about 10.5 eV, near the standard 10.6 eV lamp threshold. Its signal is weak, and IPA cleaning solvent can swamp it.",
+        "sources": [
+          "S02",
+          "S20"
+        ],
+        "status": "Verified"
+      },
+      "context": {
+        "construction": "September preliminary, seasonally adjusted annual rate of private construction spending; 90.3% growth year over year.",
+        "capacity": "Atlanta: 2,882 MW under construction, up 52.3% year over year. The eight-market total is rounded to whole MW.",
+        "rack": "NVIDIA GB200 NVL72 full-rack power density compared with Uptime Institute's 2024 rack-density survey.",
+        "window": "August construction spending on computers, electronics and electrical equipment: $52.3B annual rate, versus $95.4B one year earlier. The timing of tool installation varies by project.",
+        "sites": "The DOE project count and the selected operator examples have different coverage. The BlueOval SK joint venture was split, with Kentucky assigned to Ford and Tennessee to SK On."
+      },
+      "plants": [
+        {
+          "name": "Data center",
+          "points": [
+            {
+              "area": "Central chiller plant",
+              "text": "Refrigerants, R-134a moving to R-513A and R-1234ze. Detection is required in machinery rooms under ASHRAE 15.",
+              "sources": [
+                "S240",
+                "M19",
+                "S249"
+              ],
+              "refrigerant": true
+            },
+            {
+              "area": "Data hall cooling units",
+              "text": "New A2L refrigerants (R-32, R-454B) bring leak detection and mitigation requirements.",
+              "sources": [
+                "S247",
+                "S249"
+              ],
+              "refrigerant": true
+            },
+            {
+              "area": "Lithium-ion UPS battery room",
+              "text": "Electrolyte vapor (DMC) is released before thermal runaway.",
+              "sources": [
+                "S02",
+                "S80"
+              ],
+              "refrigerant": false
+            },
+            {
+              "area": "On-site substation",
+              "text": "SF6 in switchgear, a potent greenhouse gas.",
+              "sources": [
+                "S248"
+              ],
+              "refrigerant": false
+            }
+          ]
+        },
+        {
+          "name": "Battery plant",
+          "points": [
+            {
+              "area": "Electrolyte storage, mixing and transfer",
+              "text": "DMC, a volatile and highly flammable electrolyte solvent.",
+              "sources": [
+                "S02",
+                "S52"
+              ],
+              "refrigerant": false
+            },
+            {
+              "area": "Cell filling",
+              "text": "DMC vapor at the filling machines.",
+              "sources": [
+                "S52",
+                "S02"
+              ],
+              "refrigerant": false
+            },
+            {
+              "area": "Formation and aging",
+              "text": "Leaking or damaged cells release electrolyte vapor.",
+              "sources": [
+                "S52",
+                "S02"
+              ],
+              "refrigerant": false
+            },
+            {
+              "area": "Dry rooms and process chillers",
+              "text": "Large refrigeration systems keep dry rooms at very low humidity.",
+              "sources": [
+                "S250",
+                "S240"
+              ],
+              "refrigerant": true
+            }
+          ]
+        },
+        {
+          "name": "Semiconductor fab",
+          "points": [
+            {
+              "area": "CVD tools",
+              "text": "NF3 cleans deposition chambers every day; it is toxic.",
+              "sources": [
+                "M18",
+                "M51",
+                "S244"
+              ],
+              "refrigerant": false
+            },
+            {
+              "area": "Etch tools",
+              "text": "C4F6 and other fluorocarbons for advanced etching.",
+              "sources": [
+                "M18",
+                "S244"
+              ],
+              "refrigerant": false
+            },
+            {
+              "area": "Gas cabinets and valve boxes",
+              "text": "Hazardous gases are monitored continuously where they are stored and distributed.",
+              "sources": [
+                "S243",
+                "M18"
+              ],
+              "refrigerant": false
+            },
+            {
+              "area": "Facility and sub-fab chillers",
+              "text": "Refrigerants and fluorinated heat transfer fluids.",
+              "sources": [
+                "M51",
+                "S240"
+              ],
+              "refrigerant": true
+            }
+          ]
+        }
+      ]
+    }
   },
   "marketStates": {
     "note": "Derived by scripts/tools/compute-market.js. pharma = Census CBP 2023 establishments for NAICS 325412 + 325414 (null = not published or zero). data_centers = BoomTownIndex tracker rows (secondary compilation; withdrawn projects excluded), top 6 projects per state by announced investment.",
