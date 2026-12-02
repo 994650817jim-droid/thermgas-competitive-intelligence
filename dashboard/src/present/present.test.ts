@@ -32,7 +32,7 @@ describe('routes', () => {
     expect(competitiveView('mapp')).toEqual({ view: 'who', unknown: 'mapp' });
   });
   it('reads the slide, click step, view and script from the address', () => {
-    expect(parsePresent(parseRoute('#/present?n=6&s=2').params, STEPS)).toEqual({ pos: { i: 5, step: 2 }, view: 'audience', mode: 'exec' });
+    expect(parsePresent(parseRoute('#/present?n=6&s=1').params, STEPS)).toEqual({ pos: { i: 5, step: 1 }, view: 'audience', mode: 'exec' });
     expect(parsePresent(parseRoute('#/present?n=6&s=9').params, STEPS).pos).toEqual({ i: 5, step: STEPS[5] });
     expect(parsePresent(parseRoute('#/present?n=99').params, STEPS).pos.i).toBe(STEPS.length - 1);
     expect(parsePresent(parseRoute('#/present?view=presenter&m=express').params, STEPS)).toMatchObject({ view: 'presenter', mode: 'express' });
