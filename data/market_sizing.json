@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "ThermGAS market sizing and targeting evidence",
-    "as_of": "2026-11-16",
+    "as_of": "2026-12-02",
     "note": "Independent student research. Figures are quoted from the cited sources; derived numbers (sums, counts) are computed by scripts/tools/compute-market.js. Applicability to ThermGAS (why a facility needs leak detection) is the team's reasoning and is labeled Inferred."
   },
   "q1": {
@@ -485,12 +485,11 @@
             ]
           },
           {
-            "text": "TSMC and Micron both raised their U.S. capital commitments in 2025 (TSMC to $165B, Micron to $200B).",
+            "text": "TSMC announced a $165B U.S. plan in 2025. Micron raised its planned U.S. investment to more than $250B through 2035 in July 2026.",
             "status": "Verified",
             "sources": [
               "M11",
-              "M12",
-              "M14"
+              "M42"
             ]
           },
           {
@@ -529,9 +528,10 @@
             "company": "Micron",
             "location": "Boise, ID and Clay, NY (also Manassas, VA)",
             "state": "ID / NY",
-            "investment": "$200B plan announced June 2025 (NIST); later raised to $250B through 2035 (TrendForce, secondary); CHIPS award $6.44B",
-            "status": "Idaho first fab: wafer output mid-to-2H 2027 (secondary). New York first fab opening delayed from 2028 to Q3 2030 (CRS).",
+            "investment": "More than $250B in planned U.S. investment through 2035 (July 2026). Earlier June 2025 plan: $200B. CHIPS award: $6.44B.",
+            "status": "Idaho first fab: wafer output mid-to-2H 2027 (secondary). New York first fab opening delayed from 2028 to Q3 2030 (CRS). Micron announced the first concrete pour in Clay, NY, on July 9, 2026.",
             "sources": [
+              "M42",
               "M12",
               "M14",
               "M15",
@@ -627,10 +627,22 @@
             "location": "Queen Creek, AZ",
             "state": "AZ",
             "investment": "$5.5B",
-            "status": "Cylindrical-cell mass production targeted for H1 2026 (March 2025 reports). No 2026 confirmation found.",
+            "status": "LG Energy Solution targeted Arizona 46-series production by end-2026. A production start is unconfirmed in the reviewed evidence.",
             "sources": [
+              "M41",
               "M24",
               "S148"
+            ]
+          },
+          {
+            "company": "L-H Battery Company (LG Energy Solution / Honda)",
+            "location": "Jeffersonville, Fayette County, OH",
+            "state": "OH",
+            "investment": "Over $4.4B (company-reported facility investment)",
+            "status": "Company announced mass production of ESS cells in July 2026; the first output supplies stationary storage.",
+            "sources": [
+              "M40",
+              "M43"
             ]
           }
         ],
@@ -660,9 +672,9 @@
         "state": "VA",
         "name": "Virginia",
         "projects": 41,
-        "announced_b": 162.2,
+        "announced_b": 162.1698,
         "under_construction": 13,
-        "uc_b": 18.4,
+        "uc_b": 18.389,
         "ex_largest_b": 62.2,
         "developers": "Google, Amazon Web Services, The Garrett Companies, Tract, QTS, Iron Mountain",
         "flagship": "Southern Virginia Megasite at Berry Hill ($100B, planned; Stack Infrastructure affiliate); Google Chesterfield ($9B, under construction)",
@@ -681,9 +693,9 @@
         "state": "GA",
         "name": "Georgia",
         "projects": 43,
-        "announced_b": 128,
+        "announced_b": 127.989,
         "under_construction": 9,
-        "uc_b": 18.9,
+        "uc_b": 18.899,
         "ex_largest_b": 107,
         "developers": "Atlas Development, Amazon, QTS, Microsoft, Trammell Crow Company",
         "flagship": "Forsyth Technology Campus ($21B, planned); AWS Richmond County ($10B, under construction)",
@@ -702,9 +714,9 @@
         "state": "TX",
         "name": "Texas",
         "projects": 58,
-        "announced_b": 116.2,
+        "announced_b": 116.18505,
         "under_construction": 26,
-        "uc_b": 52.9,
+        "uc_b": 52.9476,
         "ex_largest_b": 104.2,
         "developers": "Crusoe, Stream Data Centers, Fermi America, Core Scientific, Microsoft, EdgeConneX",
         "flagship": "Texas Critical Data Centers, Ector County ($12B, under construction); Meta El Paso ($10B, under construction); Skybox/Prologis Hutto ($10B, under construction)",
@@ -723,7 +735,7 @@
         "state": "IN",
         "name": "Indiana",
         "projects": 21,
-        "announced_b": 105.9,
+        "announced_b": 105.869,
         "under_construction": 4,
         "uc_b": 23.8,
         "ex_largest_b": 40.9,
@@ -746,9 +758,9 @@
         "state": "PA",
         "name": "Pennsylvania",
         "projects": 32,
-        "announced_b": 84,
+        "announced_b": 84.03,
         "under_construction": 7,
-        "uc_b": 43.1,
+        "uc_b": 43.08,
         "ex_largest_b": 69,
         "developers": "Carlisle Development Partners / PowerHouse Data Centers, Aligned Data Centers, Homer City Redevelopment / Kiewit, International Electric Power",
         "flagship": "Amazon at least $20B (announced June 2025; Salem Township and Falls Township first); PAX-1 Cumberland County ($15B, under construction); Homer City energy campus ($10B)",
@@ -768,9 +780,9 @@
         "state": "OH",
         "name": "Ohio",
         "projects": 33,
-        "announced_b": 66.6,
+        "announced_b": 66.629,
         "under_construction": 13,
-        "uc_b": 15.5,
+        "uc_b": 15.477,
         "ex_largest_b": 33.3,
         "developers": "Amazon Web Services, SoftBank / SB Energy, OpenAI, Oracle, Meta, Microsoft",
         "flagship": "PORTS Technology Campus, Pike County ($33.3B, planned); AWS Xenia ($4B, under construction); Stargate campus, Trumbull County ($3.6B, under construction)",
@@ -788,8 +800,8 @@
     ],
     "ranking_note": "Rankings differ by measure, so three are shown. Announced dollars are dominated by a few very large planned campuses (e.g., $100B in Virginia, $65B in Indiana, $21B in Georgia), which may never be built as announced. Projects already under construction are the better signal for near-term chiller-room demand.",
     "recommendation": {
-      "short": "Go first to Texas (most projects, 26 under construction), then Virginia (largest announced total), then Georgia (home state, but its equipment tax exemption is being repealed). Watch Ohio.",
-      "text": "Prioritize Texas first and Virginia second, and treat Georgia as the third target. Texas has the most projects (58) and by far the most under construction (26, $52.9B), with a stable large-project tax exemption. Virginia has the largest announced total ($162.2B) and 13 projects under construction, though its incentive regime is being reviewed. Georgia (43 projects, $128.0B) is ThermGAS's home state (Roswell) so service and sales travel is shortest, but its equipment tax exemption is being repealed and only 9 projects are under construction. Ohio has 13 projects under construction but has paused new exemptions, so keep it on a watch list.",
+      "short": "Go first to Texas (most projects, 26 under construction), then Virginia (largest announced total among the six researched states), then Georgia (home state, but its equipment tax exemption is being repealed). Watch Ohio.",
+      "text": "Prioritize Texas first and Virginia second, and treat Georgia as the third target. Texas has the most projects (58) and by far the most under construction (26, $52.9B), with a stable large-project tax exemption. Virginia has the largest announced total among the six researched states ($162.2B) and 13 projects under construction, though its incentive regime is being reviewed. Georgia (43 projects, $128.0B) is ThermGAS's home state (Roswell) so service and sales travel is shortest, but its equipment tax exemption is being repealed and only 9 projects are under construction. Ohio has 13 projects under construction but has paused new exemptions, so keep it on a watch list.",
       "status": "Inferred (ranking and recommendation are the team's judgment from Verified counts and incentive facts)",
       "sources": [
         "M31",

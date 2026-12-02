@@ -36,7 +36,7 @@ npm run dev
 | **Competitive** (starts with a 4-keyword summary) | Four views: *Who competes* (threat matrix), *Compare products* (ThermGAS vs up to 3, plus battlecards), *All companies* (profiles, sources), *What to do* (SWOT, positioning, recommendations) |
 | **Market** (starts with a 4-keyword summary) | One interactive U.S. map with five layers (data centers, pharma plants, battery plants, semiconductor fabs, competitors). **Click a state to open its state view**: a county map showing where the market is (shaded counties, labeled hot spots, battery plants and fabs as markers), a ranked list of counties, a county detail card, and all tables with sources. Three report views: *Pharma (Q1)* NAICS and establishment counts, *Fabs & batteries (Q2)* named projects, *Data centers (Q3)* six states compared |
 | **Presentation** (`#/present`) | Twelve interactive slides cover data centers, battery plants, semiconductor fabs and competitors. The full script allocates 1:30 to slides 1–2, 4:00 to slides 3–7 and 4:30 to slides 8–12. A 7-minute script, presenter window, Q&A, printable slides (`#/present?print=1`) and theme previews (`#/present?lab=1`) are also available. Speaker notes are in `docs/Presentation_Script.md`. |
-| **Sources & Method** | 90-source register, raw tables, CSV/JSON export, methodology, data gaps |
+| **Sources & Method** | 123 source entries, dated link checks, CSV/JSON exports and the Excel workbook. The first six tabs cover the briefing, data centers, battery plants, semiconductor fabs, competition and source index. The appendix retains the original research tables and project-level tracker records. |
 
 Old links (#/overview, #/map, #/battlecard, #/strategy, #/competitors) still work and redirect to the new pages.
 

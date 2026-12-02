@@ -115,7 +115,8 @@ describe('four-sector data', () => {
     expect(layerValue('dc','GA')).toBe(43);
     expect(layerValue('dc','VA')).toBe(41);
     expect(q3State('TX').under_construction).toBe(26);
-    expect(q3State('VA').announced_b).toBe(162.2);
+    expect(q3State('VA').announced_b).toBe(162.1698);
+    expect(q3State('TX').uc_b).toBe(52.9476);
     expect(q3State('VA').flagship).toMatch(/100B/);
     expect(layerTotal('battery')).toBe(20);
     expect(states.filter(x=>x.battery_cell_plants > 0)).toHaveLength(12);

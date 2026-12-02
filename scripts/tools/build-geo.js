@@ -69,7 +69,7 @@ for (const r of trk) {
   o.n++; o.b += r.amount_m / 1000; if (r.status === 'Under construction') { o.uc++; o.ucb += r.amount_m / 1000; }
   o.top.push({ p: r.project, d: r.developer, b: +(r.amount_m / 1000).toFixed(2), s: r.status });
 }
-for (const st of Object.keys(dc)) for (const g of Object.keys(dc[st])) { const o = dc[st][g]; o.b = +o.b.toFixed(1); o.ucb = +o.ucb.toFixed(1); o.top = o.top.sort((a, b) => b.b - a.b).slice(0, 4); }
+for (const st of Object.keys(dc)) for (const g of Object.keys(dc[st])) { const o = dc[st][g]; o.b = +o.b.toFixed(8); o.ucb = +o.ucb.toFixed(8); o.top = o.top.sort((a, b) => b.b - a.b).slice(0, 4); }
 
 // ---- located places: battery plants and fabs ----------------------------------------------
 const placeLookup = (st, name) => {
@@ -93,21 +93,21 @@ const addPlace = (kind, st, name, label, detail, sources, lookup) => {
 for (const f of facilities) {
   const lookup = f.city.includes('Jefferson Parish') ? { county: 'Jefferson Parish' } : f.city === 'Bryan County' ? { county: 'Bryan County' } : f.city === 'Glendale' ? { county: 'Hardin County' } : f.city === 'Greensboro' ? { city: 'Liberty' } : f.city === 'Van Buren Township' ? { city: 'Belleville' } : f.city === 'De Soto' ? { city: 'De Soto' } : null;
   const where = f.city === 'Greensboro' ? 'Liberty' : f.city;
-  addPlace('battery', f.state, where, `${f.operator.replace(/ \(.*?\)/g, '')}`, `${where}, ${f.state}${f.capacity_gwh ? ` · ${f.capacity_gwh} GWh` : f.capacity_note ? ` · ${f.capacity_note}` : ''}${f.status_update ? ` · ${f.status_update}` : ` · ${f.status_in_source}`}`, [f.source, f.status_update_source].filter(Boolean), lookup);
+  addPlace(f.type.startsWith('DMC') ? 'solvent' : 'battery', f.state, where, `${f.operator.replace(/ \(.*?\)/g, '')}`, `${where}, ${f.state}${f.capacity_gwh ? ` · ${f.capacity_gwh} GWh` : f.capacity_note ? ` · ${f.capacity_note}` : ''}${f.status_update ? ` · ${f.status_update}` : ` · ${f.status_in_source}`}`, [f.source, f.status_update_source, f.location_source].filter(Boolean), lookup);
 }
 const fabs = [
   ['AZ', 'Phoenix', 'TSMC Arizona', 'Phoenix, AZ · $165B planned U.S. investment · first fab in volume production since late 2024', ['M11', 'M14'], null],
   ['TX', 'Sherman', 'Texas Instruments (Sherman)', 'Sherman, TX · up to $40B for four fabs · SM1 initial production 2025', ['M10', 'M17'], null],
   ['UT', 'Lehi', 'Texas Instruments (Lehi)', 'Lehi, UT · LFAB1 ramping, LFAB2 under construction', ['M10'], null],
   ['TX', 'Taylor', 'Samsung (Taylor)', 'Taylor, TX · over $37B (Austin + Taylor) · start delayed from 2024 to 2025; current status not confirmed', ['M13', 'M14'], null],
-  ['ID', 'Boise', 'Micron (Idaho)', 'Boise, ID · $200B plan · first fab wafer output mid-to-2H 2027 (secondary)', ['M12', 'M16'], null],
+  ['ID', 'Boise', 'Micron (Idaho)', 'Boise, ID · part of Micron’s >$250B U.S. plan through 2035 · first fab wafer output mid-to-2H 2027 (secondary)', ['M42', 'M12', 'M16'], null],
   ['NY', 'Clay', 'Micron (New York)', 'Clay, NY (Onondaga County) · first fab opening delayed to Q3 2030', ['M12', 'M14'], { county: 'Onondaga County' }],
 ];
 for (const [st, name, label, detail, sources, lookup] of fabs) addPlace('fab', st, name, label, detail, sources, lookup);
 
 fs.writeFileSync(path.join(root, 'data', 'market_geo.json'), JSON.stringify({
   note: 'Derived by scripts/tools/build-geo.js. pharma = Census CBP 2023 establishments per county (NAICS 325412 + 325414). data_centers = BoomTownIndex tracker rows (secondary compilation; withdrawn excluded) grouped by county. places = battery plants (DOE list + updates) and named fab projects, located by Census gazetteer city or county centre.',
-  sources: { pharma: ['M02'], data_centers: ['M31'], places: ['S130', 'M14', 'M10', 'M11', 'M12', 'M13'] },
+  sources: { pharma: ['M39'], data_centers: ['M31'], places: ['S130', 'M14', 'M10', 'M11', 'M12', 'M13'] },
   names: Object.fromEntries([...new Set([...Object.values(ph).flatMap(o => Object.keys(o)), ...Object.values(dc).flatMap(o => Object.keys(o))])].map(g => [g, (cntyByGeoid[g] || {}).NAME || g])),
   pharma: ph, data_centers: dc, places,
 }));

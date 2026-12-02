@@ -360,7 +360,7 @@ function BatteryMap({ step, print }: SlideProps) {
           <div className="mp-total"><b>{layerTotal('battery')}</b><span>tracked cell-plant records across 12 states</span></div>
           <div className="mp-top">{top.map((x,i)=><div className="mp-row" key={x.code}><i>{two(i+1)}</i><span>{x.name}</span><b>{x.v}</b></div>)}</div>
           <div className="mp-legend"><span>fewer</span>{[0,1,2,3,4].map(i=><i className={'r'+i} key={i}/>)}<span>more plant records</span></div>
-          <p className="mp-note">Map counts are not a count of factories currently operating. See the status review on the next slide.</p>
+          <p className="mp-note">22 facility records minus one solvent site and one verified cancellation = 20 tracked cell-plant records.</p>
         </aside>
       </div>
     </Frame>
@@ -372,13 +372,13 @@ const BATTERY_CASES = [
  {name:'Panasonic Energy',place:'De Soto, Kansas',state:'Production documented',status:'Grand opening in July 2025; mass production reported.',ids:['S143']},
  {name:'Toyota Battery',place:'Liberty, North Carolina',state:'Production documented',status:'Shipping began June 2025; official launch in November 2025.',ids:['M21','S144']},
  {name:'HL-GA Battery',place:'Bryan County, Georgia',state:'Production not confirmed',status:'Opening delayed; 2026 press coverage does not verify start of production.',ids:['S147','M22']},
- {name:'LG Energy Solution',place:'Queen Creek, Arizona',state:'Production not confirmed',status:'Mass-production target reported for first half of 2026; later confirmation absent in reviewed sources.',ids:['M24','S148']},
+ {name:'LG Energy Solution',place:'Queen Creek, Arizona',state:'Production not confirmed',status:'Company target: start Arizona 46-series production by end-2026. Actual start unconfirmed.',ids:['M41','M24','S148']},
 ] as const;
 function BatteryStatus({ step, print }: SlideProps) {
  const n = print ? 1 : step;
  return (
-   <Frame id="batterystatus" print={print} src={['S143','M21','S144','S147','M22','M24','S148']}
-     foot="Status reflects the latest cited publication available to this research, not a real-time operational check.">
+   <Frame id="batterystatus" print={print} src={['S143','M21','S144','S147','M22','M41','M24','S148','M40']}
+     foot="Ohio update: the L-H Battery joint venture in Jeffersonville confirmed mass production of stationary-storage cells in July 2026.">
      <div className="four-cases">
        {BATTERY_CASES.map((x,i)=><article className={'four-case '+(i>1&&n===0?'four-muted':'')} key={x.name}>
          <span className="four-kicker">{i<2?'DOCUMENTED PRODUCTION':'STATUS NEEDS VERIFICATION'}</span>
@@ -395,13 +395,13 @@ function BatteryStatus({ step, print }: SlideProps) {
 const FABS = [
  {id:'tsmc',brand:'TSMC',where:'Arizona',amount:'$165B',meaning:'Planned total U.S. expansion',state:'First Arizona fab in production; other phases planned.',ids:['M11','M14']},
  {id:'ti',brand:'Texas Instruments',where:'Texas and Utah',amount:'>$60B',meaning:'Announced seven-fab U.S. plan',state:'Sherman SM1 reported initial production; later fabs are future phases.',ids:['M10','M14','M17']},
- {id:'micron',brand:'Micron',where:'Idaho and New York',amount:'$200B+',meaning:'Multi-year U.S. commitment',state:'Idaho under development; New York schedule moved to 2030.',ids:['M12','M14','M15']},
+ {id:'micron',brand:'Micron',where:'Idaho and New York',amount:'>$250B',meaning:'Planned across U.S. sites through 2035',state:'Idaho under development; New York schedule moved to 2030.',ids:['M42','M12','M14','M15']},
  {id:'samsung',brand:'Samsung',where:'Taylor, Texas',amount:'>$37B',meaning:'Announced U.S. investment',state:'Timeline changed; current operating status not confirmed.',ids:['M13','M14']},
 ] as const;
 function FabProjects({ step, print }: SlideProps) {
  const n = print ? 1 : step;
  return (
-   <Frame id="fabs" print={print} src={['M10','M11','M12','M13','M14','M15']}
+   <Frame id="fabs" print={print} src={['M10','M11','M12','M13','M14','M15','M42']}
      foot="Different announcement dates, project scopes and stages. Investment plans are not completed expenditures.">
      <div className="four-fabs">{FABS.map((x,i)=><article key={x.id} className={'four-fab '+(i>1&&n===0?'four-muted':'')}>
         <div className="four-fab-head"><b>{x.brand}</b><span>{x.where}</span></div>

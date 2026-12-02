@@ -48,10 +48,10 @@ for (const s of ['TX', 'VA', 'GA', 'OH', 'PA', 'IN']) {
   const dev = {};
   rs.forEach(r => { r.developer.split(/,| and | \/ | with /).map(x => x.replace(/\(.*?\)/g, '').trim()).filter(x => x && !/undisclosed|unknown|llc|inc\.|developer/i.test(x)).forEach(x => (dev[x] = (dev[x] || 0) + 1)); });
   q3[s] = {
-    projects: rs.length, announced_b: +(rs.reduce((a, r) => a + r.amount_m, 0) / 1000).toFixed(1),
-    under_construction: uc.length, uc_b: +(uc.reduce((a, r) => a + r.amount_m, 0) / 1000).toFixed(1),
+    projects: rs.length, announced_b: +(rs.reduce((a, r) => a + r.amount_m, 0) / 1000).toFixed(8),
+    under_construction: uc.length, uc_b: +(uc.reduce((a, r) => a + r.amount_m, 0) / 1000).toFixed(8),
     largest: [...rs].sort((a, b) => b.amount_m - a.amount_m).slice(0, 1).map(r => ({ project: r.project, developer: r.developer, b: r.amount_m / 1000, status: r.status }))[0],
-    ex_largest_b: +((rs.reduce((a, r) => a + r.amount_m, 0) - Math.max(...rs.map(r => r.amount_m))) / 1000).toFixed(1),
+    ex_largest_b: +((rs.reduce((a, r) => a + r.amount_m, 0) - Math.max(...rs.map(r => r.amount_m))) / 1000).toFixed(8),
     top_developers: Object.entries(dev).sort((a, b) => b[1] - a[1]).slice(0, 6).map(e => e[0]),
   };
 }
@@ -65,7 +65,7 @@ const dcBy = {};
 for (const r of all) {
   const s = (dcBy[r.st] = dcBy[r.st] || { projects: 0, announced_m: 0, under_construction: 0, rows: [] });
   s.projects++; s.announced_m += r.amount_m; if (r.status === 'Under construction') s.under_construction++;
-  s.rows.push({ project: r.project, developer: r.developer, county: r.county, investment_b: +(r.amount_m / 1000).toFixed(2), status: r.status, timeline: r.timeline });
+  s.rows.push({ amount_m: r.amount_m, project: r.project, developer: r.developer, county: r.county, investment_b: +(r.amount_m / 1000).toFixed(2), status: r.status, timeline: r.timeline });
 }
 const states = {};
 for (const code of Object.values(FIPS)) {
@@ -74,7 +74,8 @@ for (const code of Object.values(FIPS)) {
   states[code] = {
     pharma: ph ? { est: ph.est, emp: ph.emp, est_325412: ph['325412'], est_325414: ph['325414'] } : null,
     data_centers: dc ? {
-      projects: dc.projects, announced_b: +(dc.announced_m / 1000).toFixed(1), under_construction: dc.under_construction,
+      projects: dc.projects, announced_b: +(dc.announced_m / 1000).toFixed(8), under_construction: dc.under_construction,
+      uc_b: dc.rows.filter(r => r.status === 'Under construction').reduce((sum, r) => sum + r.amount_m, 0) / 1000,
       top: dc.rows.sort((a, b) => b.investment_b - a.investment_b).slice(0, 6),
     } : null,
   };

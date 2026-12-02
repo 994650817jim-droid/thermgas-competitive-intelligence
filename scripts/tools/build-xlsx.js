@@ -58,7 +58,7 @@ function sheet(name, title, note, cols, rows, opts = {}) {
     });
     if (ri % 2) row.eachCell({ includeEmpty: true }, c => { c.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: TINT } }; });
   });
-  ws.autoFilter = { from: { row: 4, column: 1 }, to: { row: 4, column: cols.length } };
+  ws.autoFilter = { from: { row: 4, column: 1 }, to: { row: 4 + rows.length, column: cols.length } };
   return ws;
 }
 
@@ -129,7 +129,9 @@ sheet('Battery_plants_DOE', 'U.S. Li-ion cell plants (DOE FCAB list with 2025-26
   { h: 'Operator', k: 'operator', w: 30, wrap: 1 }, { h: 'City', k: 'city', w: 20 }, { h: 'State', k: 'state', w: 7 }, { h: 'Type', k: 'type', w: 18 },
   { h: 'Status in source', k: 'status_in_source', w: 22 }, { h: 'Capacity (GWh)', k: 'capacity_gwh', w: 13, fmt: '0.0' },
   { h: '2025-26 update', k: 'status_update', w: 55, wrap: 1 }, { h: 'Update evidence level', k: 'status_update_status', w: 14 },
-  { h: 'Source IDs', k: r => ids([r.source, r.status_update_source]).join(', '), w: 14 }, { h: 'Primary source', k: r => link(r.source), w: 45 }, { h: 'Update source', k: r => link(r.status_update_source), w: 45 },
+  { h: 'Source IDs', k: r => ids([r.source, r.status_update_source, r.location_source]).join(', '), w: 20 }, { h: 'Primary source', k: r => link(r.source), w: 45 }, { h: 'Update source', k: r => link(r.status_update_source), w: 45 },
+  { h: 'Counted in cell-plant total?', k: r => require('../facility-scope').included(r) ? 'Yes' : 'No', w: 19 },
+  { h: 'Counting rationale', k: r => require('../facility-scope').reason(r), w: 42, wrap: 1 },
 ], facilities);
 
 // ---------------- Q3 ----------------
@@ -162,7 +164,7 @@ const geo = J('market_geo.json');
 const cRows = (kind, f) => Object.entries(geo[kind]).flatMap(([st, cs]) => Object.entries(cs).map(([fips, o]) => ({ st, fips, name: geo.names[fips] || fips, ...f(o) })));
 sheet('Pharma_by_county', 'State maps: Pharmaceutical establishments by county (NAICS 325412 + 325414)', 'Census CBP 2023 county file. County detail covers only the counties where the Census publishes industry detail, so county totals are lower than the state totals. Connecticut is shown by the new planning regions.', [
   { h: 'State', k: 'st', w: 7 }, { h: 'County FIPS', k: 'fips', w: 11 }, { h: 'County / area', k: 'name', w: 36 }, { h: 'NAICS 325412', k: 'e325412', w: 13, fmt: '#,##0' },
-  { h: 'NAICS 325414', k: 'e325414', w: 13, fmt: '#,##0' }, { h: 'Total establishments', k: 'n', w: 14, fmt: '#,##0' }, { h: 'Source', k: () => link('M02'), w: 45 },
+  { h: 'NAICS 325414', k: 'e325414', w: 13, fmt: '#,##0' }, { h: 'Total establishments', k: 'n', w: 14, fmt: '#,##0' }, { h: 'Source', k: () => link('M39'), w: 45 },
 ], cRows('pharma', o => o).sort((a, b) => b.n - a.n));
 sheet('DataCenters_by_county', 'State maps: Data center projects by county', 'Rows from the BoomTownIndex tracker (secondary compilation), withdrawn projects excluded, grouped by county. Largest four projects per county are listed.', [
   { h: 'State', k: 'st', w: 7 }, { h: 'County FIPS', k: 'fips', w: 11 }, { h: 'County', k: 'name', w: 30 }, { h: '# Projects', k: 'n', w: 11 },
@@ -170,7 +172,7 @@ sheet('DataCenters_by_county', 'State maps: Data center projects by county', 'Ro
   { h: 'Largest projects', k: r => r.top.map(t => `${t.p} (${t.d}; $${t.b}B; ${t.s})`).join('\n'), w: 90, wrap: 1 }, { h: 'Source', k: () => link('M31'), w: 40 },
 ], cRows('data_centers', o => o).sort((a, b) => b.b - a.b));
 sheet('Located_plants', 'State maps: Battery plants and chip fabs shown on the state maps', 'Located by Census gazetteer city centre, or county centre where noted. Marker positions are approximate (city or county centre, not the plant address).', [
-  { h: 'Type', k: r => (r.kind === 'battery' ? 'Battery plant' : 'Chip fab project'), w: 16 }, { h: 'State', k: 'state', w: 7 }, { h: 'Plant / project', k: 'label', w: 36, wrap: 1 },
+  { h: 'Type', k: r => ({ battery: 'Battery cell plant', solvent: 'Electrolyte-solvent plant', fab: 'Chip fab project' })[r.kind], w: 24 }, { h: 'State', k: 'state', w: 7 }, { h: 'Plant / project', k: 'label', w: 36, wrap: 1 },
   { h: 'Detail', k: 'detail', w: 80, wrap: 1 }, { h: 'Located by', k: 'located_by', w: 30 }, { h: 'Source IDs', k: r => ids(r.sources).join(', '), w: 16 }, { h: 'Primary source', k: r => link(first(r.sources)), w: 50 },
 ], geo.places);
 
@@ -247,14 +249,12 @@ sheet('Sources', 'Source register', 'Every number in the dashboard cites one of 
   { h: 'Source date', k: 'source_date', w: 20, wrap: 1 }, { h: 'Accessed', k: 'access_date', w: 12 }, { h: 'Link', k: r => ({ text: r.url, hyperlink: r.url }), w: 70 }, { h: 'Link check', k: 'link_check', w: 34, wrap: 1 }, { h: 'Checked on', k: 'link_checked', w: 12 },
 ], sources);
 
-// Executive sheets first, right after README; the rest keep their order.
-const FRONT = ['README', 'Presentation', 'Battery_threats', 'Pharma_rivals', 'Plan_30_60_90'];
-const rank = w => (FRONT.includes(w.name) ? FRONT.indexOf(w.name) : FRONT.length + wb.worksheets.indexOf(w));
-[...wb.worksheets].sort((x, y) => rank(x) - rank(y)).forEach((w, i) => { w.orderNo = i; });
+require('./briefing-workbook')({ wb, sheet, deck, sources, facilities, ms, geo, tracker: J('data_center_tracker.json') });
 
 const file = 'ThermGAS_Market_Intelligence_Data.xlsx';
 const outDirs = [path.join(root, 'data', 'export'), path.join(root, 'dashboard', 'public', 'export')];
 (async () => {
-  for (const d of outDirs) { fs.mkdirSync(d, { recursive: true }); await wb.xlsx.writeFile(path.join(d, file)); }
+  const bytes = await wb.xlsx.writeBuffer();
+  for (const d of outDirs) { fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, file), bytes); }
   console.log('wrote', file, '| sheets:', wb.worksheets.map(w => `${w.name}(${Math.max(0, w.rowCount - 4)})`).join(' '));
 })();

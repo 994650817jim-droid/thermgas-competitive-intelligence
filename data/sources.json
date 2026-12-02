@@ -110,11 +110,12 @@
   {
     "id": "S20",
     "publisher": "ION Science",
-    "title": "Dimethyl carbonate (CAS 616-38-6) gas data - PID response factors",
-    "url": "https://ionscience.com/en/gases/dioxane-14/",
+    "title": "PID response-factor chart access (search CAS 616-38-6); individual DMC gas page reviewed in November 2026 has moved",
+    "url": "https://ionscience.com/gb/ion-science-pid-response-factor-chart/",
     "source_date": "N/A",
-    "access_date": "2026-11-07",
-    "type": "Product documentation"
+    "access_date": "2026-12-02",
+    "type": "Product documentation",
+    "original_url": "https://ionscience.com/en/gases/dioxane-14/"
   },
   {
     "id": "S21",
@@ -353,10 +354,10 @@
   {
     "id": "S110",
     "publisher": "Advanced Energy",
-    "title": "INNOVA 3433i photoacoustic gas monitor data sheet",
-    "url": "https://www.advancedenergy.com/globalassets/resources-root/data-sheets/en-gs-innova3433i-data-sheet.pdf",
+    "title": "INNOVA 3433i specifications, manufacturer datasheet collection, p. 37",
+    "url": "https://www.advancedenergy.com/getmedia/a939d5ac-e46f-49c5-aba0-c21974eacfe6/innova-datasheet-merged.pdf#page=37",
     "source_date": "N/A",
-    "access_date": "2026-11-07",
+    "access_date": "2026-12-02",
     "type": "Product documentation"
   },
   {
@@ -1060,5 +1061,50 @@
     "source_date": "2026-02-11",
     "access_date": "2026-11-16",
     "type": "Government press release"
+  },
+  {
+    "id": "M39",
+    "publisher": "U.S. Census Bureau",
+    "title": "County Business Patterns 2023, county-level industry file",
+    "type": "Federal dataset",
+    "source_date": "2023 data",
+    "access_date": "2026-12-02",
+    "url": "https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip"
+  },
+  {
+    "id": "M40",
+    "publisher": "L-H Battery Company",
+    "title": "L-H Battery begins mass production of ESS battery cells in Fayette County, Ohio",
+    "type": "Company announcement",
+    "source_date": "2026-07-01 announcement",
+    "access_date": "2026-12-02",
+    "url": "https://lhbattery.com/l-h-battery-company-begins-mass-production-of-ess-battery-cells-in-fayette-county-ohio/"
+  },
+  {
+    "id": "M41",
+    "publisher": "LG Energy Solution",
+    "title": "Q4 2025 business results, 46-Series Arizona production target (slide 11)",
+    "type": "Company investor materials",
+    "source_date": "Q4 2025 results",
+    "access_date": "2026-12-02",
+    "url": "https://www.lgensol.com/upload/file/irEvent/25_4Q_LGES_business_performance_F_EN.pdf"
+  },
+  {
+    "id": "M42",
+    "publisher": "Micron Technology",
+    "title": "U.S. investment plan exceeds $250B through 2035; first concrete poured in New York",
+    "type": "Company announcement",
+    "source_date": "2026-07-09",
+    "access_date": "2026-12-02",
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-Accelerates-U-S--Investments-Pours-First-Concrete-at-New-York-Fab/"
+  },
+  {
+    "id": "M43",
+    "publisher": "U.S. Census Bureau",
+    "title": "2023 Ohio places gazetteer, Jeffersonville village (GEOID 3938920)",
+    "type": "Federal gazetteer",
+    "source_date": "2023",
+    "access_date": "2026-12-02",
+    "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_gaz_place_39.txt"
   }
 ]

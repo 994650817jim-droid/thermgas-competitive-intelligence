@@ -36,10 +36,16 @@
       "seconds": 60,
       "seconds_express": 42,
       "title": "U.S. Market Intelligence: Four Areas",
-      "say": "Good morning, everyone. Today, we will share the findings from our U.S. market research. We focused on four areas: data centers, battery plants, semiconductor factories, and competitors. For each industry, we looked at where projects are located and what their current status is. For competition, we compared products and the public evidence behind them. Our research uses company documents, government reports, and industry trackers. We reviewed 118 public sources. We will clearly separate announced plans, operating facilities, and actual customer evidence. Now, let me share our main findings.",
+      "say": "Good morning, everyone. Today, we will share the findings from our U.S. market research. We focused on four areas: data centers, battery plants, semiconductor factories, and competitors. For each industry, we looked at where projects are located and what their current status is. For competition, we compared products and the public evidence behind them. Our research uses company documents, government reports, and industry trackers. We catalogued 123 source entries. We will clearly separate announced plans, operating facilities, and actual customer evidence. Now, let me share our main findings.",
       "express": "Good morning. Our research focuses on data centers, battery plants, semiconductor factories, and competitors. We used company information, government sources, and industry trackers. Our goal is to show what we found and what remains uncertain.",
       "cue": "No click. Do not introduce ThermGAS to its own managers.",
-      "key": "118 source entries; four research categories."
+      "key": "123 source entries across the workbook; four research areas.",
+      "sources": [
+        "M31",
+        "S130",
+        "M14",
+        "S22"
+      ]
     },
     {
       "id": "takeaway",
@@ -52,7 +58,14 @@
       "express": "Three findings: Texas has 58 tracked data center projects; manufacturing projects show both progress and delays; and two close battery DMC competitors are ION Science and Riken Keiki. My teammate will now explain the maps and project data.",
       "cue": "Keep Slide 2 brief. Point to three figures, then hand over.",
       "key": "TX 58; 20 tracked battery plant projects; 2 close DMC competitors.",
-      "handoff": "My teammate will now explain the maps and project data."
+      "handoff": "My teammate will now explain the maps and project data.",
+      "sources": [
+        "M31",
+        "S130",
+        "S141",
+        "S22",
+        "S52"
+      ]
     },
     {
       "id": "dcmap",
@@ -64,7 +77,11 @@
       "say": "Thank you. This map shows projects in a public U.S. data center tracker. Texas leads with 58 projects, followed by Georgia with 43 and Virginia with 41. The dataset includes announced, planned, and under-construction projects, so not all of them are completed facilities. A separate report counts projects that started construction during 2026. Those two project totals use different definitions and should not be combined. This map shows the geographic concentration of activity.",
       "express": "Texas has 58 tracked data center projects, Georgia 43, and Virginia 41. The tracker also includes planned projects, not just completed buildings. Construction-start counts are a separate measure.",
       "cue": "Click one: highlight Texas. Click two: Georgia and Virginia.",
-      "key": "M31 tracker, not completed-site count."
+      "key": "M31 tracker, not completed-site count.",
+      "sources": [
+        "M31",
+        "M30"
+      ]
     },
     {
       "id": "dcstates",
@@ -72,11 +89,17 @@
       "steps": 2,
       "seconds": 55,
       "seconds_express": 40,
-      "title": "Texas Leads Active Construction; Virginia Leads Announced Value",
-      "say": "Now we compare the three states. Texas has 26 projects under construction, representing about 52.9 billion dollars in construction value in our tracker. Virginia has the largest announced total among the six states we studied: 162.2 billion dollars. However, one planned campus accounts for 100 billion of that amount. Georgia has 43 projects overall, with nine under construction. This shows why project totals, announced amounts, and work already underway are different measurements. None of these investment numbers is a ThermGAS sales estimate.",
-      "express": "Texas has 26 projects under construction. Virginia has the largest announced total, but one planned campus accounts for 100 billion dollars. Georgia has nine projects underway. These are project estimates, not completed spending.",
+      "title": "Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value",
+      "say": "Now we compare the three states. Texas has 26 projects under construction, representing about 52.9 billion dollars in construction value in our tracker. Virginia has the largest announced total among the three states on this slide: 162.2 billion dollars. However, one planned campus accounts for 100 billion of that amount. Georgia has 43 projects overall, with nine under construction. This shows why project totals, announced amounts, and work already underway are different measurements. None of these investment numbers is a ThermGAS sales estimate.",
+      "express": "Texas has 26 projects under construction. Among these three states, Virginia has the largest announced total, but one planned campus accounts for 100 billion dollars. Georgia has nine projects underway. These are project estimates, not completed spending.",
       "cue": "Reveal each state in order. Flag Virginia's large planned project.",
-      "key": "TX 26 under construction/$52.9B; VA $162.2B announced; GA 9 underway."
+      "key": "TX: 26 projects under construction, valued at $52.9B. VA: $162.2B announced. GA: 9 projects under construction.",
+      "sources": [
+        "M31",
+        "M32",
+        "M33",
+        "M34"
+      ]
     },
     {
       "id": "batterymap",
@@ -88,7 +111,12 @@
       "say": "Our battery research tracks 20 cell plant projects across 12 states, using an older federal list and later status updates. Georgia, Michigan, and Tennessee each have three projects in that dataset. But a marker on the map does not mean that a facility is currently operating. The records include planned plants, production sites, and projects that have been delayed or changed. The map helps show where battery manufacturing activity was announced. We need the individual status reports to tell which plants are actually producing.",
       "express": "Our dataset tracks 20 battery cell plant projects in 12 states. Georgia, Michigan, and Tennessee each have three. Some are planned, some operating, and some delayed. The markers are not all operating factories.",
       "cue": "First show national distribution, then highlight GA, MI and TN.",
-      "key": "20 from DOE historical dataset plus updates; status not uniform."
+      "key": "22 facility records: exclude the UBE solvent site and the verified KORE cancellation to count 20 cell-plant records in 12 states.",
+      "sources": [
+        "S130",
+        "S141",
+        "S146"
+      ]
     },
     {
       "id": "batterystatus",
@@ -97,10 +125,17 @@
       "seconds": 45,
       "seconds_express": 33,
       "title": "Battery Production and Delays Appear Side by Side",
-      "say": "Looking at plant status, Panasonic's De Soto, Kansas factory opened in July 2025 and reported mass production. Toyota's North Carolina plant began shipping batteries in June 2025 and held its official production launch later that year. Other projects are less certain. The Hyundai–LG project in Georgia experienced a delay, and some announced battery investments were paused or cancelled. We use dated sources for these statements instead of assuming every planned facility started production.",
+      "say": "Kansas and North Carolina have documented production milestones. In Ohio, Honda and LG’s joint venture confirmed in July 2026 that its Jeffersonville plant began producing stationary storage cells. In Georgia, the start of cell production was still unconfirmed in our reviewed sources. LG’s revised plan targeted the end of 2026 for Arizona 46-series production. That remains a target in our evidence.",
       "express": "Panasonic in Kansas and Toyota in North Carolina have documented production milestones. Other battery projects faced delays, pauses, or cancellations. A press announcement is not proof that production started.",
       "cue": "Click to reveal operating examples first, then the uncertain projects.",
-      "key": "Official production vs unconfirmed/delayed statuses."
+      "key": "Kansas and North Carolina report production. The reviewed sources give Queen Creek an end-2026 target. The Ohio joint venture separately confirmed ESS cell production.",
+      "sources": [
+        "S143",
+        "M21",
+        "M22",
+        "M41",
+        "M40"
+      ]
     },
     {
       "id": "fabs",
@@ -109,11 +144,20 @@
       "seconds": 45,
       "seconds_express": 32,
       "title": "Four Major Semiconductor Projects Have Different Timelines",
-      "say": "For semiconductor manufacturing, we followed four major groups: TSMC, Texas Instruments, Micron, and Samsung. Their published investment plans cover several years, not money already spent. TSMC has production at its first Arizona fab. Texas Instruments has reported progress at Sherman. Micron's projects span Idaho and New York, with the New York timeline delayed. Samsung's Taylor project also has a changing schedule. The evidence shows major investment activity, but the project stage differs by company. My teammate will now discuss gas monitoring and competitors.",
+      "say": "For semiconductor manufacturing, we followed four major groups: TSMC, Texas Instruments, Micron, and Samsung. Their published investment plans cover several years, not money already spent. TSMC has production at its first Arizona fab. Texas Instruments has reported progress at Sherman. Micron raised its U.S. plan to more than 250 billion dollars through 2035, spanning several sites. Samsung's Taylor project also has a changing schedule. The evidence shows major investment activity, but the project stage differs by company. My teammate will now discuss gas monitoring and competitors.",
       "express": "We looked at TSMC, Texas Instruments, Micron, and Samsung. Some manufacturing has started, while other facilities remain planned or delayed. Investment announcements are not completed spending. Next, we turn to gas monitoring and competition. My teammate will now discuss gas monitoring and competitors.",
       "cue": "Reveal one company at a time; hand over after the fourth.",
-      "key": "Four named fab project groups, mixed statuses.",
-      "handoff": "My teammate will now discuss gas monitoring and competitors."
+      "key": "Micron raised its U.S. investment plan to more than $250B through 2035. This covers multiple sites.",
+      "handoff": "My teammate will now discuss gas monitoring and competitors.",
+      "sources": [
+        "M42",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M17"
+      ]
     },
     {
       "id": "fabgases",
@@ -125,7 +169,13 @@
       "say": "Thank you. Semiconductor manufacturing uses several specialized gases. ThermGAS's semiconductor product page names SF6, NF3, C4F6, and CF4 for process monitoring, such as cleaning and etching. Fabs also have cooling systems, where refrigerant monitoring is a different application. The need for each detector depends on the equipment and location. These are applications described by the vendor, not proof that every factory uses the product. We did not find verified installations linking these specific monitors to the four fab projects in our market list.",
       "express": "ThermGAS lists SF6, NF3, C4F6, and CF4 for semiconductor applications. Refrigerant monitoring is a separate task. Product descriptions do not prove adoption at the fabs we researched.",
       "cue": "Reveal process gases first, then cooling. Label claims clearly.",
-      "key": "M18 industry page: vendor claim, not fab customer proof."
+      "key": "M18 industry page: vendor claim, not fab customer proof.",
+      "sources": [
+        "M18",
+        "M19",
+        "S03",
+        "S04"
+      ]
     },
     {
       "id": "landscape",
@@ -137,7 +187,13 @@
       "say": "Our competitive matrix focuses on one task: measuring DMC vapor in battery manufacturing. Up means the product does a more similar job. Right means the vendor markets to battery producers and has a U.S. sales channel. ION Science and Riken Keiki are the closest matches in the public evidence. Honeywell's Li-ion Tamer is different. It detects battery off-gassing events instead of reporting DMC concentration. Products can compete for a safety budget without doing the same job. This chart is not a ranking of market share or proven sales.",
       "express": "The matrix compares task overlap and public U.S. market presence. ION Science and Riken Keiki are close DMC competitors. Honeywell detects off-gassing events, a different job. This is not a market-share chart.",
       "cue": "Three clicks: ION, Riken, Honeywell. Do not generalize to data centers/fabs.",
-      "key": "Battery DMC-specific matrix, not an all-market competitor ranking."
+      "key": "Battery DMC-specific matrix, not an all-market competitor ranking.",
+      "sources": [
+        "S22",
+        "S52",
+        "S37",
+        "S23"
+      ]
     },
     {
       "id": "rivals",
@@ -149,7 +205,15 @@
       "say": "We also separated what vendors publish from what can be confirmed. ION Science describes a fixed vapor monitor for battery manufacturing. Riken Keiki discusses monitoring near electrolyte filling. Honeywell promotes an off-gas fire-warning system. We found public U.S. office or sales-channel evidence, but no named U.S. battery manufacturing customer for these particular products in the sources we reviewed. That does not mean the companies have no customers. Their specifications also use different measurement methods and conditions, so we cannot rank the products fairly from public brochures alone.",
       "express": "These three vendors describe battery-related uses. We found U.S. sales presence, but no named U.S. battery factory for those products in the sources checked. Different methods prevent a fair performance ranking.",
       "cue": "Click once for named-customer evidence, once for caveats.",
-      "key": "Marketing ≠ sold to an identified US factory."
+      "key": "Marketing ≠ sold to an identified US factory.",
+      "sources": [
+        "S22",
+        "S23",
+        "S52",
+        "S51",
+        "S38",
+        "S39"
+      ]
     },
     {
       "id": "presence",
@@ -161,7 +225,14 @@
       "say": "We mapped locations where competitors publicly list an office, distributor, headquarters, or service point. For example, ION Science has a U.S. office in Texas and dealers in several states. Riken Keiki is represented by RKI Instruments in California. Some regions have more documented local presence than others. A blank state, however, does not mean the company cannot sell or serve customers there. Our map only measures what the public sources identify. It is not a sales territory map and does not estimate market share.",
       "express": "This map uses public offices, service locations, and distributor records. ION Science has a Texas office; Riken has a U.S. presence through RKI in California. A blank state does not prove no competition.",
       "cue": "Reveal channel locations, then the caution for blank states.",
-      "key": "Local presence records are not market shares or customer locations."
+      "key": "Local presence records are not market shares or customer locations.",
+      "sources": [
+        "S23",
+        "S51",
+        "S53",
+        "S54",
+        "S39"
+      ]
     },
     {
       "id": "decision",
@@ -173,7 +244,14 @@
       "say": "To conclude, our research found four things. Data center activity is concentrated in states like Texas, Georgia, and Virginia. Battery plants show a mix of production, plans, and delays. Semiconductor projects involve major announced investments but different timelines. Finally, competitors differ by the gas-monitoring task. We kept vendor statements separate from documented projects and unknown customer details. The online dashboard contains the tables and source links behind these results. Thank you for listening. We welcome your questions.",
       "express": "In summary: data center projects are concentrated; battery plant statuses differ; semiconductor plans have different timelines; and competitors vary by monitoring task. The dashboard has our sources. Thank you.",
       "cue": "Leave QR on screen; press Q to show supporting evidence.",
-      "key": "Only findings, no recommended company actions."
+      "key": "Only findings, no recommended company actions.",
+      "sources": [
+        "M31",
+        "S130",
+        "M42",
+        "S22",
+        "S52"
+      ]
     }
   ],
   "appendix": {

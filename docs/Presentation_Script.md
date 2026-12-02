@@ -2,12 +2,12 @@
 
 *Generated from `dashboard/src/present/notes.json` by `scripts/tools/build-script.js`. Edit the notes there, then run `npm run data`.*
 
-12 slides, 3 speakers. Open the slides at `#/present`. The research behind them has 118 dated sources.
+12 slides, 3 speakers. Open the slides at `#/present`. The research behind them has 123 dated sources.
 
 | Version | Length | Spoken words | When to use |
 |---|---|---|---|
-| Full findings | 10:00 | 953 | The full talk, with the map and matrix clicks |
-| Short findings | 7:00 | 391 | A short slot. Press the down arrow to skip a slide's clicks |
+| Full findings | 10:00 | 945 | The full talk, with the map and matrix clicks |
+| Short findings | 7:00 | 395 | A short slot. Press the down arrow to skip a slide's clicks |
 
 | Speaker | Slides | Section | Executive | Express |
 |---|---|---|---|---|
@@ -27,10 +27,10 @@
 
 *60 seconds, ends by 1:00, no clicks.*
 
-Good morning, everyone. Today, we will share the findings from our U.S. market research. We focused on four areas: data centers, battery plants, semiconductor factories, and competitors. For each industry, we looked at where projects are located and what their current status is. For competition, we compared products and the public evidence behind them. Our research uses company documents, government reports, and industry trackers. We reviewed 118 public sources. We will clearly separate announced plans, operating facilities, and actual customer evidence. Now, let me share our main findings.
+Good morning, everyone. Today, we will share the findings from our U.S. market research. We focused on four areas: data centers, battery plants, semiconductor factories, and competitors. For each industry, we looked at where projects are located and what their current status is. For competition, we compared products and the public evidence behind them. Our research uses company documents, government reports, and industry trackers. We catalogued 123 source entries. We will clearly separate announced plans, operating facilities, and actual customer evidence. Now, let me share our main findings.
 
 > **Clicks:** No click. Do not introduce ThermGAS to its own managers.
-> **Key facts:** 118 source entries; four research categories.
+> **Key facts:** 123 source entries across the workbook; four research areas.
 
 ### 02. Three Key Findings Across U.S. Industry
 
@@ -53,14 +53,14 @@ Thank you. This map shows projects in a public U.S. data center tracker. Texas l
 > **Clicks:** Click one: highlight Texas. Click two: Georgia and Virginia.
 > **Key facts:** M31 tracker, not completed-site count.
 
-### 04. Texas Leads Active Construction; Virginia Leads Announced Value
+### 04. Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value
 
 *55 seconds, ends by 3:10, 2 clicks on this slide.*
 
-Now we compare the three states. Texas has 26 projects under construction, representing about 52.9 billion dollars in construction value in our tracker. Virginia has the largest announced total among the six states we studied: 162.2 billion dollars. However, one planned campus accounts for 100 billion of that amount. Georgia has 43 projects overall, with nine under construction. This shows why project totals, announced amounts, and work already underway are different measurements. None of these investment numbers is a ThermGAS sales estimate.
+Now we compare the three states. Texas has 26 projects under construction, representing about 52.9 billion dollars in construction value in our tracker. Virginia has the largest announced total among the three states on this slide: 162.2 billion dollars. However, one planned campus accounts for 100 billion of that amount. Georgia has 43 projects overall, with nine under construction. This shows why project totals, announced amounts, and work already underway are different measurements. None of these investment numbers is a ThermGAS sales estimate.
 
 > **Clicks:** Reveal each state in order. Flag Virginia's large planned project.
-> **Key facts:** TX 26 under construction/$52.9B; VA $162.2B announced; GA 9 underway.
+> **Key facts:** TX: 26 projects under construction, valued at $52.9B. VA: $162.2B announced. GA: 9 projects under construction.
 
 ### 05. Battery Plant Locations Do Not Equal Operating Plants
 
@@ -69,25 +69,25 @@ Now we compare the three states. Texas has 26 projects under construction, repre
 Our battery research tracks 20 cell plant projects across 12 states, using an older federal list and later status updates. Georgia, Michigan, and Tennessee each have three projects in that dataset. But a marker on the map does not mean that a facility is currently operating. The records include planned plants, production sites, and projects that have been delayed or changed. The map helps show where battery manufacturing activity was announced. We need the individual status reports to tell which plants are actually producing.
 
 > **Clicks:** First show national distribution, then highlight GA, MI and TN.
-> **Key facts:** 20 from DOE historical dataset plus updates; status not uniform.
+> **Key facts:** 22 facility records: exclude the UBE solvent site and the verified KORE cancellation to count 20 cell-plant records in 12 states.
 
 ### 06. Battery Production and Delays Appear Side by Side
 
 *45 seconds, ends by 4:45, 1 click on this slide.*
 
-Looking at plant status, Panasonic's De Soto, Kansas factory opened in July 2025 and reported mass production. Toyota's North Carolina plant began shipping batteries in June 2025 and held its official production launch later that year. Other projects are less certain. The Hyundai–LG project in Georgia experienced a delay, and some announced battery investments were paused or cancelled. We use dated sources for these statements instead of assuming every planned facility started production.
+Kansas and North Carolina have documented production milestones. In Ohio, Honda and LG’s joint venture confirmed in July 2026 that its Jeffersonville plant began producing stationary storage cells. In Georgia, the start of cell production was still unconfirmed in our reviewed sources. LG’s revised plan targeted the end of 2026 for Arizona 46-series production. That remains a target in our evidence.
 
 > **Clicks:** Click to reveal operating examples first, then the uncertain projects.
-> **Key facts:** Official production vs unconfirmed/delayed statuses.
+> **Key facts:** Kansas and North Carolina report production. The reviewed sources give Queen Creek an end-2026 target. The Ohio joint venture separately confirmed ESS cell production.
 
 ### 07. Four Major Semiconductor Projects Have Different Timelines
 
 *45 seconds, ends by 5:30, 1 click on this slide.*
 
-For semiconductor manufacturing, we followed four major groups: TSMC, Texas Instruments, Micron, and Samsung. Their published investment plans cover several years, not money already spent. TSMC has production at its first Arizona fab. Texas Instruments has reported progress at Sherman. Micron's projects span Idaho and New York, with the New York timeline delayed. Samsung's Taylor project also has a changing schedule. The evidence shows major investment activity, but the project stage differs by company. My teammate will now discuss gas monitoring and competitors.
+For semiconductor manufacturing, we followed four major groups: TSMC, Texas Instruments, Micron, and Samsung. Their published investment plans cover several years, not money already spent. TSMC has production at its first Arizona fab. Texas Instruments has reported progress at Sherman. Micron raised its U.S. plan to more than 250 billion dollars through 2035, spanning several sites. Samsung's Taylor project also has a changing schedule. The evidence shows major investment activity, but the project stage differs by company. My teammate will now discuss gas monitoring and competitors.
 
 > **Clicks:** Reveal one company at a time; hand over after the fourth.
-> **Key facts:** Four named fab project groups, mixed statuses.
+> **Key facts:** Micron raised its U.S. investment plan to more than $250B through 2035. This covers multiple sites.
 > **Hand over:** "My teammate will now discuss gas monitoring and competitors."
 
 ## Speaker 3: Gas monitoring & competitors
@@ -150,7 +150,7 @@ To conclude, our research found four things. Data center activity is concentrate
 Good morning. Our research focuses on data centers, battery plants, semiconductor factories, and competitors. We used company information, government sources, and industry trackers. Our goal is to show what we found and what remains uncertain.
 
 > **Clicks:** No click. Do not introduce ThermGAS to its own managers.
-> **Key facts:** 118 source entries; four research categories.
+> **Key facts:** 123 source entries across the workbook; four research areas.
 
 ### 02. Three Key Findings Across U.S. Industry
 
@@ -173,14 +173,14 @@ Texas has 58 tracked data center projects, Georgia 43, and Virginia 41. The trac
 > **Clicks:** Click one: highlight Texas. Click two: Georgia and Virginia.
 > **Key facts:** M31 tracker, not completed-site count.
 
-### 04. Texas Leads Active Construction; Virginia Leads Announced Value
+### 04. Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value
 
 *40 seconds, ends by 2:14, 2 clicks on this slide.*
 
-Texas has 26 projects under construction. Virginia has the largest announced total, but one planned campus accounts for 100 billion dollars. Georgia has nine projects underway. These are project estimates, not completed spending.
+Texas has 26 projects under construction. Among these three states, Virginia has the largest announced total, but one planned campus accounts for 100 billion dollars. Georgia has nine projects underway. These are project estimates, not completed spending.
 
 > **Clicks:** Reveal each state in order. Flag Virginia's large planned project.
-> **Key facts:** TX 26 under construction/$52.9B; VA $162.2B announced; GA 9 underway.
+> **Key facts:** TX: 26 projects under construction, valued at $52.9B. VA: $162.2B announced. GA: 9 projects under construction.
 
 ### 05. Battery Plant Locations Do Not Equal Operating Plants
 
@@ -189,7 +189,7 @@ Texas has 26 projects under construction. Virginia has the largest announced tot
 Our dataset tracks 20 battery cell plant projects in 12 states. Georgia, Michigan, and Tennessee each have three. Some are planned, some operating, and some delayed. The markers are not all operating factories.
 
 > **Clicks:** First show national distribution, then highlight GA, MI and TN.
-> **Key facts:** 20 from DOE historical dataset plus updates; status not uniform.
+> **Key facts:** 22 facility records: exclude the UBE solvent site and the verified KORE cancellation to count 20 cell-plant records in 12 states.
 
 ### 06. Battery Production and Delays Appear Side by Side
 
@@ -198,7 +198,7 @@ Our dataset tracks 20 battery cell plant projects in 12 states. Georgia, Michiga
 Panasonic in Kansas and Toyota in North Carolina have documented production milestones. Other battery projects faced delays, pauses, or cancellations. A press announcement is not proof that production started.
 
 > **Clicks:** Click to reveal operating examples first, then the uncertain projects.
-> **Key facts:** Official production vs unconfirmed/delayed statuses.
+> **Key facts:** Kansas and North Carolina report production. The reviewed sources give Queen Creek an end-2026 target. The Ohio joint venture separately confirmed ESS cell production.
 
 ### 07. Four Major Semiconductor Projects Have Different Timelines
 
@@ -207,7 +207,7 @@ Panasonic in Kansas and Toyota in North Carolina have documented production mile
 We looked at TSMC, Texas Instruments, Micron, and Samsung. Some manufacturing has started, while other facilities remain planned or delayed. Investment announcements are not completed spending. Next, we turn to gas monitoring and competition. My teammate will now discuss gas monitoring and competitors.
 
 > **Clicks:** Reveal one company at a time; hand over after the fourth.
-> **Key facts:** Four named fab project groups, mixed statuses.
+> **Key facts:** Micron raised its U.S. investment plan to more than $250B through 2035. This covers multiple sites.
 > **Hand over:** "My teammate will now discuss gas monitoring and competitors."
 
 ## Speaker 3: Gas monitoring & competitors

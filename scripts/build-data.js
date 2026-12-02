@@ -52,7 +52,7 @@ const states = Object.entries(STATES).map(([code, name]) => {
   const by = m => uniq(comp.filter(e => e.metric === m).map(e => e.company));
   const all = facilities.filter(f => f.state === code);
   // Only exclude plants whose cancellation is Verified; Inferred reports stay counted but flagged.
-  const isCancelled = f => /cancel/i.test(f.status_update || '') && f.status_update_status === 'Verified';
+  const isCancelled = require('./facility-scope').cancelled;
   const fac = all.filter(f => !isCancelled(f));
   const presence = uniq(comp.filter(e => ['hq','office','distributor','service'].includes(e.metric)).map(e => e.company));
   return {
