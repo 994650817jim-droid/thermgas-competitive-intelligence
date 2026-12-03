@@ -2,18 +2,18 @@
 
 *Independent student research, Northeastern University MSBA. Not an official ThermGAS publication.*
 
-118 sources. Sources last checked on 2026-12-01. Market data as of 2026-11-16. Generated from `data/sources.json` by `scripts/tools/build-sources.js`.
+123 sources. Sources last checked on 2026-12-02. Market data as of 2026-12-02. Generated from `data/sources.json` by `scripts/tools/build-sources.js`.
 
 **How to read this list.** Each source has an ID (S = competitive and company research, M = market data). Every number in the dashboard, the presentation and the Excel workbook cites one of these IDs. *Source date* is the date of the document; *accessed* is when the team read it. Vendor documents are the vendor's own claims; no laboratory testing was done.
 
 | Group | Sources |
 |---|---|
-| Government, regulators and standards bodies | 21 |
+| Government, regulators and standards bodies | 23 |
 | ThermGAS (the subject company) | 16 |
-| Competitor and vendor documents (vendor claims) | 57 |
+| Competitor and vendor documents (vendor claims) | 60 |
 | News, trade press, trackers and other secondary sources | 24 |
 
-## Government, regulators and standards bodies (21)
+## Government, regulators and standards bodies (23)
 
 | ID | Publisher | Title | Source date | Accessed | Link |
 |---|---|---|---|---|---|
@@ -38,6 +38,8 @@
 | M36 | Pennsylvania Governor's Office | Governor Shapiro announces Amazon plans to invest $20 billion in Pennsylvania for AI infrastructure | 2025-06-09 | 2026-11-16 | [link](https://www.pa.gov/governor/newsroom/2025-press-releases/gov-announces-amazon-to-invest--20b-in-pa--largest-capital-inves) |
 | M37 | State of Indiana | Gov. Holcomb announces Amazon Web Services plans to invest $11B in Northern Indiana | 2024-04-25 | 2026-11-16 | [link](https://events.in.gov/event/gov-holcomb-announces-amazon-web-services-plans-to-invest-11b-to-create-a-new-data-center-campus-in-northern-indiana) |
 | M38 | State of Indiana | Gov. Braun breaks ground on $10B Meta data center campus at LEAP District | 2026-02-11 | 2026-11-16 | [link](https://events.in.gov/event/gov-braun-breaks-ground-on-10b-meta-data-center-campus-at-leap-district) |
+| M39 | U.S. Census Bureau | County Business Patterns 2023, county-level industry file | 2023 data | 2026-12-02 | [link](https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip) |
+| M43 | U.S. Census Bureau | 2023 Ohio places gazetteer, Jeffersonville village (GEOID 3938920) | 2023 | 2026-12-02 | [link](https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_gaz_place_39.txt) |
 
 ## ThermGAS (the subject company) (16)
 
@@ -60,11 +62,11 @@
 | M18 | ThermGAS | Semiconductor Gas Monitor for SF6, NF3, C4F6 and CF4 (industry page) | N/A | 2026-11-16 | [link](https://thermgas.com/semiconductors/) |
 | M19 | ThermGAS | Data Center Refrigerant Leak Detection Systems (industry page) | N/A | 2026-11-16 | [link](https://thermgas.com/data-centers/) |
 
-## Competitor and vendor documents (vendor claims) (57)
+## Competitor and vendor documents (vendor claims) (60)
 
 | ID | Publisher | Title | Source date | Accessed | Link |
 |---|---|---|---|---|---|
-| S20 | ION Science | Dimethyl carbonate (CAS 616-38-6) gas data - PID response factors | N/A | 2026-11-07 | [link](https://ionscience.com/en/gases/dioxane-14/) |
+| S20 | ION Science | PID response-factor chart access (search CAS 616-38-6); individual DMC gas page reviewed in November 2026 has moved | N/A | 2026-12-02 | [link](https://ionscience.com/gb/ion-science-pid-response-factor-chart/) |
 | S21 | ION Science | TVOC 2 Continuous VOC Gas Detector (product page) | N/A | 2026-11-07 | [link](https://ionscience.com/en/products/tvoc-2-continuous-voc-gas-detector/) |
 | S22 | ION Science | FALCO 2 11.7 eV fixed VOC monitor (product page) | N/A | 2026-11-07 | [link](https://ionscience.com/en/products/falco-2-11-7-ev/) |
 | S23 | ION Science | Where to Buy - global distributors and offices (USA site) | N/A | 2026-11-07 | [link](https://ionscience.com/usa/where-to-buy/) |
@@ -95,7 +97,7 @@
 | S100 | MSA Safety (via distributor-hosted datasheet) | Chillgard 5000 Refrigerant Leak Monitor datasheet | N/A | 2026-11-07 | [link](https://flameskill.co.uk/wp-content/uploads/2023/10/MSA-Chillguard-5000-datasheet.pdf) |
 | S101 | MSA Safety (press release) | MSA Safety Completes Acquisition of Bacharach, Inc. | 2021-07-01 | 2026-11-07 | [link](https://news.msasafety.com/2021-07-01-MSA-Safety-Completes-Acquisition-of-Bacharach,-Inc-A-Leader-in-Heating,-Ventilation,-Air-Conditioning-and-Refrigeration-HVAC-R-Leak-Detection,1) |
 | S103 | Kele (U.S. reseller) | MSA Chillgard 5000 4-point w/ strobe A-CG5000-0-4-1-0: list $29,885 / sale $15,540.20 (search excerpt; page blocked by bot check) | N/A | 2026-11-07 | [link](https://www.kele.com/product/gas-and-specialty-sensors/refrigerant/msa/a-cg5000-0-4-1-0) |
-| S110 | Advanced Energy | INNOVA 3433i photoacoustic gas monitor data sheet | N/A | 2026-11-07 | [link](https://www.advancedenergy.com/globalassets/resources-root/data-sheets/en-gs-innova3433i-data-sheet.pdf) |
+| S110 | Advanced Energy | INNOVA 3433i specifications, manufacturer datasheet collection, p. 37 | N/A | 2026-12-02 | [link](https://www.advancedenergy.com/getmedia/a939d5ac-e46f-49c5-aba0-c21974eacfe6/innova-datasheet-merged.pdf#page=37) |
 | S120 | Westech Industrial (Gasera distributor) | Gasera brand page | N/A | 2026-11-07 | [link](https://westech-ind.com/brands/gasera/) |
 | S140 | Sigma-Aldrich / Fisher SDS | Dimethyl carbonate SDS - LEL 4.22 vol%, UEL 12.87 vol%; flash point 14-18 C; no OSHA/NIOSH/ACGIH limits listed | N/A | 2026-11-07 | [link](https://fscimage.fishersci.com/msds/43465.htm) |
 | S213 | Riken Keiki Co., Ltd. | Company overview (net sales 55.21 billion yen for the year ended March 2026; 1,465 consolidated employees; established 1939; head office Tokyo) | N/A | 2026-11-30 | [link](https://www.rikenkeiki.co.jp/company/overview) |
@@ -121,6 +123,9 @@
 | M11 | TSMC | TSMC intends to expand its investment in the United States to US$165 billion (press release) | 2025-03-04 | 2026-11-16 | [link](https://pr.tsmc.com/english/news/3210) |
 | M21 | Toyota USA Newsroom | Toyota Battery Manufacturing North Carolina (investment $13.9B; began shipping batteries June 2025) | 2025 | 2026-11-16 | [link](https://pressroom.toyota.com/facility/toyota-battery-manufacturing-north-carolina) |
 | M31 | BoomTownIndex | U.S. Data Center Tracker: 547 project rows (compiled April 2026; largest projects re-checked October 2026). Per-state counts computed by this project from the page data | 2026-04 / 2026-10 | 2026-11-16 | [link](https://boomtownindex.com/data-centers/) |
+| M40 | L-H Battery Company | L-H Battery begins mass production of ESS battery cells in Fayette County, Ohio | 2026-07-01 announcement | 2026-12-02 | [link](https://lhbattery.com/l-h-battery-company-begins-mass-production-of-ess-battery-cells-in-fayette-county-ohio/) |
+| M41 | LG Energy Solution | Q4 2025 business results, 46-Series Arizona production target (slide 11) | Q4 2025 results | 2026-12-02 | [link](https://www.lgensol.com/upload/file/irEvent/25_4Q_LGES_business_performance_F_EN.pdf) |
+| M42 | Micron Technology | U.S. investment plan exceeds $250B through 2035; first concrete poured in New York | 2026-07-09 | 2026-12-02 | [link](https://investors.micron.com/news/press-release/2026/Micron-Accelerates-U-S--Investments-Pours-First-Concrete-at-New-York-Fab/) |
 
 ## News, trade press, trackers and other secondary sources (24)
 

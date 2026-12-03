@@ -5,7 +5,7 @@ const path = require('path');
 const D = p => path.join(__dirname, '..', '..', 'data', p);
 const M = JSON.parse(fs.readFileSync(D('market_sizing.json'), 'utf8'));
 const S = Object.fromEntries(JSON.parse(fs.readFileSync(D('sources.json'), 'utf8')).map(s => [s.id, s]));
-const cite = ids => (ids || []).map(i => `[${i}](${S[i].url})`).join(', ');
+const cite = ids => [...new Set(ids || [])].map(i => `[${i}](${S[i].url})`).join(', ');
 const n = x => Number(x).toLocaleString('en-US');
 const esc = s => String(s).replace(/\|/g, '/');
 const L = [];
@@ -44,7 +44,7 @@ const q3 = M.q3;
 p('## Question 3. Data center construction by state', '', q3.intro, '', `${q3.national.text} (${cite(q3.national.sources)})`, '',
   '| Rank | State | # Projects | Total announced investment | Under construction | Leading developers | Incentives | Source |', '|---|---|---|---|---|---|---|---|');
 [...q3.states].sort((a, b) => b.announced_b - a.announced_b).forEach((s, i) =>
-  p(`| ${i + 1} | ${s.name} | ${s.projects} | $${s.announced_b}B | ${s.under_construction} ($${s.uc_b}B) | ${esc(s.developers)} | ${esc(s.incentives)} | ${cite([...s.sources, ...s.incentive_sources])} |`));
+  p(`| ${i + 1} | ${s.name} | ${s.projects} | $${s.announced_b.toFixed(1)}B | ${s.under_construction} ($${s.uc_b.toFixed(1)}B) | ${esc(s.developers)} | ${esc(s.incentives)} | ${cite([...s.sources, ...s.incentive_sources])} |`));
 p('', q3.ranking_note, '', '**Flagship projects**', '', ...q3.states.map(s => `- **${s.name}:** ${s.flagship}${s.caveat ? ` Note: ${s.caveat}` : ''}`), '',
   `**Recommendation.** ${q3.recommendation.text} *(${q3.recommendation.status}; ${cite(q3.recommendation.sources)})*`, '',
   `**Why data centers need refrigerant monitoring.** ${q3.fit.text} *(${q3.fit.status}; ${cite(q3.fit.sources)})*`, '',

@@ -23,7 +23,7 @@ function Stage({ i, step, scale, setStep, open, act, print, onAdvance }: { i: nu
   );
 }
 
-/** Static copy for PDF: the twelve slides, each in its final state, one per page. */
+/** Static copy for PDF: the main slides, each in its final state, one per page. */
 function PrintView() {
   const [w, setW] = useState(window.innerWidth);
   useEffect(() => {
@@ -55,7 +55,7 @@ const LAB: { k: Theme; name: string; note: string }[] = [
   { k: 'C', name: 'C · Modern Consulting', note: 'White, hairlines, one blue. Charts and type carry everything.' },
 ];
 function LabView() {
-  const picks = ['cover', 'map', 'landscape'];
+  const picks = ['cover', 'dcmap', 'landscape'];
   const [w, setW] = useState(window.innerWidth);
   useEffect(() => { const on = () => setW(window.innerWidth); window.addEventListener('resize', on); return () => window.removeEventListener('resize', on); }, []);
   const scale = Math.max(0.16, Math.min(0.36, (w - 96) / 3 / STAGE_W));
@@ -234,7 +234,7 @@ export default function Present({ params }: { params: URLSearchParams }) {
   const scale = fitScale(size.w, size.h, clean ? 0 : BAR_H);
   return (
     <div className="pz" role="region" aria-label="Presentation">
-      <div className="pz-main"><Stage key={pos.i} i={pos.i} step={pos.step} scale={scale} setStep={setStep} open={open} act={act} print={clean} onAdvance={() => act('next')} /></div>
+      <div className="pz-main" key={pos.i}><Stage i={pos.i} step={pos.step} scale={scale} setStep={setStep} open={open} act={act} print={clean} onAdvance={() => act('next')} /></div>
       {notes && <div className="pz-notes" role="note"><b>{sp?.label ?? 'Q&A'} · {M.label}</b>{say}</div>}
       {!clean && bar}{over}
     </div>

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "ThermGAS market sizing and targeting evidence",
-    "as_of": "2026-11-16",
+    "as_of": "2026-12-02",
     "note": "Independent student research. Figures are quoted from the cited sources; derived numbers (sums, counts) are computed by scripts/tools/compute-market.js. Applicability to ThermGAS (why a facility needs leak detection) is the team's reasoning and is labeled Inferred."
   },
   "q1": {
@@ -485,12 +485,11 @@
             ]
           },
           {
-            "text": "TSMC and Micron both raised their U.S. capital commitments in 2025 (TSMC to $165B, Micron to $200B).",
+            "text": "TSMC announced a $165B U.S. plan in 2025. Micron raised its planned U.S. investment to more than $250B through 2035 in July 2026.",
             "status": "Verified",
             "sources": [
               "M11",
-              "M12",
-              "M14"
+              "M42"
             ]
           },
           {
@@ -506,10 +505,11 @@
             "company": "TSMC Arizona",
             "location": "Phoenix, AZ",
             "state": "AZ",
-            "investment": "$165B total planned U.S. investment (incl. $65B ongoing Phoenix investment); CHIPS award up to $11.565B",
+            "investment": "$265B announced investment in Arizona (July 2026)",
             "status": "First Phoenix fab in volume production since late 2024; expansion adds three fabs, two advanced-packaging plants and an R&D center. Second-fab volume production reported for 2027 (secondary).",
             "sources": [
-              "M11",
+              "M44",
+              "M45",
               "M14"
             ]
           },
@@ -529,9 +529,10 @@
             "company": "Micron",
             "location": "Boise, ID and Clay, NY (also Manassas, VA)",
             "state": "ID / NY",
-            "investment": "$200B plan announced June 2025 (NIST); later raised to $250B through 2035 (TrendForce, secondary); CHIPS award $6.44B",
-            "status": "Idaho first fab: wafer output mid-to-2H 2027 (secondary). New York first fab opening delayed from 2028 to Q3 2030 (CRS).",
+            "investment": "More than $250B in planned U.S. investment through 2035 (July 2026). Earlier June 2025 plan: $200B. CHIPS award: $6.44B.",
+            "status": "Idaho first fab: wafer output mid-to-2H 2027 (secondary). New York first fab opening delayed from 2028 to Q3 2030 (CRS). Micron announced the first concrete pour in Clay, NY, on July 9, 2026.",
             "sources": [
+              "M42",
               "M12",
               "M14",
               "M15",
@@ -627,10 +628,22 @@
             "location": "Queen Creek, AZ",
             "state": "AZ",
             "investment": "$5.5B",
-            "status": "Cylindrical-cell mass production targeted for H1 2026 (March 2025 reports). No 2026 confirmation found.",
+            "status": "LG Energy Solution targeted Arizona 46-series production by end-2026. A production start is unconfirmed in the reviewed evidence.",
             "sources": [
+              "M41",
               "M24",
               "S148"
+            ]
+          },
+          {
+            "company": "L-H Battery Company (LG Energy Solution / Honda)",
+            "location": "Jeffersonville, Fayette County, OH",
+            "state": "OH",
+            "investment": "Over $4.4B (company-reported facility investment)",
+            "status": "Company announced mass production of ESS cells in July 2026; the first output supplies stationary storage.",
+            "sources": [
+              "M40",
+              "M43"
             ]
           }
         ],
@@ -660,9 +673,9 @@
         "state": "VA",
         "name": "Virginia",
         "projects": 41,
-        "announced_b": 162.2,
+        "announced_b": 162.1698,
         "under_construction": 13,
-        "uc_b": 18.4,
+        "uc_b": 18.389,
         "ex_largest_b": 62.2,
         "developers": "Google, Amazon Web Services, The Garrett Companies, Tract, QTS, Iron Mountain",
         "flagship": "Southern Virginia Megasite at Berry Hill ($100B, planned; Stack Infrastructure affiliate); Google Chesterfield ($9B, under construction)",
@@ -681,9 +694,9 @@
         "state": "GA",
         "name": "Georgia",
         "projects": 43,
-        "announced_b": 128,
+        "announced_b": 127.989,
         "under_construction": 9,
-        "uc_b": 18.9,
+        "uc_b": 18.899,
         "ex_largest_b": 107,
         "developers": "Atlas Development, Amazon, QTS, Microsoft, Trammell Crow Company",
         "flagship": "Forsyth Technology Campus ($21B, planned); AWS Richmond County ($10B, under construction)",
@@ -702,9 +715,9 @@
         "state": "TX",
         "name": "Texas",
         "projects": 58,
-        "announced_b": 116.2,
+        "announced_b": 116.18505,
         "under_construction": 26,
-        "uc_b": 52.9,
+        "uc_b": 52.9476,
         "ex_largest_b": 104.2,
         "developers": "Crusoe, Stream Data Centers, Fermi America, Core Scientific, Microsoft, EdgeConneX",
         "flagship": "Texas Critical Data Centers, Ector County ($12B, under construction); Meta El Paso ($10B, under construction); Skybox/Prologis Hutto ($10B, under construction)",
@@ -723,7 +736,7 @@
         "state": "IN",
         "name": "Indiana",
         "projects": 21,
-        "announced_b": 105.9,
+        "announced_b": 105.869,
         "under_construction": 4,
         "uc_b": 23.8,
         "ex_largest_b": 40.9,
@@ -746,9 +759,9 @@
         "state": "PA",
         "name": "Pennsylvania",
         "projects": 32,
-        "announced_b": 84,
+        "announced_b": 84.03,
         "under_construction": 7,
-        "uc_b": 43.1,
+        "uc_b": 43.08,
         "ex_largest_b": 69,
         "developers": "Carlisle Development Partners / PowerHouse Data Centers, Aligned Data Centers, Homer City Redevelopment / Kiewit, International Electric Power",
         "flagship": "Amazon at least $20B (announced June 2025; Salem Township and Falls Township first); PAX-1 Cumberland County ($15B, under construction); Homer City energy campus ($10B)",
@@ -768,9 +781,9 @@
         "state": "OH",
         "name": "Ohio",
         "projects": 33,
-        "announced_b": 66.6,
+        "announced_b": 66.629,
         "under_construction": 13,
-        "uc_b": 15.5,
+        "uc_b": 15.477,
         "ex_largest_b": 33.3,
         "developers": "Amazon Web Services, SoftBank / SB Energy, OpenAI, Oracle, Meta, Microsoft",
         "flagship": "PORTS Technology Campus, Pike County ($33.3B, planned); AWS Xenia ($4B, under construction); Stargate campus, Trumbull County ($3.6B, under construction)",
@@ -788,8 +801,8 @@
     ],
     "ranking_note": "Rankings differ by measure, so three are shown. Announced dollars are dominated by a few very large planned campuses (e.g., $100B in Virginia, $65B in Indiana, $21B in Georgia), which may never be built as announced. Projects already under construction are the better signal for near-term chiller-room demand.",
     "recommendation": {
-      "short": "Go first to Texas (most projects, 26 under construction), then Virginia (largest announced total), then Georgia (home state, but its equipment tax exemption is being repealed). Watch Ohio.",
-      "text": "Prioritize Texas first and Virginia second, and treat Georgia as the third target. Texas has the most projects (58) and by far the most under construction (26, $52.9B), with a stable large-project tax exemption. Virginia has the largest announced total ($162.2B) and 13 projects under construction, though its incentive regime is being reviewed. Georgia (43 projects, $128.0B) is ThermGAS's home state (Roswell) so service and sales travel is shortest, but its equipment tax exemption is being repealed and only 9 projects are under construction. Ohio has 13 projects under construction but has paused new exemptions, so keep it on a watch list.",
+      "short": "Go first to Texas (most projects, 26 under construction), then Virginia (largest announced total among the six researched states), then Georgia (home state, but its equipment tax exemption is being repealed). Watch Ohio.",
+      "text": "Prioritize Texas first and Virginia second, and treat Georgia as the third target. Texas has the most projects (58) and by far the most under construction (26, $52.9B), with a stable large-project tax exemption. Virginia has the largest announced total among the six researched states ($162.2B) and 13 projects under construction, though its incentive regime is being reviewed. Georgia (43 projects, $128.0B) is ThermGAS's home state (Roswell) so service and sales travel is shortest, but its equipment tax exemption is being repealed and only 9 projects are under construction. Ohio has 13 projects under construction but has paused new exemptions, so keep it on a watch list.",
       "status": "Inferred (ranking and recommendation are the team's judgment from Verified counts and incentive facts)",
       "sources": [
         "M31",
@@ -818,5 +831,249 @@
     "CBP 2024 files were not yet released; state cells are partly suppressed.",
     "Samsung Taylor, Hyundai-LG Georgia and LG Arizona operating status could not be confirmed from primary sources.",
     "Micron's $250B figure and the Idaho/New York timing come from trade press, not a company release read in full."
-  ]
+  ],
+  "ai_growth": {
+    "tsmc": {
+      "text": "$265B",
+      "sources": [
+        "M44",
+        "M45"
+      ],
+      "status": "Verified"
+    },
+    "construction": {
+      "text": "$96.5B annual rate of U.S. data center construction, Sept 2026, up 90% in a year",
+      "sources": [
+        "M49"
+      ],
+      "status": "Verified"
+    },
+    "capacity": {
+      "text": "7,481 MW under construction in CBRE’s 8 primary markets, H1 2026",
+      "sources": [
+        "M46"
+      ],
+      "status": "Verified"
+    },
+    "rack": {
+      "text": "An AI rack draws about 120 kW versus about 8 kW for a typical rack",
+      "sources": [
+        "S241",
+        "S242"
+      ],
+      "status": "Verified"
+    },
+    "epa": {
+      "text": "46 U.S. electronics manufacturing facilities reported under EPA Subpart I in 2023",
+      "sources": [
+        "M51"
+      ],
+      "status": "Verified"
+    },
+    "window": {
+      "text": "Fab shell construction has peaked; 2026 to 2030 is the tool move-in and ramp window, when gas detection is installed",
+      "sources": [
+        "M52",
+        "M14"
+      ],
+      "status": "Inferred"
+    },
+    "cells": {
+      "text": "20 lithium-ion cell-plant projects tracked across 12 states",
+      "sources": [
+        "S130",
+        "S143",
+        "M21"
+      ],
+      "status": "Verified"
+    },
+    "sites": {
+      "text": "Selected project sites: former BlueOval SK (KY, TN), Gotion (IL), StarPlus (IN)",
+      "sources": [
+        "S142",
+        "M53",
+        "S130"
+      ],
+      "status": "Verified"
+    },
+    "capex": {
+      "text": "Cloud company capital spending: about $720B to $740B guided for 2026",
+      "sources": [
+        "M50"
+      ],
+      "status": "Verified"
+    },
+    "chillers": {
+      "text": "Common entry point: every one of these plants runs a chiller plant, the same job as a cold-storage machinery room.",
+      "sources": [
+        "M19",
+        "S240"
+      ],
+      "status": "Inferred"
+    },
+    "detectors": {
+      "text": "A single fab alone can install hundreds to thousands of gas detectors.",
+      "sources": [
+        "S243"
+      ],
+      "status": "Vendor claim"
+    },
+    "audit": {
+      "text": "Georgia’s broader statewide study estimated 35 under construction and 249 announced as of December 2025. The tracker records 9 under construction.",
+      "sources": [
+        "M47",
+        "M31"
+      ],
+      "status": "Verified"
+    },
+    "ranks": {
+      "text": "Atlanta ranks first by MW under construction among CBRE’s 8 primary markets (H1 2026). Georgia ranks eighth by 2023 state data center electricity use (EPRI).",
+      "sources": [
+        "M46",
+        "M48"
+      ],
+      "status": "Verified"
+    },
+    "comparison": {
+      "text": "DMC ionizes at about 10.5 eV, near the standard 10.6 eV lamp threshold. Its signal is weak, and IPA cleaning solvent can swamp it.",
+      "sources": [
+        "S02",
+        "S20"
+      ],
+      "status": "Verified"
+    },
+    "context": {
+      "construction": "September preliminary, seasonally adjusted annual rate of private construction spending; 90.3% growth year over year.",
+      "capacity": "Atlanta: 2,882 MW under construction, up 52.3% year over year. The eight-market total is rounded to whole MW.",
+      "rack": "NVIDIA GB200 NVL72 full-rack power density compared with Uptime Institute's 2024 rack-density survey.",
+      "window": "August construction spending on computers, electronics and electrical equipment: $52.3B annual rate, versus $95.4B one year earlier. The timing of tool installation varies by project.",
+      "sites": "The DOE project count and the selected operator examples have different coverage. The BlueOval SK joint venture was split, with Kentucky assigned to Ford and Tennessee to SK On."
+    },
+    "plants": [
+      {
+        "name": "Data center",
+        "points": [
+          {
+            "area": "Central chiller plant",
+            "text": "Refrigerants, R-134a moving to R-513A and R-1234ze. Detection is required in machinery rooms under ASHRAE 15.",
+            "sources": [
+              "S240",
+              "M19",
+              "S249"
+            ],
+            "refrigerant": true
+          },
+          {
+            "area": "Data hall cooling units",
+            "text": "New A2L refrigerants (R-32, R-454B) bring leak detection and mitigation requirements.",
+            "sources": [
+              "S247",
+              "S249"
+            ],
+            "refrigerant": true
+          },
+          {
+            "area": "Lithium-ion UPS battery room",
+            "text": "Electrolyte vapor (DMC) is released before thermal runaway.",
+            "sources": [
+              "S02",
+              "S80"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "On-site substation",
+            "text": "SF6 in switchgear, a potent greenhouse gas.",
+            "sources": [
+              "S248"
+            ],
+            "refrigerant": false
+          }
+        ]
+      },
+      {
+        "name": "Battery plant",
+        "points": [
+          {
+            "area": "Electrolyte storage, mixing and transfer",
+            "text": "DMC, a volatile and highly flammable electrolyte solvent.",
+            "sources": [
+              "S02",
+              "S52"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Cell filling",
+            "text": "DMC vapor at the filling machines.",
+            "sources": [
+              "S52",
+              "S02"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Formation and aging",
+            "text": "Leaking or damaged cells release electrolyte vapor.",
+            "sources": [
+              "S52",
+              "S02"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Dry rooms and process chillers",
+            "text": "Large refrigeration systems keep dry rooms at very low humidity.",
+            "sources": [
+              "S250",
+              "S240"
+            ],
+            "refrigerant": true
+          }
+        ]
+      },
+      {
+        "name": "Semiconductor fab",
+        "points": [
+          {
+            "area": "CVD tools",
+            "text": "NF3 cleans deposition chambers every day; it is toxic.",
+            "sources": [
+              "M18",
+              "M51",
+              "S244"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Etch tools",
+            "text": "C4F6 and other fluorocarbons for advanced etching.",
+            "sources": [
+              "M18",
+              "S244"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Gas cabinets and valve boxes",
+            "text": "Hazardous gases are monitored continuously where they are stored and distributed.",
+            "sources": [
+              "S243",
+              "M18"
+            ],
+            "refrigerant": false
+          },
+          {
+            "area": "Facility and sub-fab chillers",
+            "text": "Refrigerants and fluorinated heat transfer fluids.",
+            "sources": [
+              "M51",
+              "S240"
+            ],
+            "refrigerant": true
+          }
+        ]
+      }
+    ]
+  }
 }

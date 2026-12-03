@@ -158,13 +158,17 @@
     },
     {
       "operator": "Honda/LG Energy Solution",
-      "city": "Jefferson",
+      "city": "Jeffersonville",
       "state": "OH",
       "type": "Li-ion cell plant",
       "status_in_source": "Planned",
       "capacity_gwh": 40,
       "source": "S130",
-      "status": "Verified"
+      "status": "Verified",
+      "status_update": "July 2026: mass production of ESS cells announced.",
+      "status_update_source": "M40",
+      "status_update_status": "Verified",
+      "location_source": "M43"
     },
     {
       "operator": "Hyundai-LG Energy Solution (HL-GA), per S147",
@@ -201,8 +205,8 @@
       "capacity_gwh": 27,
       "source": "S130",
       "status": "Verified",
-      "status_update": "LGES targeted 46-series cylindrical mass production in H1 2026",
-      "status_update_source": "S148",
+      "status_update": "LG Energy Solution targeted Arizona 46-series production by end-2026. A production start is unconfirmed in the reviewed evidence.",
+      "status_update_source": "M41",
       "status_update_status": "Verified"
     },
     {
@@ -230,7 +234,7 @@
     },
     {
       "operator": "Toyota",
-      "city": "Greensboro",
+      "city": "Liberty",
       "state": "NC",
       "type": "Li-ion cell plant",
       "status_in_source": "Planned",

@@ -2,260 +2,314 @@
 
 *Generated from `dashboard/src/present/notes.json` by `scripts/tools/build-script.js`. Edit the notes there, then run `npm run data`.*
 
-Twelve slides, three speakers, four slides each. Open the slides at `#/present`. The research behind them has 118 dated sources.
+15 slides, 3 speakers. Open the slides at `#/present`. The research behind them has 143 dated sources.
 
 | Version | Length | Spoken words | When to use |
 |---|---|---|---|
-| Executive version | 7:30 | 1033 | The full talk, with the map and matrix clicks |
-| Express version | 5:00 | 640 | A short slot. Press the down arrow to skip a slide's clicks |
+| Full findings | 10:00 | 1063 | The full talk, with the map and matrix clicks |
+| Short findings | 7:00 | 451 | A short slot. Press the down arrow to skip a slide's clicks |
 
 | Speaker | Slides | Section | Executive | Express |
 |---|---|---|---|---|
-| Speaker 1 | 1-4 | Competitors | 2:30 | 1:40 |
-| Speaker 2 | 5-8 | Pharma and the U.S. market | 2:30 | 1:40 |
-| Speaker 3 | 9-12 | Recommendations | 2:30 | 1:40 |
+| Speaker 1 | 1-2 | Introduction & key findings | 1:30 | 1:04 |
+| Speaker 2 | 3-10 | Data centers, batteries & fabs | 4:00 | 2:50 |
+| Speaker 3 | 11-15 | Gas monitoring & competitors | 4:30 | 3:06 |
 
 **Keys.** Right arrow or Space: next click, then next slide. Left arrow: back. Down arrow: skip to the next slide. R: start the current slide again. O: overview. N: notes. Q: questions. F: full screen. Esc: exit. The control bar switches between the two scripts.
 
 ---
 
-# Executive version (7:30)
+# Full findings (10:00)
 
-## Speaker 1: Competitors
+## Speaker 1: Introduction & key findings
 
-### 01. U.S. Market Intelligence
+### 01. U.S. Market Intelligence: Four Areas
 
-*20 seconds, ends by 0:20, no clicks.*
+*60 seconds, ends by 1:00, no clicks.*
 
-Good morning. We are three analysts from the Northeastern MSBA program. Over the next few minutes we will answer two questions for ThermGAS: who competes with you, and where is the U.S. market. This is independent student research built from public sources. It is not an official ThermGAS document.
+Good morning, everyone. Today, we will share the findings from our U.S. market research. We focused on four areas: data centers, battery plants, semiconductor factories, and competitors. For each industry, we looked at where projects are located and what their current status is. For competition, we compared products and the public evidence behind them. Our research uses company documents, government reports, and industry trackers. We catalogued 143 source entries. We will clearly separate announced plans, operating facilities, and actual customer evidence. Now, let me share our main findings.
 
-> **Clicks:** No click. Wait for the room, then start.
-> **Key facts:** Independent student research. Public sources only.
+> **Clicks:** No click. Do not introduce ThermGAS to its own managers.
+> **Key facts:** 143 source entries in the evidence register; four research areas.
 
-### 02. Two direct rivals, no public U.S. customer found, and 665 pharma plants to call first
+### 02. Three Key Findings Across U.S. Industry
 
-*35 seconds, ends by 0:55, no clicks.*
+*30 seconds, ends by 1:30, no clicks.*
 
-Here is the answer first. In battery plants, only two rivals do the same job as ThermGAS, and we found no vendor with a public U.S. battery-plant customer. So the first reference site is still open. In the established business, we looked hardest at pharmaceutical plants. There are 1,877 in the United States, and the 665 larger ones make a practical first outreach list. And what we recommend validating first is small: one tested detection figure for DMC.
+We found three main things. First, Texas leads our data center tracker with 58 projects. Second, battery and semiconductor projects include both production milestones and delays. Third, we identified two close competitors for battery DMC monitoring: ION Science and Riken Keiki. My teammate will now explain the maps and project data.
 
-> **Clicks:** No click. Read the headline once, slowly.
-> **Key facts:** 2 direct rivals. 0 public U.S. battery-plant customers found. 665 of 1,877 pharma plants have 50 or more staff.
+> **Clicks:** Keep Slide 2 brief. Point to three figures, then hand over.
+> **Key facts:** TX 58; 20 tracked battery plant projects; 2 close DMC competitors.
+> **Hand over:** "My teammate will now explain the maps and project data."
 
-### 03. Only two rivals do the same job and market it to U.S. battery plants
+## Speaker 2: Data centers, batteries & fabs
 
-*45 seconds, ends by 1:40, 3 clicks on this slide.*
+### 03. AI is building three physical markets at once
 
-We start with competitors, for one job: monitoring DMC vapor in battery plants. We researched eleven companies and placed every product with two questions. Going up: does it do the same job as ThermGAS? Going right: does the vendor market it to battery plants, and does it have a U.S. sales channel? ION Science and Riken Keiki answer yes to both. Honeywell is different. Its system detects a venting event. It does not report how much DMC is in the room, so it competes for the budget, not the job. Note what the right-hand axis is: marketing and sales presence. It is not proof of sales.
+*26 seconds, ends by 1:56, no clicks.*
 
-> **Clicks:** Three clicks: ION Science, Riken Keiki, Honeywell. In the express version press the down arrow to skip them.
-> **Key facts:** 11 companies researched. The right-hand axis is marketing plus a U.S. sales channel, not sales.
+Trace training, robots and autonomous driving into the buildings they require. Training needs compute and chips. Mobile systems add batteries. The cards give the scale of construction, but a tracked cell project or a corporate investment plan still needs a site-level status check.
 
-### 04. All three market to battery makers. None shows a U.S. battery-plant customer.
+> **Clicks:** Trace one driver through its market connections.
+> **Key facts:** Figures describe spending, projects and reporting facilities with distinct scopes.
 
-*50 seconds, ends by 2:30, 2 clicks on this slide.*
+### 04. Data Center Projects Cluster in a Few States
 
-So what do we actually know about each rival? We separate three levels of evidence. First, what the vendor says. ION Science lists lithium-ion battery manufacturing as an application. Riken Keiki's battery page names electrolyte filling and DMC. Honeywell sells its system as a gigafactory fire solution. Second, U.S. presence, which we verified for all three. Third, a named U.S. battery-plant customer. We found none, for anyone. Riken claims over ten thousand detectors worldwide, but names no U.S. plant. That leaves an opening, shown in the last row. One caution: vendors use different units, so we do not rank performance. My teammate will now turn to the market.
+*31 seconds, ends by 2:27, 2 clicks on this slide.*
 
-> **Clicks:** Click 1: the customer row. Click 2: where ThermGAS can win.
-> **Key facts:** ION Science: Texas office, dealers in 10 states. Riken Keiki: sold through RKI, California. Honeywell: one public U.S. site, an energy-storage facility, not a battery plant.
-> **Hand over:** "My teammate will now turn to the market."
+Thank you. This map shows projects in a public U.S. data center tracker. Texas leads with 58 projects, followed by Georgia with 43 and Virginia with 41. The dataset includes announced, planned, and under-construction projects, so not all of them are completed facilities. A separate report counts projects that started construction during 2026. Those two project totals use different definitions and should not be combined. This map shows the geographic concentration of activity.
 
-## Speaker 2: Pharma and the U.S. market
+> **Clicks:** Click one: highlight Texas. Click two: Georgia and Virginia.
+> **Key facts:** M31 tracker, not completed-site count.
 
-### 05. ThermGAS serves two different monitoring jobs
+### 05. Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value
 
-*30 seconds, ends by 3:00, 1 click on this slide.*
+*35 seconds, ends by 3:02, 2 clicks on this slide.*
 
-Thank you. Before the market numbers, one clarification. ThermGAS serves two different monitoring jobs. On the left, battery plants and DMC: the new application you just heard about. On the right, the established business: refrigerant and specialty-gas monitoring in pharma plants, data centers and chip fabs. The rivals there are a different set, and we come back to them on slide eight. The market work that follows is about this right-hand side.
+Now we compare the three states. Texas has 26 projects under construction, representing about 52.9 billion dollars in construction value in our tracker. Virginia has the largest announced total among the three states on this slide: 162.2 billion dollars. However, one planned campus accounts for 100 billion of that amount. Georgia has 43 projects overall, with nine under construction. This shows why project totals, announced amounts, and work already underway are different measurements. None of these investment numbers is a ThermGAS sales estimate.
 
-> **Clicks:** Click once when you say: on the right.
-> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business. Its pharma rivals are on slide 8.
+> **Clicks:** Reveal each state in order. Flag Virginia's large planned project.
+> **Key facts:** TX: 26 projects under construction, valued at $52.9B. VA: $162.2B announced. GA: 9 projects under construction.
 
-### 06. Pharma plants concentrate in California and four East Coast states
+### 06. Battery Plant Locations Do Not Equal Operating Plants
 
-*33 seconds, ends by 3:33, 2 clicks on this slide.*
+*35 seconds, ends by 3:37, 2 clicks on this slide.*
 
-We looked hardest at pharmaceutical plants. Why pharma? Finished-dose and biological plants depend on cold storage, cleanrooms and chilled water, which means chiller plants and refrigerant to monitor. That link is our reasoning. The count is from the U.S. Census. California has the most plants, 286. New Jersey, Florida, Massachusetts and New York follow, each above one hundred. Georgia, the home state, has 41. The same map switches to data centers, battery plants and chip fabs.
+Our battery research tracks 20 cell plant projects across 12 states, using an older federal list and later status updates. Georgia, Michigan, and Tennessee each have three projects in that dataset. But a marker on the map does not mean that a facility is currently operating. The records include planned plants, production sites, and projects that have been delayed or changed. The map helps show where battery manufacturing activity was announced. We need the individual status reports to tell which plants are actually producing.
 
-> **Clicks:** Click 1: California. Click 2: the four East Coast states. Switch a layer only if asked.
-> **Key facts:** California 286, New Jersey 147, Florida 123, Massachusetts 115, New York 111, Georgia 41.
+> **Clicks:** First show national distribution, then highlight GA, MI and TN.
+> **Key facts:** 22 facility records: exclude the UBE solvent site and the verified KORE cancellation to count 20 cell-plant records in 12 states.
 
-### 07. 665 larger plants make a first outreach list, not a market size
+### 07. Battery Production and Delays Appear Side by Side
 
-*47 seconds, ends by 4:20, 1 click on this slide.*
+*27 seconds, ends by 4:04, 1 click on this slide.*
 
-How many of those plants matter? The Census counts 1,877 plants in the two industry codes we chose: pharmaceutical preparations and biological products. But most are small. Almost five hundred have fewer than five employees. We draw the line at fifty employees. That leaves 665 plants. We treat size as a proxy: a larger plant is more likely to run its own chiller plant. That is our assumption, not a measured fact. From there, the trail stops. We found no public data on which plants have refrigerant systems that need monitoring, or who budgets for it. So 665 is a first outreach list. It is not a market size.
+Kansas and North Carolina have documented production milestones. In Ohio, Honda and LG’s joint venture confirmed in July 2026 that its Jeffersonville plant began producing stationary storage cells. In Georgia, the start of cell production was still unconfirmed in our reviewed sources. LG’s revised plan targeted the end of 2026 for Arizona 46-series production. That remains a target in our evidence.
 
-> **Clicks:** Click once when you say: we draw the line at fifty.
-> **Key facts:** 1,877 plants in codes 325412 and 325414. 492 have fewer than 5 staff. 665 have 50 or more.
+> **Clicks:** Click to reveal operating examples first, then the uncertain projects.
+> **Key facts:** Kansas and North Carolina report production. The reviewed sources give Queen Creek an end-2026 target. The Ohio joint venture separately confirmed ESS cell production.
 
-### 08. No refrigerant rival we checked names a U.S. pharma customer
+### 08. Four Major Semiconductor Projects Have Different Timelines
 
-*40 seconds, ends by 5:00, 1 click on this slide.*
+*31 seconds, ends by 4:35, 1 click on this slide.*
 
-Who competes for pharma plants? We checked thirteen vendors' own websites. In refrigerant monitoring, the job ThermGAS does, none of those sites names a U.S. pharmaceutical customer. MSA shows one pharma case, GSK, at a site in the UK. Only CTI and Toxalert even list pharma as an industry. Specialists in other gases look different: PureAire lists pharma clients for oxygen monitoring, and Draeger has a pharma page. One rule may matter: from January 2027, EPA requires automatic leak detection on large existing refrigeration systems. Over to my teammate for what to do about it.
+For semiconductor manufacturing, we followed four major groups: TSMC, Texas Instruments, Micron, and Samsung. Their published investment plans cover several years, not money already spent. TSMC has production at its first Arizona fab. Texas Instruments has reported progress at Sherman. Micron raised its U.S. plan to more than 250 billion dollars through 2035, spanning several sites. Samsung's Taylor project also has a changing schedule. The evidence shows major investment activity, but the project stage differs by company.
 
-> **Clicks:** Starts on refrigerant rivals. Click once for the other gases. In the express version press the down arrow.
-> **Key facts:** 13 vendors checked. MSA: GSK case, UK site. CTI: $1,691 to $2,041 per sensor. PureAire: from $2,255. EPA rule: 1,500 lb or more, existing systems by January 1, 2027.
-> **Hand over:** "Over to my teammate for what to do about it."
+> **Clicks:** Reveal the project groups, then move inside the plants.
+> **Key facts:** Micron raised its U.S. investment plan to more than $250B through 2035. This covers multiple sites.
 
-## Speaker 3: Recommendations
+### 09. Where gas detection is needed inside each plant
 
-### 09. Three product claims, five questions a buyer cannot yet check
+*27 seconds, ends by 5:02, no clicks.*
 
-*40 seconds, ends by 5:40, no clicks.*
+Start with the blue chiller markers. Then trace the orange points into a UPS room, an electrolyte filling line and a fab gas cabinet. The equipment and gas at each point determine the monitoring task. The diagrams illustrate typical arrangements.
 
-Thank you. So can ThermGAS win in batteries? On the left are its product claims: it targets DMC itself, it has no lamp to replace, and one analyzer covers up to 24 points. These are vendor claims. On the right are five open questions: the DMC detection figure, which appears as both 0.5 and 1 ppm; a flammable-area safety rating; a public price; a customer case; and independent test results. Until those are answered, a buyer cannot check the claims. That is the gap our plan closes.
+> **Clicks:** Follow matching numbers from each cutaway to its legend.
+> **Key facts:** Machinery-room requirements depend on the applicable installation and standard.
 
-> **Clicks:** No click. Left side fast, right side slow.
-> **Key facts:** 0.5 ppm on one page, 1 ppm on another. Up to 24 sample points.
+### 10. Where ThermGAS’s opportunity is
 
-### 10. Where to start depends on the job
+*28 seconds, ends by 5:30, no clicks.*
 
-*35 seconds, ends by 6:15, 1 click on this slide.*
+Atlanta is a practical starting point for room-level refrigerant coverage. In batteries, the opening is selective DMC monitoring around mixed solvents. The same capability can serve UPS rooms. Fabs need interference data and a reference. My teammate will now discuss gas monitoring and competitors.
 
-Where should ThermGAS start? It depends on the job. For a battery DMC pilot, we suggest Georgia first, because it is home and has three cell plants on the federal list. Kansas and North Carolina have plants already in production. For pharma outreach, the plants are where the map showed: California, New Jersey, Florida, Massachusetts and New York. Georgia has 41 pharma plants, close enough to visit first. The choice of states is our judgment, built on verified counts.
+> **Clicks:** Point to the qualitative priorities and hand over.
+> **Key facts:** Priority is team judgment. Named customer evidence remains limited.
+> **Hand over:** "My teammate will now discuss gas monitoring and competitors."
 
-> **Clicks:** Starts on the battery states. Click once for pharma.
-> **Key facts:** Georgia: 3 battery plants and 41 pharma plants. The ranking is the team's judgment.
+## Speaker 3: Gas monitoring & competitors
 
-### 11. A 90-day plan with a decision point every 30 days
+### 11. Fabs Use Several Specialized Process Gases
 
-*50 seconds, ends by 7:05, 2 clicks on this slide.*
+*55 seconds, ends by 6:25, 1 click on this slide.*
 
-Here is the plan we propose: ninety days, with a decision point every thirty. Days zero to thirty: fix the evidence. Publish one tested DMC specification and write the flammable-area position. The suggested owner is the applications engineering lead. If the lab results contradict the claim, stop here. Days thirty-one to sixty: test the message in five to eight buyer interviews, and line up a pilot site in Georgia or the Southeast. Days sixty-one to ninety: install one analyzer next to the customer's existing detector and log the results. Each phase has a deliverable and a go or no-go test. These are our proposals, not approved company plans.
+Thank you. Semiconductor manufacturing uses several specialized gases. ThermGAS's semiconductor product page names SF6, NF3, C4F6, and CF4 for process monitoring, such as cleaning and etching. Fabs also have cooling systems, where refrigerant monitoring is a different application. The need for each detector depends on the equipment and location. These are applications described by the vendor, not proof that every factory uses the product. We did not find verified installations linking these specific monitors to the four fab projects in our market list.
 
-> **Clicks:** Click 1: days 31 to 60. Click 2: days 61 to 90. Press R to start the timeline again.
-> **Key facts:** Go or no-go at day 30, 60 and 90. Owner entries are suggested roles, not named people. The third deliverable of each phase is in the dashboard, not on the slide.
+> **Clicks:** Reveal process gases first, then cooling. Label claims clearly.
+> **Key facts:** M18 industry page: vendor claim, not fab customer proof.
 
-### 12. One decision: approve a 30-day evidence sprint
+### 12. Two Close Battery DMC Rivals and a Different Safety System
 
-*25 seconds, ends by 7:30, no clicks.*
+*55 seconds, ends by 7:20, 3 clicks on this slide.*
 
-To close. We ask management to consider one step: approve the thirty-day evidence sprint before any pilot or sales spending. It turns a claim into something a buyer can check, before money is spent on a site. We did not estimate what it costs. The live dashboard has everything you saw, with its sources. Scan the code to open it. Thank you. We welcome your questions.
+Our competitive matrix focuses on one task: measuring DMC vapor in battery manufacturing. Up means the product does a more similar job. Right means the vendor markets to battery producers and has a U.S. sales channel. ION Science and Riken Keiki are the closest matches in the public evidence. Honeywell's Li-ion Tamer is different. It detects battery off-gassing events instead of reporting DMC concentration. Products can compete for a safety budget without doing the same job. This chart is not a ranking of market share or proven sales.
 
-> **Clicks:** Leave this slide up during questions. Press Q for the question links.
-> **Key facts:** The ask is a 30-day step. Its cost was not estimated. Whether customer talks wait is management's choice.
+> **Clicks:** Three clicks: ION, Riken, Honeywell. Do not generalize to data centers/fabs.
+> **Key facts:** Battery DMC-specific matrix, not an all-market competitor ranking.
+
+### 13. Published Product Claims Differ From Verified Customers
+
+*60 seconds, ends by 8:20, 2 clicks on this slide.*
+
+We also separated what vendors publish from what can be confirmed. ION Science describes a fixed vapor monitor for battery manufacturing. Riken Keiki discusses monitoring near electrolyte filling. Honeywell promotes an off-gas fire-warning system. We found public U.S. office or sales-channel evidence, but no named U.S. battery manufacturing customer for these particular products in the sources we reviewed. That does not mean the companies have no customers. Their specifications also use different measurement methods and conditions, so we cannot rank the products fairly from public brochures alone.
+
+> **Clicks:** Click once for named-customer evidence, once for caveats.
+> **Key facts:** Marketing ≠ sold to an identified US factory.
+
+### 14. Publicly Documented U.S. Competitor Presence Is Uneven
+
+*55 seconds, ends by 9:15, 1 click on this slide.*
+
+We mapped locations where competitors publicly list an office, distributor, headquarters, or service point. For example, ION Science has a U.S. office in Texas and dealers in several states. Riken Keiki is represented by RKI Instruments in California. Some regions have more documented local presence than others. A blank state, however, does not mean the company cannot sell or serve customers there. Our map only measures what the public sources identify. It is not a sales territory map and does not estimate market share.
+
+> **Clicks:** Reveal channel locations, then the caution for blank states.
+> **Key facts:** Local presence records are not market shares or customer locations.
+
+### 15. Four Research Findings and Their Limits
+
+*45 seconds, ends by 10:00, no clicks.*
+
+To conclude, our research found four things. Data center activity is concentrated in states like Texas, Georgia, and Virginia. Battery plants show a mix of production, plans, and delays. Semiconductor projects involve major announced investments but different timelines. Finally, competitors differ by the gas-monitoring task. We kept vendor statements separate from documented projects and unknown customer details. The online dashboard contains the tables and source links behind these results. Thank you for listening. We welcome your questions.
+
+> **Clicks:** Leave QR on screen; press Q to show supporting evidence.
+> **Key facts:** Only findings, no recommended company actions.
 
 ---
 
-# Express version (5:00)
+# Short findings (7:00)
 
-## Speaker 1: Competitors
+## Speaker 1: Introduction & key findings
 
-### 01. U.S. Market Intelligence
+### 01. U.S. Market Intelligence: Four Areas
 
-*12 seconds, ends by 0:12, no clicks.*
+*42 seconds, ends by 0:42, no clicks.*
 
-Good morning. We are a student research team from Northeastern. This is independent research, not an official ThermGAS document. Two questions: who competes, and where is the market.
+Good morning. Our research focuses on data centers, battery plants, semiconductor factories, and competitors. We used company information, government sources, and industry trackers. Our goal is to show what we found and what remains uncertain.
 
-> **Clicks:** No click. Wait for the room, then start.
-> **Key facts:** Independent student research. Public sources only.
+> **Clicks:** No click. Do not introduce ThermGAS to its own managers.
+> **Key facts:** 143 source entries in the evidence register; four research areas.
 
-### 02. Two direct rivals, no public U.S. customer found, and 665 pharma plants to call first
+### 02. Three Key Findings Across U.S. Industry
 
-*22 seconds, ends by 0:34, no clicks.*
+*22 seconds, ends by 1:04, no clicks.*
 
-Here is the answer first. In battery plants, only two rivals do the same job, and we found no vendor with a public U.S. battery-plant customer. In pharma, 665 larger plants make a first outreach list. And the first thing to validate is one tested DMC detection figure.
+Three findings: Texas has 58 tracked data center projects; manufacturing projects show both progress and delays; and two close battery DMC competitors are ION Science and Riken Keiki. My teammate will now explain the maps and project data.
 
-> **Clicks:** No click. Read the headline once, slowly.
-> **Key facts:** 2 direct rivals. 0 public U.S. battery-plant customers found. 665 of 1,877 pharma plants have 50 or more staff.
+> **Clicks:** Keep Slide 2 brief. Point to three figures, then hand over.
+> **Key facts:** TX 58; 20 tracked battery plant projects; 2 close DMC competitors.
+> **Hand over:** "My teammate will now explain the maps and project data."
 
-### 03. Only two rivals do the same job and market it to U.S. battery plants
+## Speaker 2: Data centers, batteries & fabs
 
-*32 seconds, ends by 1:06, 3 clicks on this slide.*
+### 03. AI is building three physical markets at once
 
-We start with competitors, for one job: DMC vapor in battery plants. We placed eleven companies with two questions: does the product do the same job, and does the vendor market it to battery plants with a U.S. sales channel? Only ION Science and Riken Keiki answer yes to both. Honeywell detects a venting event, not how much DMC is in the room. The chart shows marketing and presence, not proof of sales.
+*19 seconds, ends by 1:23, no clicks.*
 
-> **Clicks:** Three clicks: ION Science, Riken Keiki, Honeywell. In the express version press the down arrow to skip them.
-> **Key facts:** 11 companies researched. The right-hand axis is marketing plus a U.S. sales channel, not sales.
+Follow the arrows from AI uses to data centers, battery plants and fabs. The figures describe different stages of investment.
 
-### 04. All three market to battery makers. None shows a U.S. battery-plant customer.
+> **Clicks:** Trace one driver through its market connections.
+> **Key facts:** Figures describe spending, projects and reporting facilities with distinct scopes.
 
-*34 seconds, ends by 1:40, 2 clicks on this slide.*
+### 04. Data Center Projects Cluster in a Few States
 
-What do we actually know about each rival? Three levels. What the vendor says: all three market to battery makers. U.S. presence, which we verified: all three have it. And a named U.S. battery-plant customer: we found none, for anyone. That gap is the opening for ThermGAS. We do not rank performance, because vendors use different units and test conditions. My teammate will now turn to the market.
+*20 seconds, ends by 1:43, 2 clicks on this slide.*
 
-> **Clicks:** Click 1: the customer row. Click 2: where ThermGAS can win.
-> **Key facts:** ION Science: Texas office, dealers in 10 states. Riken Keiki: sold through RKI, California. Honeywell: one public U.S. site, an energy-storage facility, not a battery plant.
-> **Hand over:** "My teammate will now turn to the market."
+Texas has 58 tracked data center projects, Georgia 43, and Virginia 41. The tracker also includes planned projects, not just completed buildings. Construction-start counts are a separate measure.
 
-## Speaker 2: Pharma and the U.S. market
+> **Clicks:** Click one: highlight Texas. Click two: Georgia and Virginia.
+> **Key facts:** M31 tracker, not completed-site count.
 
-### 05. ThermGAS serves two different monitoring jobs
+### 05. Across TX, VA and GA, Texas Leads Construction and Virginia Leads Announced Value
 
-*20 seconds, ends by 2:00, 1 click on this slide.*
+*24 seconds, ends by 2:07, 2 clicks on this slide.*
 
-Thank you. One clarification. ThermGAS serves two jobs. Battery DMC, the new application you just heard about. And the established business: refrigerant and specialty-gas monitoring in pharma plants, data centers and chip fabs. Different rivals, which we cover on slide eight. The market work is about this second job.
+Texas has 26 projects under construction. Among these three states, Virginia has the largest announced total, but one planned campus accounts for 100 billion dollars. Georgia has nine projects underway. These are project estimates, not completed spending.
 
-> **Clicks:** Click once when you say: on the right.
-> **Key facts:** Battery DMC is the new application. Refrigerant monitoring is the established business. Its pharma rivals are on slide 8.
+> **Clicks:** Reveal each state in order. Flag Virginia's large planned project.
+> **Key facts:** TX: 26 projects under construction, valued at $52.9B. VA: $162.2B announced. GA: 9 projects under construction.
 
-### 06. Pharma plants concentrate in California and four East Coast states
+### 06. Battery Plant Locations Do Not Equal Operating Plants
 
-*24 seconds, ends by 2:24, 2 clicks on this slide.*
+*23 seconds, ends by 2:30, 2 clicks on this slide.*
 
-We looked hardest at pharmaceutical plants, because cold storage and cleanrooms mean chiller plants and refrigerant to monitor. That link is our reasoning. The counts are from the Census. California has the most, 286. New Jersey, Florida, Massachusetts and New York follow. Georgia, the home state, has 41.
+Our dataset tracks 20 battery cell plant projects in 12 states. Georgia, Michigan, and Tennessee each have three. Some are planned, some operating, and some delayed. The markers are not all operating factories.
 
-> **Clicks:** Click 1: California. Click 2: the four East Coast states. Switch a layer only if asked.
-> **Key facts:** California 286, New Jersey 147, Florida 123, Massachusetts 115, New York 111, Georgia 41.
+> **Clicks:** First show national distribution, then highlight GA, MI and TN.
+> **Key facts:** 22 facility records: exclude the UBE solvent site and the verified KORE cancellation to count 20 cell-plant records in 12 states.
 
-### 07. 665 larger plants make a first outreach list, not a market size
+### 07. Battery Production and Delays Appear Side by Side
 
-*34 seconds, ends by 2:58, 1 click on this slide.*
+*20 seconds, ends by 2:50, 1 click on this slide.*
 
-How many of those plants matter? The Census counts 1,877 plants in our two industry codes, but most are small. We draw the line at fifty employees, which leaves 665. Size is our proxy for having a chiller plant. That is an assumption. Beyond that we found no public data on which plants need monitoring or who budgets for it. So 665 is a first outreach list, not a market size.
+Panasonic in Kansas and Toyota in North Carolina have documented production milestones. Other battery projects faced delays, pauses, or cancellations. A press announcement is not proof that production started.
 
-> **Clicks:** Click once when you say: we draw the line at fifty.
-> **Key facts:** 1,877 plants in codes 325412 and 325414. 492 have fewer than 5 staff. 665 have 50 or more.
+> **Clicks:** Click to reveal operating examples first, then the uncertain projects.
+> **Key facts:** Kansas and North Carolina report production. The reviewed sources give Queen Creek an end-2026 target. The Ohio joint venture separately confirmed ESS cell production.
 
-### 08. No refrigerant rival we checked names a U.S. pharma customer
+### 08. Four Major Semiconductor Projects Have Different Timelines
 
-*22 seconds, ends by 3:20, 1 click on this slide.*
+*22 seconds, ends by 3:12, 1 click on this slide.*
 
-Who competes for pharma plants? Among the refrigerant-monitor vendors we checked, none names a U.S. pharmaceutical customer on its site. Oxygen and safety specialists, PureAire and Draeger, do target pharma. And from January 2027, EPA requires automatic leak detection on large existing refrigeration systems. Over to my teammate for what to do about it.
+We looked at TSMC, Texas Instruments, Micron, and Samsung. Some manufacturing has started, while other facilities remain planned or delayed. Investment announcements are not completed spending. Next, we look inside the plants.
 
-> **Clicks:** Starts on refrigerant rivals. Click once for the other gases. In the express version press the down arrow.
-> **Key facts:** 13 vendors checked. MSA: GSK case, UK site. CTI: $1,691 to $2,041 per sensor. PureAire: from $2,255. EPA rule: 1,500 lb or more, existing systems by January 1, 2027.
-> **Hand over:** "Over to my teammate for what to do about it."
+> **Clicks:** Reveal the project groups, then move inside the plants.
+> **Key facts:** Micron raised its U.S. investment plan to more than $250B through 2035. This covers multiple sites.
 
-## Speaker 3: Recommendations
+### 09. Where gas detection is needed inside each plant
 
-### 09. Three product claims, five questions a buyer cannot yet check
+*20 seconds, ends by 3:32, no clicks.*
 
-*28 seconds, ends by 3:48, no clicks.*
+Blue markers show refrigeration. Orange markers lead to UPS electrolyte vapor, cell filling and process gases at fab tools and cabinets.
 
-So can ThermGAS win? Its claims are plausible: it targets DMC itself, has no lamp to replace, and covers up to 24 points. But five questions are open: the DMC figure appears as both 0.5 and 1 ppm, and we found no flammable-area rating, public price, customer case or independent test.
+> **Clicks:** Follow matching numbers from each cutaway to its legend.
+> **Key facts:** Machinery-room requirements depend on the applicable installation and standard.
 
-> **Clicks:** No click. Left side fast, right side slow.
-> **Key facts:** 0.5 ppm on one page, 1 ppm on another. Up to 24 sample points.
+### 10. Where ThermGAS’s opportunity is
 
-### 10. Where to start depends on the job
+*22 seconds, ends by 3:54, no clicks.*
 
-*22 seconds, ends by 4:10, 1 click on this slide.*
+Prioritize data centers, then DMC at battery plants and UPS rooms. Treat fabs as a specialist opportunity. My teammate will now discuss gas monitoring and competitors.
 
-Where to start depends on the job. For a battery DMC pilot: Georgia, the home state, then states with plants already producing. For pharma outreach: California and four East Coast states, with Georgia's 41 plants as a nearby start. The ranking is our judgment.
+> **Clicks:** Point to the qualitative priorities and hand over.
+> **Key facts:** Priority is team judgment. Named customer evidence remains limited.
+> **Hand over:** "My teammate will now discuss gas monitoring and competitors."
 
-> **Clicks:** Starts on the battery states. Click once for pharma.
-> **Key facts:** Georgia: 3 battery plants and 41 pharma plants. The ranking is the team's judgment.
+## Speaker 3: Gas monitoring & competitors
 
-### 11. A 90-day plan with a decision point every 30 days
+### 11. Fabs Use Several Specialized Process Gases
 
-*33 seconds, ends by 4:43, 2 clicks on this slide.*
+*38 seconds, ends by 4:32, 1 click on this slide.*
 
-We propose ninety days with a decision point every thirty. First, fix the evidence: one tested DMC specification and a flammable-area position. Second, test the message in buyer interviews and line up a pilot site. Third, start one pilot next to the customer's existing detector. Each phase has an owner role, a deliverable and a go or no-go test. These are proposals, not company plans.
+ThermGAS lists SF6, NF3, C4F6, and CF4 for semiconductor applications. Refrigerant monitoring is a separate task. Product descriptions do not prove adoption at the fabs we researched.
 
-> **Clicks:** Click 1: days 31 to 60. Click 2: days 61 to 90. Press R to start the timeline again.
-> **Key facts:** Go or no-go at day 30, 60 and 90. Owner entries are suggested roles, not named people. The third deliverable of each phase is in the dashboard, not on the slide.
+> **Clicks:** Reveal process gases first, then cooling. Label claims clearly.
+> **Key facts:** M18 industry page: vendor claim, not fab customer proof.
 
-### 12. One decision: approve a 30-day evidence sprint
+### 12. Two Close Battery DMC Rivals and a Different Safety System
 
-*17 seconds, ends by 5:00, no clicks.*
+*39 seconds, ends by 5:11, 3 clicks on this slide.*
 
-To close: we ask you to consider one step. Approve the thirty-day evidence sprint before any pilot or sales spending. We did not estimate its cost. The live dashboard is behind this code, with every source. Thank you. Questions are welcome.
+The matrix compares task overlap and public U.S. market presence. ION Science and Riken Keiki are close DMC competitors. Honeywell detects off-gassing events, a different job. This is not a market-share chart.
 
-> **Clicks:** Leave this slide up during questions. Press Q for the question links.
-> **Key facts:** The ask is a 30-day step. Its cost was not estimated. Whether customer talks wait is management's choice.
+> **Clicks:** Three clicks: ION, Riken, Honeywell. Do not generalize to data centers/fabs.
+> **Key facts:** Battery DMC-specific matrix, not an all-market competitor ranking.
+
+### 13. Published Product Claims Differ From Verified Customers
+
+*41 seconds, ends by 5:52, 2 clicks on this slide.*
+
+These three vendors describe battery-related uses. We found U.S. sales presence, but no named U.S. battery factory for those products in the sources checked. Different methods prevent a fair performance ranking.
+
+> **Clicks:** Click once for named-customer evidence, once for caveats.
+> **Key facts:** Marketing ≠ sold to an identified US factory.
+
+### 14. Publicly Documented U.S. Competitor Presence Is Uneven
+
+*38 seconds, ends by 6:30, 1 click on this slide.*
+
+This map uses public offices, service locations, and distributor records. ION Science has a Texas office; Riken has a U.S. presence through RKI in California. A blank state does not prove no competition.
+
+> **Clicks:** Reveal channel locations, then the caution for blank states.
+> **Key facts:** Local presence records are not market shares or customer locations.
+
+### 15. Four Research Findings and Their Limits
+
+*30 seconds, ends by 7:00, no clicks.*
+
+In summary: data center projects are concentrated; battery plant statuses differ; semiconductor plans have different timelines; and competitors vary by monitoring task. The dashboard has our sources. Thank you.
+
+> **Clicks:** Leave QR on screen; press Q to show supporting evidence.
+> **Key facts:** Only findings, no recommended company actions.
 
 ---
 
@@ -263,9 +317,9 @@ To close: we ask you to consider one step. Approve the thirty-day evidence sprin
 
 Press Q for the questions slide. Its links open the live dashboard, and "Back to presentation" returns to the slide.
 
-- **How did you pick the pharma industry codes?** From the official Census definitions: 325412 covers finished dosage forms and 325414 covers vaccines and blood fractions. The choice is our reasoning, labeled Inferred.
-- **Does any rival have a U.S. pharma customer?** None of the thirteen vendor sites we read names one for refrigerant monitoring. MSA shows GSK, at a UK site. PureAire lists pharma clients for oxygen monitors. Not found on a website is not proof there are none.
-- **Why 543 data center projects on the map but 178 in the text?** 543 is every project in a public tracker: announced, planned and under construction. 178 is a separate count of projects that started construction from January to September 2026.
-- **Why no price comparison, market share or market size?** ThermGAS prices are not public and no market share is published. We chose not to estimate them.
+- **Why do data center counts differ?** The tracker includes planned and active projects. ConstructConnect's 178 counts projects that started construction January to September 2026. These are different scopes.
+- **Are all 20 battery plants operating?** No. The historical DOE list plus status updates contains planned, operating and changed projects. Each needs an individual status check.
+- **Are fab investment announcements actual completed spending?** No. They are multi-year announced plans. Site status and completion dates vary.
+- **Does an empty state on the competitor map mean no competition?** No. The map only shows verified offices, distributors and service sites from public records.
 
-*Independent student research, Northeastern University MSBA. Not an official ThermGAS publication. Recommendations are proposals from the research team, not approved company strategy.*
+*Independent student research, Northeastern University MSBA. Not an official ThermGAS publication.*

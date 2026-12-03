@@ -87,7 +87,7 @@ export function StatePanel({ code }: { code: string }) {
   return (
     <Card title={S.name} sub={nothing ? 'Not Verified / Insufficient Evidence' : 'Click "View table" for the rows and sources behind each number'}>
       <Disclosure title="Data centers" srcs={['M31']}
-        headline={dc ? <><b className="mono">{dc.projects}</b> projects · <b className="mono">${dc.announced_b}B</b> announced · <b className="mono">{dc.under_construction}</b> under construction</> : <span className="nodata">No projects in the tracker</span>}
+        headline={dc ? <><b className="mono">{dc.projects}</b> projects · <b className="mono">${Number(dc.announced_b.toFixed(1))}B</b> announced · <b className="mono">{dc.under_construction}</b> under construction</> : <span className="nodata">No projects in the tracker</span>}
         sub={dc ? 'Announced investment, not spending. Secondary tracker, compiled Apr–Oct 2026.' : undefined} open={!!q}>
         {dc && (
           <>
@@ -117,7 +117,7 @@ export function StatePanel({ code }: { code: string }) {
 
       <Disclosure title="Battery plants" srcs={['S130']}
         headline={fac.length ? <><b className="mono">{S.battery_cell_plants}</b> cell plant(s) · <b className="mono">{S.battery_cell_gwh} GWh</b>{S.dmc_solvent_plants ? ' · DMC solvent plant' : ''}</> : <span className="nodata">None in the DOE list</span>}
-        sub={fac.length ? 'Announced capacity; several plants changed status in 2025-26' : undefined}>
+        sub={fac.length ? 'National total: 22 facility records minus one verified cancellation and one solvent site = 20 tracked cell plants.' : undefined}>
         {fac.length > 0 && (
           <div className="table-wrap"><table className="t">
             <thead><tr><th>Operator</th><th>City</th><th>GWh</th><th>Status</th><th>Source</th></tr></thead>
@@ -164,7 +164,7 @@ function MapView({ params }: { params: URLSearchParams }) {
   const max = Math.max(1, ...states.map(s => value(layer, s.code)));
   const tip = (code: string) => {
     const m = ms[code] ?? {};
-    if (layer === 'dc') return m.data_centers ? `${m.data_centers.projects} projects · $${m.data_centers.announced_b}B announced · ${m.data_centers.under_construction} under construction` : '';
+    if (layer === 'dc') return m.data_centers ? `${m.data_centers.projects} projects · $${Number(m.data_centers.announced_b.toFixed(1))}B announced · ${m.data_centers.under_construction} under construction` : '';
     if (layer === 'pharma') return m.pharma ? `${fmt(m.pharma.est)} establishments · ${fmt(m.pharma.emp)} employees` : '';
     if (layer === 'battery') { const s = stateByCode[code]; return s.battery_cell_plants ? `${s.battery_cell_gwh} GWh in ${s.battery_cell_plants} plant(s)` : ''; }
     if (layer === 'fab') return semiIn(code).map(r => r.company).join(', ');
@@ -373,8 +373,8 @@ function DcView() {
               <td className="mono">{i + 1}</td>
               <td><a href={`#/market?s=${s.state}&layer=dc`}><b>{s.name}</b></a><div className="small muted">{s.flagship}</div></td>
               <td className="mono">{s.projects}</td>
-              <td className="mono">${s.announced_b}B{s.caveat && <div className="small muted" style={{ fontWeight: 400 }}>{s.caveat}</div>}</td>
-              <td className="mono">{s.under_construction} (${s.uc_b}B)</td>
+              <td className="mono">${Number(s.announced_b.toFixed(1))}B{s.caveat && <div className="small muted" style={{ fontWeight: 400 }}>{s.caveat}</div>}</td>
+              <td className="mono">{s.under_construction} (${Number(s.uc_b.toFixed(1))}B)</td>
               <td>{s.developers}</td>
               <td>{s.incentive_short}<div style={{ marginTop: 4 }}><Badge status={s.incentive_status} /></div></td>
               <td><Src ids={[...s.sources, ...s.incentive_sources]} /></td>

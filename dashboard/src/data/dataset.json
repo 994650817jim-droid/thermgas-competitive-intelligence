@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "sources": [
   {
    "id": "S01",
@@ -10,7 +10,7 @@
    "access_date": "2026-11-07",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S02",
@@ -21,7 +21,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S03",
@@ -32,7 +32,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S04",
@@ -43,7 +43,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S05",
@@ -54,7 +54,7 @@
    "access_date": "2026-11-07",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S06",
@@ -65,7 +65,7 @@
    "access_date": "2026-11-07",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S07",
@@ -76,7 +76,7 @@
    "access_date": "2026-11-07",
    "type": "Customer references (company claim)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S08",
@@ -87,7 +87,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S09",
@@ -98,7 +98,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S10",
@@ -109,7 +109,7 @@
    "access_date": "2026-11-07",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S11",
@@ -120,7 +120,7 @@
    "access_date": "2026-11-07",
    "type": "Prior project work",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S12",
@@ -131,18 +131,19 @@
    "access_date": "2026-11-07",
    "type": "Prior project work",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S20",
    "publisher": "ION Science",
-   "title": "Dimethyl carbonate (CAS 616-38-6) gas data - PID response factors",
-   "url": "https://ionscience.com/en/gases/dioxane-14/",
+   "title": "PID response-factor chart access (search CAS 616-38-6); individual DMC gas page reviewed in November 2026 has moved",
+   "url": "https://ionscience.com/gb/ion-science-pid-response-factor-chart/",
    "source_date": "N/A",
-   "access_date": "2026-11-07",
+   "access_date": "2026-12-02",
    "type": "Product documentation",
+   "original_url": "https://ionscience.com/en/gases/dioxane-14/",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S21",
@@ -153,7 +154,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S22",
@@ -164,7 +165,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S23",
@@ -175,7 +176,7 @@
    "access_date": "2026-11-07",
    "type": "Channel / distributor list",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S30",
@@ -186,7 +187,7 @@
    "access_date": "2026-11-07",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S31",
@@ -197,7 +198,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S32",
@@ -208,7 +209,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S33",
@@ -219,7 +220,7 @@
    "access_date": "2026-11-07",
    "type": "Industry news",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S34",
@@ -230,7 +231,7 @@
    "access_date": "2026-11-07",
    "type": "Company news",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S35",
@@ -241,7 +242,7 @@
    "access_date": "2026-11-07",
    "type": "Public reseller price",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S36",
@@ -252,7 +253,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S40",
@@ -263,7 +264,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S41",
@@ -273,8 +274,8 @@
    "source_date": "N/A",
    "access_date": "2026-11-07",
    "type": "Third-party catalog",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "HTTP 403 — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S42",
@@ -285,7 +286,7 @@
    "access_date": "2026-11-07",
    "type": "Industry news",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S50",
@@ -296,7 +297,7 @@
    "access_date": "2026-11-07",
    "type": "Distributor application note",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S51",
@@ -307,7 +308,7 @@
    "access_date": "2026-11-07",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S60",
@@ -318,7 +319,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation (distributor-hosted)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S61",
@@ -329,7 +330,7 @@
    "access_date": "2026-11-07",
    "type": "Government-derived registry",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S70",
@@ -340,7 +341,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S71",
@@ -351,7 +352,7 @@
    "access_date": "2026-11-07",
    "type": "Business directory",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S80",
@@ -362,7 +363,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S90",
@@ -373,7 +374,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation (distributor-hosted)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S91",
@@ -383,8 +384,8 @@
    "source_date": "N/A",
    "access_date": "2026-11-07",
    "type": "Industry news",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S92",
@@ -394,8 +395,8 @@
    "source_date": "N/A",
    "access_date": "2026-11-07",
    "type": "Business directory",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S100",
@@ -406,7 +407,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation (distributor-hosted)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S101",
@@ -417,7 +418,7 @@
    "access_date": "2026-11-07",
    "type": "Company press release",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S102",
@@ -427,19 +428,19 @@
    "source_date": "N/A",
    "access_date": "2026-11-07",
    "type": "Industry news",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S110",
    "publisher": "Advanced Energy",
-   "title": "INNOVA 3433i photoacoustic gas monitor data sheet",
-   "url": "https://www.advancedenergy.com/globalassets/resources-root/data-sheets/en-gs-innova3433i-data-sheet.pdf",
+   "title": "INNOVA 3433i specifications, manufacturer datasheet collection, p. 37",
+   "url": "https://www.advancedenergy.com/getmedia/a939d5ac-e46f-49c5-aba0-c21974eacfe6/innova-datasheet-merged.pdf#page=37",
    "source_date": "N/A",
-   "access_date": "2026-11-07",
+   "access_date": "2026-12-02",
    "type": "Product documentation",
-   "link_check": "Not found (404)",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S120",
@@ -450,7 +451,7 @@
    "access_date": "2026-11-07",
    "type": "Distributor page",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S130",
@@ -461,7 +462,7 @@
    "access_date": "2026-11-07",
    "type": "Government data",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S131",
@@ -472,7 +473,7 @@
    "access_date": "2026-11-07",
    "type": "Industry news",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S132",
@@ -482,8 +483,8 @@
    "source_date": "2024-03 (per NREL news)",
    "access_date": "2026-11-07 (attempted)",
    "type": "Government data (not used)",
-   "link_check": "No response",
-   "link_checked": "2026-11-17"
+   "link_check": "No response — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S140",
@@ -493,8 +494,8 @@
    "source_date": "N/A",
    "access_date": "2026-11-07",
    "type": "Safety data sheet",
-   "link_check": "No response",
-   "link_checked": "2026-11-17"
+   "link_check": "No response — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S24",
@@ -504,8 +505,8 @@
    "source_date": "2025-06 (availability note)",
    "access_date": "2026-11-07",
    "type": "Public reseller price",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S25",
@@ -516,7 +517,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation (search excerpt)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S37",
@@ -527,7 +528,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S38",
@@ -538,7 +539,7 @@
    "access_date": "2026-11-07",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S39",
@@ -549,7 +550,7 @@
    "access_date": "2026-11-07",
    "type": "Public customer reference",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S43",
@@ -560,7 +561,7 @@
    "access_date": "2026-11-07",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S44",
@@ -571,7 +572,7 @@
    "access_date": "2026-11-07",
    "type": "Company website (search excerpt)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S52",
@@ -582,7 +583,7 @@
    "access_date": "2026-11-07",
    "type": "Product documentation",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S53",
@@ -592,8 +593,8 @@
    "source_date": "2025-06",
    "access_date": "2026-11-07",
    "type": "Distributor page",
-   "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_check": "HTTP 429 — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S54",
@@ -604,7 +605,7 @@
    "access_date": "2026-11-07",
    "type": "Distributor page (search excerpt)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S103",
@@ -614,8 +615,8 @@
    "source_date": "N/A",
    "access_date": "2026-11-07",
    "type": "Public reseller price (search excerpt)",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "HTTP 403 — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S141",
@@ -625,8 +626,8 @@
    "source_date": "2025-02",
    "access_date": "2026-11-07",
    "type": "Industry news",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "HTTP 403 — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S142",
@@ -636,8 +637,8 @@
    "source_date": "2025-12-11",
    "access_date": "2026-11-07",
    "type": "News",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S143",
@@ -648,7 +649,7 @@
    "access_date": "2026-11-07",
    "type": "Government",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S144",
@@ -658,8 +659,8 @@
    "source_date": "2025-11-12",
    "access_date": "2026-11-07",
    "type": "News",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "HTTP 403 — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S145",
@@ -669,8 +670,8 @@
    "source_date": "2026-05",
    "access_date": "2026-11-07",
    "type": "News",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S146",
@@ -680,8 +681,8 @@
    "source_date": "2026",
    "access_date": "2026-11-07",
    "type": "Secondary tracker (low reliability)",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S147",
@@ -692,7 +693,7 @@
    "access_date": "2026-11-07",
    "type": "News",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S148",
@@ -702,8 +703,8 @@
    "source_date": "2025-03-06",
    "access_date": "2026-11-07",
    "type": "News",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S213",
@@ -712,7 +713,9 @@
    "url": "https://www.rikenkeiki.co.jp/company/overview",
    "source_date": "N/A",
    "access_date": "2026-11-30",
-   "type": "Company page"
+   "type": "Company page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S214",
@@ -721,7 +724,9 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/02359038/persons-with-significant-control",
    "source_date": "N/A",
    "access_date": "2026-11-30",
-   "type": "Government register"
+   "type": "Government register",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S215",
@@ -730,7 +735,9 @@
    "url": "https://www.boardroomalpha.com/sec/hon-10-k-2026-02-17-0000773840-26-000013",
    "source_date": "2026-02-17",
    "access_date": "2026-11-30",
-   "type": "Regulatory filing (mirror)"
+   "type": "Regulatory filing (mirror)",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S216",
@@ -739,7 +746,9 @@
    "url": "https://honeywell.com/us/en/news/press-releases/2026/06/honeywell-aerospace-completes-spin-off-from-honeywell-technologies-and-begins-trading-on-nasdaq",
    "source_date": "2026-06-29",
    "access_date": "2026-11-30",
-   "type": "Company press release"
+   "type": "Company press release",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S217",
@@ -748,7 +757,9 @@
    "url": "https://thermgas.com/pages/company-history",
    "source_date": "N/A",
    "access_date": "2026-11-30",
-   "type": "Company page"
+   "type": "Company page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S218",
@@ -757,7 +768,9 @@
    "url": "https://thermgas.com/medical-laboratory/",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company industry page"
+   "type": "Company industry page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S219",
@@ -766,7 +779,9 @@
    "url": "https://thermgas.com/wp-content/uploads/2026/09/HALOGUARD-Master-Gas-List-Alphabetical.pdf",
    "source_date": "2026-09-21",
    "access_date": "2026-12-01",
-   "type": "Company document"
+   "type": "Company document",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S220",
@@ -775,7 +790,9 @@
    "url": "https://thermgas.com/oxyguard-oxygen-depletion-monitor-2/",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company product page"
+   "type": "Company product page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S221",
@@ -784,7 +801,9 @@
    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Bacharch_Multi-Zone_Datasheet.pdf",
    "source_date": "2021",
    "access_date": "2026-12-01",
-   "type": "Company data sheet (distributor-hosted)"
+   "type": "Company data sheet (distributor-hosted)",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S222",
@@ -793,7 +812,9 @@
    "url": "https://www.globaltestsupply.com/product/bacharach-3015-5043-halogen-gas-monitor",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Reseller listing"
+   "type": "Reseller listing",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S223",
@@ -802,7 +823,9 @@
    "url": "https://blog.msasafety.com/pharmaceutical-manufacturer-reduces-carbon-footprint/",
    "source_date": "2019-01-10",
    "access_date": "2026-12-01",
-   "type": "Company blog (case study)"
+   "type": "Company blog (case study)",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S224",
@@ -811,7 +834,9 @@
    "url": "https://blog.msasafety.com/refrigerant-leak-detection-mid-year-refrigerant-managment-check-in-2026/",
    "source_date": "2026-07-15",
    "access_date": "2026-12-01",
-   "type": "Company blog"
+   "type": "Company blog",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S225",
@@ -820,7 +845,9 @@
    "url": "https://automation.honeywell.com/us/en/products/gas-and-flame-detection/fixed-gas-and-flame-detection/fixed-gas-detectors/301irf-refrigerant-gas-detector",
    "source_date": "2022",
    "access_date": "2026-12-01",
-   "type": "Company product page"
+   "type": "Company product page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S226",
@@ -829,7 +856,9 @@
    "url": "https://ctigas.com/pharmaceuticals/",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company industry page"
+   "type": "Company industry page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S227",
@@ -838,7 +867,9 @@
    "url": "https://ctigas.com/product-category/fixed-gas-detectors/?gas%5B%5D=synthetic-refrigerant",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company product listing"
+   "type": "Company product listing",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S228",
@@ -847,7 +878,9 @@
    "url": "https://www.copeland.com/en-us/products/controls-monitoring-systems/facility-controls-electronics/refrigerant-leak-detectors/refrigerant-leak-detection-system-rlds",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company product page"
+   "type": "Company product page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S229",
@@ -856,7 +889,9 @@
    "url": "https://www.critical-environment.com/applications",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company page"
+   "type": "Company page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S230",
@@ -865,7 +900,9 @@
    "url": "https://toxalert.com/listing/refrig.html",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company product page"
+   "type": "Company product page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S231",
@@ -874,7 +911,9 @@
    "url": "https://www.pureairemonitoring.com/pharmaceutical/",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company industry page"
+   "type": "Company industry page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S232",
@@ -883,7 +922,9 @@
    "url": "https://www.pureairemonitoring.com/clients/",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company client list"
+   "type": "Company client list",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S233",
@@ -892,7 +933,9 @@
    "url": "https://www.pureairemonitoring.com/product-category/oxygen-monitors-o2/",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company product listing"
+   "type": "Company product listing",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S234",
@@ -901,7 +944,9 @@
    "url": "https://chemdaq.com/industries",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company page"
+   "type": "Company page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S235",
@@ -910,7 +955,9 @@
    "url": "https://www.chemdaq.com/",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company page"
+   "type": "Company page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S236",
@@ -919,7 +966,9 @@
    "url": "https://www.draeger.com/en-us_us/Safety/Pharma-Industry",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company industry page"
+   "type": "Company industry page",
+   "link_check": "HTTP 403 — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S237",
@@ -928,7 +977,9 @@
    "url": "https://www.oxigraf.com/products/o2im-oxygen-deficiency-monitor",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Company product page"
+   "type": "Company product page",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S238",
@@ -937,7 +988,9 @@
    "url": "https://www.epa.gov/system/files/documents/2026-01/er-r-fact-sheet-ald-2026-01-13.pdf",
    "source_date": "2026-01-13",
    "access_date": "2026-12-01",
-   "type": "Government fact sheet"
+   "type": "Government fact sheet",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S239",
@@ -946,7 +999,9 @@
    "url": "https://www.law.cornell.edu/cfr/text/40/84.108",
    "source_date": "N/A",
    "access_date": "2026-12-01",
-   "type": "Regulation text (mirror)"
+   "type": "Regulation text (mirror)",
+   "link_check": "No response — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "S240",
@@ -955,7 +1010,9 @@
    "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/15_2022_o_20240731.pdf",
    "source_date": "2024-07-31",
    "access_date": "2026-12-01",
-   "type": "Standard (addendum)"
+   "type": "Standard (addendum)",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M01",
@@ -966,7 +1023,7 @@
    "access_date": "2026-11-16",
    "type": "Government data",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M02",
@@ -977,7 +1034,7 @@
    "access_date": "2026-11-16",
    "type": "Government data",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M03",
@@ -988,7 +1045,7 @@
    "access_date": "2026-11-16",
    "type": "Government data",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M10",
@@ -999,7 +1056,7 @@
    "access_date": "2026-11-16",
    "type": "Company press release",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M11",
@@ -1009,8 +1066,8 @@
    "source_date": "2025-03-04",
    "access_date": "2026-11-16",
    "type": "Company press release",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M12",
@@ -1021,7 +1078,7 @@
    "access_date": "2026-11-16",
    "type": "Government press release",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M13",
@@ -1032,7 +1089,7 @@
    "access_date": "2026-11-16",
    "type": "Government data",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M14",
@@ -1042,8 +1099,8 @@
    "source_date": "2026-07-14",
    "access_date": "2026-11-16",
    "type": "Government report",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "HTTP 403 — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M15",
@@ -1053,8 +1110,8 @@
    "source_date": "2026-07-10",
    "access_date": "2026-11-16",
    "type": "Trade press (read via search excerpt)",
-   "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_check": "No response — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M16",
@@ -1065,7 +1122,7 @@
    "access_date": "2026-11-16",
    "type": "Trade press (read via search excerpt)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M17",
@@ -1076,7 +1133,7 @@
    "access_date": "2026-11-16",
    "type": "Trade press (read via search excerpt)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M18",
@@ -1087,7 +1144,7 @@
    "access_date": "2026-11-16",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M19",
@@ -1098,7 +1155,7 @@
    "access_date": "2026-11-16",
    "type": "Company website",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M21",
@@ -1109,7 +1166,7 @@
    "access_date": "2026-11-16",
    "type": "Company press room",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M22",
@@ -1120,7 +1177,7 @@
    "access_date": "2026-11-16",
    "type": "Local press (read via search excerpt)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M23",
@@ -1130,8 +1187,8 @@
    "source_date": "2023-05",
    "access_date": "2026-11-16",
    "type": "News (read via search excerpt)",
-   "link_check": "Blocked by site (403); open in a browser",
-   "link_checked": "2026-11-17"
+   "link_check": "HTTP 403 — review",
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M24",
@@ -1142,7 +1199,7 @@
    "access_date": "2026-11-16",
    "type": "News (read via search excerpt)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M30",
@@ -1153,7 +1210,7 @@
    "access_date": "2026-11-16",
    "type": "Trade press",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M31",
@@ -1164,7 +1221,7 @@
    "access_date": "2026-11-16",
    "type": "Secondary tracker (compiled from company, agency and local-news sources)",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M32",
@@ -1175,7 +1232,7 @@
    "access_date": "2026-11-16",
    "type": "Government data",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M33",
@@ -1186,7 +1243,7 @@
    "access_date": "2026-11-16",
    "type": "Government data",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M34",
@@ -1197,7 +1254,7 @@
    "access_date": "2026-11-16",
    "type": "Government data",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M35",
@@ -1208,7 +1265,7 @@
    "access_date": "2026-11-16",
    "type": "Government press release",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M36",
@@ -1219,7 +1276,7 @@
    "access_date": "2026-11-16",
    "type": "Government press release",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M37",
@@ -1230,7 +1287,7 @@
    "access_date": "2026-11-16",
    "type": "Government press release",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
   },
   {
    "id": "M38",
@@ -1241,7 +1298,242 @@
    "access_date": "2026-11-16",
    "type": "Government press release",
    "link_check": "OK",
-   "link_checked": "2026-11-17"
+   "link_checked": "2026-12-02"
+  },
+  {
+   "id": "M39",
+   "publisher": "U.S. Census Bureau",
+   "title": "County Business Patterns 2023, county-level industry file",
+   "type": "Federal dataset",
+   "source_date": "2023 data",
+   "access_date": "2026-12-02",
+   "url": "https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
+  },
+  {
+   "id": "M40",
+   "publisher": "L-H Battery Company",
+   "title": "L-H Battery begins mass production of ESS battery cells in Fayette County, Ohio",
+   "type": "Company announcement",
+   "source_date": "2026-07-01 announcement",
+   "access_date": "2026-12-02",
+   "url": "https://lhbattery.com/l-h-battery-company-begins-mass-production-of-ess-battery-cells-in-fayette-county-ohio/",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
+  },
+  {
+   "id": "M41",
+   "publisher": "LG Energy Solution",
+   "title": "Q4 2025 business results, 46-Series Arizona production target (slide 11)",
+   "type": "Company investor materials",
+   "source_date": "Q4 2025 results",
+   "access_date": "2026-12-02",
+   "url": "https://www.lgensol.com/upload/file/irEvent/25_4Q_LGES_business_performance_F_EN.pdf",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
+  },
+  {
+   "id": "M42",
+   "publisher": "Micron Technology",
+   "title": "U.S. investment plan exceeds $250B through 2035; first concrete poured in New York",
+   "type": "Company announcement",
+   "source_date": "2026-07-09",
+   "access_date": "2026-12-02",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-Accelerates-U-S--Investments-Pours-First-Concrete-at-New-York-Fab/",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
+  },
+  {
+   "id": "M43",
+   "publisher": "U.S. Census Bureau",
+   "title": "2023 Ohio places gazetteer, Jeffersonville village (GEOID 3938920)",
+   "type": "Federal gazetteer",
+   "source_date": "2023",
+   "access_date": "2026-12-02",
+   "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_gaz_place_39.txt",
+   "link_check": "OK",
+   "link_checked": "2026-12-02"
+  },
+  {
+   "id": "M44",
+   "publisher": "TSMC",
+   "title": "Arizona investment totals $265B after the July 2026 expansion",
+   "source_date": "2026-07-16",
+   "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf#page=7",
+   "type": "Company earnings call",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M45",
+   "publisher": "Nexus Semiconductor",
+   "title": "Every major semiconductor fab in the US: 2026 state-by-state guide",
+   "source_date": "2026-09-15",
+   "url": "https://nexussemiconductor.com/insights/industry/every-major-semiconductor-fab-in-the-us-the-2026-state-by-state-guide/",
+   "type": "Industry guide",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M46",
+   "publisher": "CBRE",
+   "title": "North America Data Center Trends, H1 2026: eight primary markets",
+   "source_date": "2026-08-27",
+   "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026",
+   "type": "Primary market survey",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M47",
+   "publisher": "Georgia Department of Audits and Accounts / University of Georgia",
+   "title": "Data center sales and use tax exemption evaluation: statewide project estimates",
+   "source_date": "2025-12",
+   "url": "https://www.audits.ga.gov/ReportSearch/download/33298#page=11",
+   "type": "State-commissioned evaluation",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M48",
+   "publisher": "EPRI",
+   "title": "Powering Intelligence: 2023 state electricity use in MWh/year (Table A1)",
+   "source_date": "2024-05",
+   "url": "https://restservice.epri.com/publicdownload/000000003002028905/0/Product#page=28",
+   "type": "Research report",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M49",
+   "publisher": "FourWeekMBA / U.S. Census Bureau C30",
+   "title": "September 2026 preliminary private data center construction rate and year-over-year comparison",
+   "source_date": "2026-11",
+   "url": "https://fourweekmba.com/ai-us-data-center-construction-hit-a-record-96-5b-rate/",
+   "type": "Reported Census series",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M50",
+   "publisher": "Value Add VC",
+   "title": "Four hyperscalers' calendar-2026 capex guidance ranges as of October 29",
+   "source_date": "2026-10-29",
+   "url": "https://valueaddvc.com/ai-spending",
+   "type": "Company guidance compilation",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M51",
+   "publisher": "U.S. EPA",
+   "title": "GHGRP electronics manufacturing: 2023 Subpart I facility count",
+   "source_date": "2024-08-16",
+   "url": "https://www.epa.gov/ghgreporting/ghgrp-electronics-manufacturing",
+   "type": "Federal reporting data",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M52",
+   "publisher": "AIStockWire / U.S. Census Bureau",
+   "title": "August 2026 construction spending: computers, electronics and electrical equipment",
+   "source_date": "2026-11-01",
+   "url": "https://aistockwire.com/blog/us-data-center-construction-85-billion-ai-growth-cleanspark-clsk-october-2026",
+   "type": "Reported Census series",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "M53",
+   "publisher": "Gotion Illinois",
+   "title": "Manteno battery manufacturing project",
+   "source_date": "N/A",
+   "url": "https://gotionillinois.com/",
+   "type": "Operator site",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S241",
+   "publisher": "NVIDIA",
+   "title": "Blackwell NVL72 full-rack power density and liquid cooling",
+   "source_date": "N/A",
+   "url": "https://blogs.nvidia.com/blog/blackwell-platform-water-efficiency-liquid-cooling-data-centers-ai-factories",
+   "type": "Manufacturer technical article",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S242",
+   "publisher": "Uptime Institute",
+   "title": "Global Data Center Survey 2024: rack density",
+   "source_date": "2024",
+   "url": "https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2024.GlobalDataCenterSurvey.Report.pdf#page=10",
+   "type": "Operator survey",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S243",
+   "publisher": "Riken Keiki via AEI",
+   "title": "Gas detection at semiconductor factories: detector counts and monitoring locations",
+   "source_date": "N/A",
+   "url": "https://aei.dempa.net/archives/3639",
+   "type": "Manufacturer interview",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S244",
+   "publisher": "Honeywell",
+   "title": "Midas gas detector with pyrolyzer for NF3 and fluorocarbons",
+   "source_date": "N/A",
+   "url": "https://buildings.honeywell.com/us/en/products/by-category/sensors/air-quality-sensors/midas-gas-detector-with-pyrolyzer",
+   "type": "Manufacturer product information",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S245",
+   "publisher": "Riken Keiki",
+   "title": "PLU-70 pyrolyzer unit used with GD-70D",
+   "source_date": "N/A",
+   "url": "https://product.rikenkeiki.co.jp/english/products/160.html",
+   "type": "Manufacturer product information",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S246",
+   "publisher": "MSA Safety",
+   "title": "Chillgard 5000 refrigerant gas leak monitor: photoacoustic infrared and building automation interfaces",
+   "source_date": "N/A",
+   "url": "https://us.msasafety.com/Chillgard5000",
+   "type": "Manufacturer product information",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S247",
+   "publisher": "UL Solutions",
+   "title": "Inspecting refrigerant detection systems in HVAC equipment",
+   "source_date": "N/A",
+   "url": "https://www.ul.com/thecodeauthority/news/inspecting-refrigerant-detection-systems-hvac-equipment",
+   "type": "Equipment standards guidance",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S248",
+   "publisher": "U.S. EPA",
+   "title": "Sulfur hexafluoride in electrical transmission and distribution equipment",
+   "source_date": "N/A",
+   "url": "https://www.epa.gov/eps-partnership/sulfur-hexafluoride-sf6-basics",
+   "type": "Federal technical guidance",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S249",
+   "publisher": "MSA Safety",
+   "title": "Data center growth brings new demands for refrigerant leak detection",
+   "source_date": "N/A",
+   "url": "https://blog.msasafety.com/refrigerant-leak-detection-data-center-growth-brings-new-demands-for-refrigerant-leak-detection/",
+   "type": "Manufacturer application article",
+   "access_date": "2026-12-02"
+  },
+  {
+   "id": "S250",
+   "publisher": "Munters",
+   "title": "Battery dry rooms: cooling coils and desiccant dehumidification",
+   "type": "Manufacturer application guide",
+   "url": "https://webdh.munters.com/webdh/BrochureUploads/Brochure-%20Battery%20Dry%20Rooms.pdf",
+   "source_date": "2018",
+   "access_date": "2026-12-02"
   }
  ],
  "competitors": [
@@ -2567,13 +2859,17 @@
   },
   {
    "operator": "Honda/LG Energy Solution",
-   "city": "Jefferson",
+   "city": "Jeffersonville",
    "state": "OH",
    "type": "Li-ion cell plant",
    "status_in_source": "Planned",
    "capacity_gwh": 40,
    "source": "S130",
-   "status": "Verified"
+   "status": "Verified",
+   "status_update": "July 2026: mass production of ESS cells announced.",
+   "status_update_source": "M40",
+   "status_update_status": "Verified",
+   "location_source": "M43"
   },
   {
    "operator": "Hyundai-LG Energy Solution (HL-GA), per S147",
@@ -2610,8 +2906,8 @@
    "capacity_gwh": 27,
    "source": "S130",
    "status": "Verified",
-   "status_update": "LGES targeted 46-series cylindrical mass production in H1 2026",
-   "status_update_source": "S148",
+   "status_update": "LG Energy Solution targeted Arizona 46-series production by end-2026. A production start is unconfirmed in the reviewed evidence.",
+   "status_update_source": "M41",
    "status_update_status": "Verified"
   },
   {
@@ -2639,7 +2935,7 @@
   },
   {
    "operator": "Toyota",
-   "city": "Greensboro",
+   "city": "Liberty",
    "state": "NC",
    "type": "Li-ion cell plant",
    "status_in_source": "Planned",
@@ -4996,7 +5292,7 @@
  "market": {
   "meta": {
    "title": "ThermGAS market sizing and targeting evidence",
-   "as_of": "2026-11-16",
+   "as_of": "2026-12-02",
    "note": "Independent student research. Figures are quoted from the cited sources; derived numbers (sums, counts) are computed by scripts/tools/compute-market.js. Applicability to ThermGAS (why a facility needs leak detection) is the team's reasoning and is labeled Inferred."
   },
   "q1": {
@@ -5480,12 +5776,11 @@
        ]
       },
       {
-       "text": "TSMC and Micron both raised their U.S. capital commitments in 2025 (TSMC to $165B, Micron to $200B).",
+       "text": "TSMC announced a $165B U.S. plan in 2025. Micron raised its planned U.S. investment to more than $250B through 2035 in July 2026.",
        "status": "Verified",
        "sources": [
         "M11",
-        "M12",
-        "M14"
+        "M42"
        ]
       },
       {
@@ -5501,10 +5796,11 @@
        "company": "TSMC Arizona",
        "location": "Phoenix, AZ",
        "state": "AZ",
-       "investment": "$165B total planned U.S. investment (incl. $65B ongoing Phoenix investment); CHIPS award up to $11.565B",
+       "investment": "$265B announced investment in Arizona (July 2026)",
        "status": "First Phoenix fab in volume production since late 2024; expansion adds three fabs, two advanced-packaging plants and an R&D center. Second-fab volume production reported for 2027 (secondary).",
        "sources": [
-        "M11",
+        "M44",
+        "M45",
         "M14"
        ]
       },
@@ -5524,9 +5820,10 @@
        "company": "Micron",
        "location": "Boise, ID and Clay, NY (also Manassas, VA)",
        "state": "ID / NY",
-       "investment": "$200B plan announced June 2025 (NIST); later raised to $250B through 2035 (TrendForce, secondary); CHIPS award $6.44B",
-       "status": "Idaho first fab: wafer output mid-to-2H 2027 (secondary). New York first fab opening delayed from 2028 to Q3 2030 (CRS).",
+       "investment": "More than $250B in planned U.S. investment through 2035 (July 2026). Earlier June 2025 plan: $200B. CHIPS award: $6.44B.",
+       "status": "Idaho first fab: wafer output mid-to-2H 2027 (secondary). New York first fab opening delayed from 2028 to Q3 2030 (CRS). Micron announced the first concrete pour in Clay, NY, on July 9, 2026.",
        "sources": [
+        "M42",
         "M12",
         "M14",
         "M15",
@@ -5622,10 +5919,22 @@
        "location": "Queen Creek, AZ",
        "state": "AZ",
        "investment": "$5.5B",
-       "status": "Cylindrical-cell mass production targeted for H1 2026 (March 2025 reports). No 2026 confirmation found.",
+       "status": "LG Energy Solution targeted Arizona 46-series production by end-2026. A production start is unconfirmed in the reviewed evidence.",
        "sources": [
+        "M41",
         "M24",
         "S148"
+       ]
+      },
+      {
+       "company": "L-H Battery Company (LG Energy Solution / Honda)",
+       "location": "Jeffersonville, Fayette County, OH",
+       "state": "OH",
+       "investment": "Over $4.4B (company-reported facility investment)",
+       "status": "Company announced mass production of ESS cells in July 2026; the first output supplies stationary storage.",
+       "sources": [
+        "M40",
+        "M43"
        ]
       }
      ],
@@ -5655,9 +5964,9 @@
      "state": "VA",
      "name": "Virginia",
      "projects": 41,
-     "announced_b": 162.2,
+     "announced_b": 162.1698,
      "under_construction": 13,
-     "uc_b": 18.4,
+     "uc_b": 18.389,
      "ex_largest_b": 62.2,
      "developers": "Google, Amazon Web Services, The Garrett Companies, Tract, QTS, Iron Mountain",
      "flagship": "Southern Virginia Megasite at Berry Hill ($100B, planned; Stack Infrastructure affiliate); Google Chesterfield ($9B, under construction)",
@@ -5676,9 +5985,9 @@
      "state": "GA",
      "name": "Georgia",
      "projects": 43,
-     "announced_b": 128,
+     "announced_b": 127.989,
      "under_construction": 9,
-     "uc_b": 18.9,
+     "uc_b": 18.899,
      "ex_largest_b": 107,
      "developers": "Atlas Development, Amazon, QTS, Microsoft, Trammell Crow Company",
      "flagship": "Forsyth Technology Campus ($21B, planned); AWS Richmond County ($10B, under construction)",
@@ -5697,9 +6006,9 @@
      "state": "TX",
      "name": "Texas",
      "projects": 58,
-     "announced_b": 116.2,
+     "announced_b": 116.18505,
      "under_construction": 26,
-     "uc_b": 52.9,
+     "uc_b": 52.9476,
      "ex_largest_b": 104.2,
      "developers": "Crusoe, Stream Data Centers, Fermi America, Core Scientific, Microsoft, EdgeConneX",
      "flagship": "Texas Critical Data Centers, Ector County ($12B, under construction); Meta El Paso ($10B, under construction); Skybox/Prologis Hutto ($10B, under construction)",
@@ -5718,7 +6027,7 @@
      "state": "IN",
      "name": "Indiana",
      "projects": 21,
-     "announced_b": 105.9,
+     "announced_b": 105.869,
      "under_construction": 4,
      "uc_b": 23.8,
      "ex_largest_b": 40.9,
@@ -5741,9 +6050,9 @@
      "state": "PA",
      "name": "Pennsylvania",
      "projects": 32,
-     "announced_b": 84,
+     "announced_b": 84.03,
      "under_construction": 7,
-     "uc_b": 43.1,
+     "uc_b": 43.08,
      "ex_largest_b": 69,
      "developers": "Carlisle Development Partners / PowerHouse Data Centers, Aligned Data Centers, Homer City Redevelopment / Kiewit, International Electric Power",
      "flagship": "Amazon at least $20B (announced June 2025; Salem Township and Falls Township first); PAX-1 Cumberland County ($15B, under construction); Homer City energy campus ($10B)",
@@ -5763,9 +6072,9 @@
      "state": "OH",
      "name": "Ohio",
      "projects": 33,
-     "announced_b": 66.6,
+     "announced_b": 66.629,
      "under_construction": 13,
-     "uc_b": 15.5,
+     "uc_b": 15.477,
      "ex_largest_b": 33.3,
      "developers": "Amazon Web Services, SoftBank / SB Energy, OpenAI, Oracle, Meta, Microsoft",
      "flagship": "PORTS Technology Campus, Pike County ($33.3B, planned); AWS Xenia ($4B, under construction); Stargate campus, Trumbull County ($3.6B, under construction)",
@@ -5783,8 +6092,8 @@
    ],
    "ranking_note": "Rankings differ by measure, so three are shown. Announced dollars are dominated by a few very large planned campuses (e.g., $100B in Virginia, $65B in Indiana, $21B in Georgia), which may never be built as announced. Projects already under construction are the better signal for near-term chiller-room demand.",
    "recommendation": {
-    "short": "Go first to Texas (most projects, 26 under construction), then Virginia (largest announced total), then Georgia (home state, but its equipment tax exemption is being repealed). Watch Ohio.",
-    "text": "Prioritize Texas first and Virginia second, and treat Georgia as the third target. Texas has the most projects (58) and by far the most under construction (26, $52.9B), with a stable large-project tax exemption. Virginia has the largest announced total ($162.2B) and 13 projects under construction, though its incentive regime is being reviewed. Georgia (43 projects, $128.0B) is ThermGAS's home state (Roswell) so service and sales travel is shortest, but its equipment tax exemption is being repealed and only 9 projects are under construction. Ohio has 13 projects under construction but has paused new exemptions, so keep it on a watch list.",
+    "short": "Go first to Texas (most projects, 26 under construction), then Virginia (largest announced total among the six researched states), then Georgia (home state, but its equipment tax exemption is being repealed). Watch Ohio.",
+    "text": "Prioritize Texas first and Virginia second, and treat Georgia as the third target. Texas has the most projects (58) and by far the most under construction (26, $52.9B), with a stable large-project tax exemption. Virginia has the largest announced total among the six researched states ($162.2B) and 13 projects under construction, though its incentive regime is being reviewed. Georgia (43 projects, $128.0B) is ThermGAS's home state (Roswell) so service and sales travel is shortest, but its equipment tax exemption is being repealed and only 9 projects are under construction. Ohio has 13 projects under construction but has paused new exemptions, so keep it on a watch list.",
     "status": "Inferred (ranking and recommendation are the team's judgment from Verified counts and incentive facts)",
     "sources": [
      "M31",
@@ -5813,7 +6122,251 @@
    "CBP 2024 files were not yet released; state cells are partly suppressed.",
    "Samsung Taylor, Hyundai-LG Georgia and LG Arizona operating status could not be confirmed from primary sources.",
    "Micron's $250B figure and the Idaho/New York timing come from trade press, not a company release read in full."
-  ]
+  ],
+  "ai_growth": {
+   "tsmc": {
+    "text": "$265B",
+    "sources": [
+     "M44",
+     "M45"
+    ],
+    "status": "Verified"
+   },
+   "construction": {
+    "text": "$96.5B annual rate of U.S. data center construction, Sept 2026, up 90% in a year",
+    "sources": [
+     "M49"
+    ],
+    "status": "Verified"
+   },
+   "capacity": {
+    "text": "7,481 MW under construction in CBRE’s 8 primary markets, H1 2026",
+    "sources": [
+     "M46"
+    ],
+    "status": "Verified"
+   },
+   "rack": {
+    "text": "An AI rack draws about 120 kW versus about 8 kW for a typical rack",
+    "sources": [
+     "S241",
+     "S242"
+    ],
+    "status": "Verified"
+   },
+   "epa": {
+    "text": "46 U.S. electronics manufacturing facilities reported under EPA Subpart I in 2023",
+    "sources": [
+     "M51"
+    ],
+    "status": "Verified"
+   },
+   "window": {
+    "text": "Fab shell construction has peaked; 2026 to 2030 is the tool move-in and ramp window, when gas detection is installed",
+    "sources": [
+     "M52",
+     "M14"
+    ],
+    "status": "Inferred"
+   },
+   "cells": {
+    "text": "20 lithium-ion cell-plant projects tracked across 12 states",
+    "sources": [
+     "S130",
+     "S143",
+     "M21"
+    ],
+    "status": "Verified"
+   },
+   "sites": {
+    "text": "Selected project sites: former BlueOval SK (KY, TN), Gotion (IL), StarPlus (IN)",
+    "sources": [
+     "S142",
+     "M53",
+     "S130"
+    ],
+    "status": "Verified"
+   },
+   "capex": {
+    "text": "Cloud company capital spending: about $720B to $740B guided for 2026",
+    "sources": [
+     "M50"
+    ],
+    "status": "Verified"
+   },
+   "chillers": {
+    "text": "Common entry point: every one of these plants runs a chiller plant, the same job as a cold-storage machinery room.",
+    "sources": [
+     "M19",
+     "S240"
+    ],
+    "status": "Inferred"
+   },
+   "detectors": {
+    "text": "A single fab alone can install hundreds to thousands of gas detectors.",
+    "sources": [
+     "S243"
+    ],
+    "status": "Vendor claim"
+   },
+   "audit": {
+    "text": "Georgia’s broader statewide study estimated 35 under construction and 249 announced as of December 2025. The tracker records 9 under construction.",
+    "sources": [
+     "M47",
+     "M31"
+    ],
+    "status": "Verified"
+   },
+   "ranks": {
+    "text": "Atlanta ranks first by MW under construction among CBRE’s 8 primary markets (H1 2026). Georgia ranks eighth by 2023 state data center electricity use (EPRI).",
+    "sources": [
+     "M46",
+     "M48"
+    ],
+    "status": "Verified"
+   },
+   "comparison": {
+    "text": "DMC ionizes at about 10.5 eV, near the standard 10.6 eV lamp threshold. Its signal is weak, and IPA cleaning solvent can swamp it.",
+    "sources": [
+     "S02",
+     "S20"
+    ],
+    "status": "Verified"
+   },
+   "context": {
+    "construction": "September preliminary, seasonally adjusted annual rate of private construction spending; 90.3% growth year over year.",
+    "capacity": "Atlanta: 2,882 MW under construction, up 52.3% year over year. The eight-market total is rounded to whole MW.",
+    "rack": "NVIDIA GB200 NVL72 full-rack power density compared with Uptime Institute's 2024 rack-density survey.",
+    "window": "August construction spending on computers, electronics and electrical equipment: $52.3B annual rate, versus $95.4B one year earlier. The timing of tool installation varies by project.",
+    "sites": "The DOE project count and the selected operator examples have different coverage. The BlueOval SK joint venture was split, with Kentucky assigned to Ford and Tennessee to SK On."
+   },
+   "plants": [
+    {
+     "name": "Data center",
+     "points": [
+      {
+       "area": "Central chiller plant",
+       "text": "Refrigerants, R-134a moving to R-513A and R-1234ze. Detection is required in machinery rooms under ASHRAE 15.",
+       "sources": [
+        "S240",
+        "M19",
+        "S249"
+       ],
+       "refrigerant": true
+      },
+      {
+       "area": "Data hall cooling units",
+       "text": "New A2L refrigerants (R-32, R-454B) bring leak detection and mitigation requirements.",
+       "sources": [
+        "S247",
+        "S249"
+       ],
+       "refrigerant": true
+      },
+      {
+       "area": "Lithium-ion UPS battery room",
+       "text": "Electrolyte vapor (DMC) is released before thermal runaway.",
+       "sources": [
+        "S02",
+        "S80"
+       ],
+       "refrigerant": false
+      },
+      {
+       "area": "On-site substation",
+       "text": "SF6 in switchgear, a potent greenhouse gas.",
+       "sources": [
+        "S248"
+       ],
+       "refrigerant": false
+      }
+     ]
+    },
+    {
+     "name": "Battery plant",
+     "points": [
+      {
+       "area": "Electrolyte storage, mixing and transfer",
+       "text": "DMC, a volatile and highly flammable electrolyte solvent.",
+       "sources": [
+        "S02",
+        "S52"
+       ],
+       "refrigerant": false
+      },
+      {
+       "area": "Cell filling",
+       "text": "DMC vapor at the filling machines.",
+       "sources": [
+        "S52",
+        "S02"
+       ],
+       "refrigerant": false
+      },
+      {
+       "area": "Formation and aging",
+       "text": "Leaking or damaged cells release electrolyte vapor.",
+       "sources": [
+        "S52",
+        "S02"
+       ],
+       "refrigerant": false
+      },
+      {
+       "area": "Dry rooms and process chillers",
+       "text": "Large refrigeration systems keep dry rooms at very low humidity.",
+       "sources": [
+        "S250",
+        "S240"
+       ],
+       "refrigerant": true
+      }
+     ]
+    },
+    {
+     "name": "Semiconductor fab",
+     "points": [
+      {
+       "area": "CVD tools",
+       "text": "NF3 cleans deposition chambers every day; it is toxic.",
+       "sources": [
+        "M18",
+        "M51",
+        "S244"
+       ],
+       "refrigerant": false
+      },
+      {
+       "area": "Etch tools",
+       "text": "C4F6 and other fluorocarbons for advanced etching.",
+       "sources": [
+        "M18",
+        "S244"
+       ],
+       "refrigerant": false
+      },
+      {
+       "area": "Gas cabinets and valve boxes",
+       "text": "Hazardous gases are monitored continuously where they are stored and distributed.",
+       "sources": [
+        "S243",
+        "M18"
+       ],
+       "refrigerant": false
+      },
+      {
+       "area": "Facility and sub-fab chillers",
+       "text": "Refrigerants and fluorinated heat transfer fluids.",
+       "sources": [
+        "M51",
+        "S240"
+       ],
+       "refrigerant": true
+      }
+     ]
+    }
+   ]
+  }
  },
  "marketStates": {
   "note": "Derived by scripts/tools/compute-market.js. pharma = Census CBP 2023 establishments for NAICS 325412 + 325414 (null = not published or zero). data_centers = BoomTownIndex tracker rows (secondary compilation; withdrawn projects excluded), top 6 projects per state by announced investment.",
@@ -5847,7 +6400,8 @@
        "status": "Proposed",
        "timeline": "Q3 2026 - Q2 2028 (initial operations)"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    },
    "DC": {
@@ -5863,7 +6417,7 @@
     },
     "data_centers": {
      "projects": 17,
-     "announced_b": 14.7,
+     "announced_b": 14.65,
      "under_construction": 5,
      "top": [
       {
@@ -5914,7 +6468,8 @@
        "status": "Proposed",
        "timeline": "Proposed, under review in 2026"
       }
-     ]
+     ],
+     "uc_b": 0.9
     }
    },
    "GA": {
@@ -5926,7 +6481,7 @@
     },
     "data_centers": {
      "projects": 43,
-     "announced_b": 128,
+     "announced_b": 127.989,
      "under_construction": 9,
      "top": [
       {
@@ -5977,7 +6532,8 @@
        "status": "Proposed",
        "timeline": "Phase 1 starting 2027, full build-out by 2036"
       }
-     ]
+     ],
+     "uc_b": 18.899
     }
    },
    "HI": {
@@ -6028,7 +6584,8 @@
        "status": "Operating",
        "timeline": "Ongoing"
       }
-     ]
+     ],
+     "uc_b": 1.3
     }
    },
    "IL": {
@@ -6040,7 +6597,7 @@
     },
     "data_centers": {
      "projects": 23,
-     "announced_b": 25.8,
+     "announced_b": 25.75,
      "under_construction": 6,
      "top": [
       {
@@ -6091,7 +6648,8 @@
        "status": "Planned",
        "timeline": "Initial energization by June 2028, full 1 GW load by 2032"
       }
-     ]
+     ],
+     "uc_b": 10.65
     }
    },
    "IN": {
@@ -6103,7 +6661,7 @@
     },
     "data_centers": {
      "projects": 21,
-     "announced_b": 105.9,
+     "announced_b": 105.869,
      "under_construction": 4,
      "top": [
       {
@@ -6154,7 +6712,8 @@
        "status": "Proposed",
        "timeline": "Proposed (withdrawn as of Sept 2025)"
       }
-     ]
+     ],
+     "uc_b": 23.8
     }
    },
    "IA": {
@@ -6217,7 +6776,8 @@
        "status": "Under construction",
        "timeline": "Ongoing since 2013"
       }
-     ]
+     ],
+     "uc_b": 4.5
     }
    },
    "KS": {
@@ -6229,7 +6789,7 @@
     },
     "data_centers": {
      "projects": 7,
-     "announced_b": 17.6,
+     "announced_b": 17.65,
      "under_construction": 0,
      "top": [
       {
@@ -6280,7 +6840,8 @@
        "status": "Operating",
        "timeline": "Completed (June 2024)"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    },
    "KY": {
@@ -6292,7 +6853,7 @@
     },
     "data_centers": {
      "projects": 5,
-     "announced_b": 12,
+     "announced_b": 11.997,
      "under_construction": 2,
      "top": [
       {
@@ -6335,7 +6896,8 @@
        "status": "Under construction",
        "timeline": "Ongoing (announced Sept 2021, multi-year investment)"
       }
-     ]
+     ],
+     "uc_b": 0.497
     }
    },
    "LA": {
@@ -6358,7 +6920,8 @@
        "status": "Under construction",
        "timeline": "Phase 1 operations expected Q2 2027, Phase 2 details expected by end of 2026"
       }
-     ]
+     ],
+     "uc_b": 1
     }
    },
    "ME": {
@@ -6397,7 +6960,8 @@
        "status": "Proposed",
        "timeline": "Proposed, potentially operational by 2028 if moratorium bypassed"
       }
-     ]
+     ],
+     "uc_b": 0.5
     }
    },
    "MD": {
@@ -6460,7 +7024,8 @@
        "status": "Under construction",
        "timeline": "Underway, with preliminary subdivision plan approval and numerous site plans approved since 2021"
       }
-     ]
+     ],
+     "uc_b": 1
     }
    },
    "MA": {
@@ -6483,7 +7048,8 @@
        "status": "Planned",
        "timeline": "12-18 year build-out (from 2021)"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    },
    "MI": {
@@ -6546,7 +7112,8 @@
        "status": "Proposed",
        "timeline": "Under discussion/approval process (as of March 2026)"
       }
-     ]
+     ],
+     "uc_b": 0.5
     }
    },
    "MN": {
@@ -6558,7 +7125,7 @@
     },
     "data_centers": {
      "projects": 11,
-     "announced_b": 13.2,
+     "announced_b": 13.15,
      "under_construction": 2,
      "top": [
       {
@@ -6609,7 +7176,8 @@
        "status": "Proposed",
        "timeline": "Under development, announced March 2026"
       }
-     ]
+     ],
+     "uc_b": 0.95
     }
    },
    "MS": {
@@ -6621,7 +7189,7 @@
     },
     "data_centers": {
      "projects": 8,
-     "announced_b": 60.3,
+     "announced_b": 60.25,
      "under_construction": 4,
      "top": [
       {
@@ -6672,7 +7240,8 @@
        "status": "Planned",
        "timeline": "Construction from 2026"
       }
-     ]
+     ],
+     "uc_b": 36
     }
    },
    "MO": {
@@ -6684,7 +7253,7 @@
     },
     "data_centers": {
      "projects": 14,
-     "announced_b": 150.2,
+     "announced_b": 150.15,
      "under_construction": 1,
      "top": [
       {
@@ -6735,7 +7304,8 @@
        "status": "Under construction",
        "timeline": "Ongoing, operations as early as 2024"
       }
-     ]
+     ],
+     "uc_b": 1
     }
    },
    "MT": {
@@ -6782,7 +7352,8 @@
        "status": "Proposed",
        "timeline": "Initial phase by June 2026, potential expansion to 2030"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    },
    "NE": {
@@ -6794,7 +7365,7 @@
     },
     "data_centers": {
      "projects": 7,
-     "announced_b": 3.9,
+     "announced_b": 3.85,
      "under_construction": 0,
      "top": [
       {
@@ -6845,7 +7416,8 @@
        "status": "Operating",
        "timeline": "Completed (announced 2021)"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    },
    "NV": {
@@ -6908,7 +7480,8 @@
        "status": "Planned",
        "timeline": "Planned, initial lease 10 years with extensions"
       }
-     ]
+     ],
+     "uc_b": 1.55
     }
    },
    "NH": {
@@ -6931,7 +7504,8 @@
        "status": "Under construction",
        "timeline": "Within 12 months of June 2025"
       }
-     ]
+     ],
+     "uc_b": 0.5
     }
    },
    "NJ": {
@@ -6994,7 +7568,8 @@
        "status": "Proposed",
        "timeline": "Proposed"
       }
-     ]
+     ],
+     "uc_b": 0.8
     }
    },
    "NM": {
@@ -7041,7 +7616,8 @@
        "status": "Planned",
        "timeline": "Spring 2025 groundbreaking, total campus completion by 2026"
       }
-     ]
+     ],
+     "uc_b": 165
     }
    },
    "NY": {
@@ -7053,7 +7629,7 @@
     },
     "data_centers": {
      "projects": 20,
-     "announced_b": 19.3,
+     "announced_b": 19.327,
      "under_construction": 2,
      "top": [
       {
@@ -7104,7 +7680,8 @@
        "status": "Operating",
        "timeline": "Completed 2014"
       }
-     ]
+     ],
+     "uc_b": 3.488
     }
    },
    "NC": {
@@ -7116,7 +7693,7 @@
     },
     "data_centers": {
      "projects": 17,
-     "announced_b": 18.6,
+     "announced_b": 18.65,
      "under_construction": 4,
      "top": [
       {
@@ -7167,7 +7744,8 @@
        "status": "Under construction",
        "timeline": "2025-2026 (initial 24 MW by end of 2025)"
       }
-     ]
+     ],
+     "uc_b": 3.2
     }
    },
    "ND": {
@@ -7201,7 +7779,8 @@
        "status": "Proposed",
        "timeline": "Proposed, potential 2026-2027 online"
       }
-     ]
+     ],
+     "uc_b": 3
     }
    },
    "OH": {
@@ -7213,7 +7792,7 @@
     },
     "data_centers": {
      "projects": 33,
-     "announced_b": 66.6,
+     "announced_b": 66.629,
      "under_construction": 13,
      "top": [
       {
@@ -7264,7 +7843,8 @@
        "status": "Planned",
        "timeline": "By 2030"
       }
-     ]
+     ],
+     "uc_b": 15.477
     }
    },
    "OK": {
@@ -7327,7 +7907,8 @@
        "status": "Planned",
        "timeline": "Ramping up from 2028"
       }
-     ]
+     ],
+     "uc_b": 19
     }
    },
    "OR": {
@@ -7339,7 +7920,7 @@
     },
     "data_centers": {
      "projects": 5,
-     "announced_b": 3.8,
+     "announced_b": 3.82,
      "under_construction": 1,
      "top": [
       {
@@ -7382,7 +7963,8 @@
        "status": "Proposed",
        "timeline": "Proposed (discussion ongoing)"
       }
-     ]
+     ],
+     "uc_b": 0.5
     }
    },
    "PA": {
@@ -7394,7 +7976,7 @@
     },
     "data_centers": {
      "projects": 32,
-     "announced_b": 84,
+     "announced_b": 84.03,
      "under_construction": 7,
      "top": [
       {
@@ -7445,7 +8027,8 @@
        "status": "Under construction",
        "timeline": "Phase 1: Summer 2027, Phase 2: Mid-to-late 2027"
       }
-     ]
+     ],
+     "uc_b": 43.08
     }
    },
    "RI": {
@@ -7468,7 +8051,8 @@
        "status": "Proposed",
        "timeline": "Proposed"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    },
    "SC": {
@@ -7480,7 +8064,7 @@
     },
     "data_centers": {
      "projects": 14,
-     "announced_b": 21.8,
+     "announced_b": 21.775,
      "under_construction": 8,
      "top": [
       {
@@ -7531,7 +8115,8 @@
        "status": "Under construction",
        "timeline": "Ongoing through 2027"
       }
-     ]
+     ],
+     "uc_b": 16.025
     }
    },
    "SD": {
@@ -7557,7 +8142,8 @@
        "status": "Planned",
        "timeline": "Planned"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    },
    "TN": {
@@ -7569,7 +8155,7 @@
     },
     "data_centers": {
      "projects": 7,
-     "announced_b": 5.7,
+     "announced_b": 5.65,
      "under_construction": 4,
      "top": [
       {
@@ -7620,7 +8206,8 @@
        "status": "Under construction",
        "timeline": "2026"
       }
-     ]
+     ],
+     "uc_b": 2.15
     }
    },
    "TX": {
@@ -7632,7 +8219,7 @@
     },
     "data_centers": {
      "projects": 58,
-     "announced_b": 116.2,
+     "announced_b": 116.18505,
      "under_construction": 26,
      "top": [
       {
@@ -7683,7 +8270,8 @@
        "status": "Planned",
        "timeline": "Construction begins 2026, commercial operations expected 2029 (Phase 1)"
       }
-     ]
+     ],
+     "uc_b": 52.9476
     }
    },
    "UT": {
@@ -7695,7 +8283,7 @@
     },
     "data_centers": {
      "projects": 8,
-     "announced_b": 11.3,
+     "announced_b": 11.25,
      "under_construction": 3,
      "top": [
       {
@@ -7746,7 +8334,8 @@
        "status": "Proposed",
        "timeline": "Under review, public hearings held March 2026"
       }
-     ]
+     ],
+     "uc_b": 1.65
     }
    },
    "VT": {
@@ -7762,7 +8351,7 @@
     },
     "data_centers": {
      "projects": 41,
-     "announced_b": 162.2,
+     "announced_b": 162.1698,
      "under_construction": 13,
      "top": [
       {
@@ -7813,7 +8402,8 @@
        "status": "Planned",
        "timeline": "First data center by 2030"
       }
-     ]
+     ],
+     "uc_b": 18.389
     }
    },
    "WA": {
@@ -7825,7 +8415,7 @@
     },
     "data_centers": {
      "projects": 9,
-     "announced_b": 8.8,
+     "announced_b": 8.75,
      "under_construction": 2,
      "top": [
       {
@@ -7876,7 +8466,8 @@
        "status": "Proposed",
        "timeline": "Construction after June 30, 2026, before July 1, 2035"
       }
-     ]
+     ],
+     "uc_b": 0.7
     }
    },
    "WV": {
@@ -7931,7 +8522,8 @@
        "status": "Proposed",
        "timeline": "N/A"
       }
-     ]
+     ],
+     "uc_b": 0.5
     }
    },
    "WI": {
@@ -7994,7 +8586,8 @@
        "status": "Proposed",
        "timeline": "Decision expected by Spring 2026"
       }
-     ]
+     ],
+     "uc_b": 23.8
     }
    },
    "WY": {
@@ -8041,7 +8634,8 @@
        "status": "Planned",
        "timeline": "Initial power supply slated for 2026"
       }
-     ]
+     ],
+     "uc_b": 52
     }
    },
    "AL": {
@@ -8053,7 +8647,7 @@
     },
     "data_centers": {
      "projects": 9,
-     "announced_b": 19.2,
+     "announced_b": 19.156,
      "under_construction": 4,
      "top": [
       {
@@ -8104,14 +8698,15 @@
        "status": "Operating",
        "timeline": "2023"
       }
-     ]
+     ],
+     "uc_b": 3.151
     }
    },
    "AK": {
     "pharma": null,
     "data_centers": {
      "projects": 1,
-     "announced_b": 0.8,
+     "announced_b": 0.75,
      "under_construction": 0,
      "top": [
       {
@@ -8122,7 +8717,8 @@
        "status": "Proposed",
        "timeline": "2029-2031 (Vertical Development & Expansion)"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    },
    "AZ": {
@@ -8185,7 +8781,8 @@
        "status": "Under construction",
        "timeline": "2019-2030"
       }
-     ]
+     ],
+     "uc_b": 4.6
     }
    },
    "AR": {
@@ -8232,7 +8829,8 @@
        "status": "Planned",
        "timeline": "Planned, very early stage (as of April 2025)"
       }
-     ]
+     ],
+     "uc_b": 6
     }
    },
    "CA": {
@@ -8244,7 +8842,7 @@
     },
     "data_centers": {
      "projects": 12,
-     "announced_b": 20.2,
+     "announced_b": 20.17,
      "under_construction": 2,
      "top": [
       {
@@ -8295,7 +8893,8 @@
        "status": "Operating",
        "timeline": "2023"
       }
-     ]
+     ],
+     "uc_b": 0.55
     }
    },
    "CO": {
@@ -8307,7 +8906,7 @@
     },
     "data_centers": {
      "projects": 5,
-     "announced_b": 2.7,
+     "announced_b": 2.692,
      "under_construction": 3,
      "top": [
       {
@@ -8350,7 +8949,8 @@
        "status": "Under construction",
        "timeline": "Operational by January 2027"
       }
-     ]
+     ],
+     "uc_b": 1.192
     }
    },
    "CT": {
@@ -8373,7 +8973,8 @@
        "status": "Proposed",
        "timeline": "Unknown"
       }
-     ]
+     ],
+     "uc_b": 0
     }
    }
   }
@@ -8382,7 +8983,7 @@
   "note": "Derived by scripts/tools/build-geo.js. pharma = Census CBP 2023 establishments per county (NAICS 325412 + 325414). data_centers = BoomTownIndex tracker rows (secondary compilation; withdrawn excluded) grouped by county. places = battery plants (DOE list + updates) and named fab projects, located by Census gazetteer city or county centre.",
   "sources": {
    "pharma": [
-    "M02"
+    "M39"
    ],
    "data_centers": [
     "M31"
@@ -9829,7 +10430,7 @@
     },
     "51059": {
      "n": 1,
-     "b": 0.2,
+     "b": 0.1668,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -9943,7 +10544,7 @@
     },
     "51107": {
      "n": 5,
-     "b": 10.6,
+     "b": 10.644,
      "uc": 2,
      "ucb": 1,
      "top": [
@@ -10057,9 +10658,9 @@
     },
     "51177": {
      "n": 4,
-     "b": 2.5,
+     "b": 2.52,
      "uc": 2,
-     "ucb": 1.3,
+     "ucb": 1.25,
      "top": [
       {
        "p": "PowerHouse 95 Data Center Campus",
@@ -10129,7 +10730,7 @@
     },
     "51740": {
      "n": 2,
-     "b": 0.6,
+     "b": 0.55,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10149,9 +10750,9 @@
     },
     "51810": {
      "n": 2,
-     "b": 0.1,
+     "b": 0.089,
      "uc": 1,
-     "ucb": 0,
+     "ucb": 0.039,
      "top": [
       {
        "p": "PointOne NAP of Virginia Beach Data Center Campus",
@@ -10225,7 +10826,7 @@
     },
     "29071": {
      "n": 2,
-     "b": 1.8,
+     "b": 1.75,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10439,7 +11040,7 @@
     },
     "18091": {
      "n": 2,
-     "b": 1.8,
+     "b": 1.832,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10459,7 +11060,7 @@
     },
     "18095": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10507,7 +11108,7 @@
     },
     "18127": {
      "n": 2,
-     "b": 2.1,
+     "b": 2.087,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10667,7 +11268,7 @@
     },
     "39035": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10695,7 +11296,7 @@
     },
     "39043": {
      "n": 1,
-     "b": 0.2,
+     "b": 0.202,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10723,9 +11324,9 @@
     },
     "39049": {
      "n": 3,
-     "b": 2.5,
+     "b": 2.52,
      "uc": 2,
-     "ucb": 1.9,
+     "ucb": 1.92,
      "top": [
       {
        "p": "Meta New Albany Data Center (Prometheus Supercluster)",
@@ -10763,7 +11364,7 @@
     },
     "39061": {
      "n": 2,
-     "b": 1.1,
+     "b": 1.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10859,7 +11460,7 @@
     },
     "39109": {
      "n": 1,
-     "b": 0.8,
+     "b": 0.75,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -10935,9 +11536,9 @@
     },
     "39151": {
      "n": 1,
-     "b": 0.2,
+     "b": 0.221,
      "uc": 1,
-     "ucb": 0.2,
+     "ucb": 0.221,
      "top": [
       {
        "p": "Bitdeer Massillon Data Center",
@@ -10949,9 +11550,9 @@
     },
     "39153": {
      "n": 2,
-     "b": 0.6,
+     "b": 0.636,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.136,
      "top": [
       {
        "p": "Viking Data Centers (formerly Goodyear tire factory)",
@@ -11145,9 +11746,9 @@
     },
     "13063": {
      "n": 2,
-     "b": 3,
+     "b": 2.959,
      "uc": 1,
-     "ucb": 1,
+     "ucb": 0.959,
      "top": [
       {
        "p": "Digital Realty Data Center Campus (ATL15 & ATL16)",
@@ -11165,7 +11766,7 @@
     },
     "13067": {
      "n": 1,
-     "b": 1.1,
+     "b": 1.08,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -11273,7 +11874,7 @@
     },
     "13115": {
      "n": 4,
-     "b": 2.8,
+     "b": 2.75,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -11305,9 +11906,9 @@
     },
     "13121": {
      "n": 2,
-     "b": 1.8,
+     "b": 1.84,
      "uc": 1,
-     "ucb": 0.8,
+     "ucb": 0.84,
      "top": [
       {
        "p": "T5 @ Atlanta IV Data Center Campus",
@@ -11345,7 +11946,7 @@
     },
     "13157": {
      "n": 1,
-     "b": 0.2,
+     "b": 0.18,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -11387,7 +11988,7 @@
     },
     "13215": {
      "n": 1,
-     "b": 5.2,
+     "b": 5.18,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -11577,7 +12178,7 @@
     },
     "28049": {
      "n": 1,
-     "b": 0.8,
+     "b": 0.75,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -11899,9 +12500,9 @@
     },
     "42079": {
      "n": 2,
-     "b": 1.6,
+     "b": 1.58,
      "uc": 1,
-     "ucb": 0.6,
+     "ucb": 0.58,
      "top": [
       {
        "p": "Project Hazelnut Data Center Campus",
@@ -12015,7 +12616,7 @@
     },
     "42125": {
      "n": 2,
-     "b": 1.1,
+     "b": 1.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -12071,7 +12672,7 @@
    "WI": {
     "55009": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -12181,7 +12782,7 @@
     },
     "55141": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -12197,7 +12798,7 @@
    "AL": {
     "01073": {
      "n": 2,
-     "b": 14.7,
+     "b": 14.705,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -12287,9 +12888,9 @@
     },
     "01125": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.096,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.096,
      "top": [
       {
        "p": "High Performance Computing and Data Center (HPC)",
@@ -12301,9 +12902,9 @@
     },
     "01081": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.055,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.055,
      "top": [
       {
        "p": "Core Scientific Data Center Expansion (AUBix Auburn 1)",
@@ -12359,7 +12960,7 @@
     },
     "20169": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -12545,9 +13146,9 @@
     },
     "48021": {
      "n": 1,
-     "b": 1.4,
+     "b": 1.44,
      "uc": 1,
-     "ucb": 1.4,
+     "ucb": 1.44,
      "top": [
       {
        "p": "EdgeConneX Data Center Campus",
@@ -12573,9 +13174,9 @@
     },
     "48029": {
      "n": 2,
-     "b": 0.6,
+     "b": 0.638,
      "uc": 1,
-     "ucb": 0.4,
+     "ucb": 0.448,
      "top": [
       {
        "p": "Vantage TX12 Data Center Campus",
@@ -12647,7 +13248,7 @@
     },
     "48091": {
      "n": 2,
-     "b": 1.3,
+     "b": 1.345,
      "uc": 1,
      "ucb": 1.2,
      "top": [
@@ -12667,7 +13268,7 @@
     },
     "48113": {
      "n": 2,
-     "b": 1.1,
+     "b": 1.05035,
      "uc": 1,
      "ucb": 0.3,
      "top": [
@@ -12715,9 +13316,9 @@
     },
     "48139": {
      "n": 4,
-     "b": 4.5,
+     "b": 4.505,
      "uc": 3,
-     "ucb": 2.7,
+     "ucb": 2.705,
      "top": [
       {
        "p": "PowerHouse Data Centers & Provident Data Centers Hyperscale Campus (Grand Prairie)",
@@ -12747,7 +13348,7 @@
     },
     "48141": {
      "n": 2,
-     "b": 10,
+     "b": 10.0271,
      "uc": 1,
      "ucb": 10,
      "top": [
@@ -12781,9 +13382,9 @@
     },
     "48201": {
      "n": 1,
-     "b": 0.2,
+     "b": 0.24,
      "uc": 1,
-     "ucb": 0.2,
+     "ucb": 0.24,
      "top": [
       {
        "p": "HOU2 Data Center",
@@ -12795,9 +13396,9 @@
     },
     "48209": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.05,
      "top": [
       {
        "p": "CloudBurst Data Centers - San Marcos Data Center I (Phase 1)",
@@ -12911,9 +13512,9 @@
     },
     "48325": {
      "n": 2,
-     "b": 2.4,
+     "b": 2.3646,
      "uc": 2,
-     "ucb": 2.4,
+     "ucb": 2.3646,
      "top": [
       {
        "p": "Microsoft Data Centers (Multiple Projects)",
@@ -12973,9 +13574,9 @@
     },
     "48375": {
      "n": 2,
-     "b": 10.1,
+     "b": 10.05,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.05,
      "top": [
       {
        "p": "Fermi America Advanced Energy and Intelligence Campus",
@@ -12993,9 +13594,9 @@
     },
     "48381": {
      "n": 2,
-     "b": 5.8,
+     "b": 5.75,
      "uc": 1,
-     "ucb": 0.8,
+     "ucb": 0.75,
      "top": [
       {
        "p": "Project Matador (AI Data Center Campus)",
@@ -13033,7 +13634,7 @@
     },
     "48441": {
      "n": 4,
-     "b": 5.1,
+     "b": 5.125,
      "uc": 1,
      "ucb": 3.5,
      "top": [
@@ -13079,9 +13680,9 @@
     },
     "48453": {
      "n": 1,
-     "b": 0.4,
+     "b": 0.44,
      "uc": 1,
-     "ucb": 0.4,
+     "ucb": 0.44,
      "top": [
       {
        "p": "EdgeConneX Data Center Campus (AUS02)",
@@ -13135,9 +13736,9 @@
     },
     "48491": {
      "n": 2,
-     "b": 10.2,
+     "b": 10.16,
      "uc": 2,
-     "ucb": 10.2,
+     "ucb": 10.16,
      "top": [
       {
        "p": "PowerCampus Austin (Hutto Megasite)",
@@ -13233,7 +13834,7 @@
      "n": 2,
      "b": 1.9,
      "uc": 1,
-     "ucb": 0.8,
+     "ucb": 0.75,
      "top": [
       {
        "p": "Tract Peru Ridge Data Center",
@@ -13301,7 +13902,7 @@
     },
     "06085": {
      "n": 2,
-     "b": 1.3,
+     "b": 1.27,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -13383,7 +13984,7 @@
     },
     "06073": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -13397,9 +13998,9 @@
     },
     "06055": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.05,
      "top": [
       {
        "p": "Napa Data Center (Healthcare Provider)",
@@ -13519,7 +14120,7 @@
    "IL": {
     "17007": {
      "n": 1,
-     "b": 0.3,
+     "b": 0.25,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -13581,9 +14182,9 @@
     },
     "17043": {
      "n": 6,
-     "b": 2,
+     "b": 1.95,
      "uc": 4,
-     "ucb": 1.7,
+     "ucb": 1.65,
      "top": [
       {
        "p": "CyrusOne Data Center Campus (Wood Dale)",
@@ -13633,7 +14234,7 @@
     },
     "17093": {
      "n": 3,
-     "b": 3.6,
+     "b": 3.55,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -13759,7 +14360,7 @@
    "SC": {
     "45003": {
      "n": 2,
-     "b": 0.9,
+     "b": 0.85,
      "uc": 1,
      "ucb": 0.8,
      "top": [
@@ -13779,7 +14380,7 @@
     },
     "45007": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -13807,7 +14408,7 @@
     },
     "45019": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -13849,9 +14450,9 @@
     },
     "45045": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.125,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.125,
      "top": [
       {
        "p": "DartPoints Greenville Data Center Expansion",
@@ -13969,9 +14570,9 @@
     },
     "49035": {
      "n": 3,
-     "b": 1.6,
+     "b": 1.65,
      "uc": 2,
-     "ucb": 1.1,
+     "ucb": 1.15,
      "top": [
       {
        "p": "QTS Eagle Mountain II Data Center Campus",
@@ -14147,7 +14748,7 @@
     },
     "26099": {
      "n": 1,
-     "b": 0.8,
+     "b": 0.75,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14203,7 +14804,7 @@
     },
     "26161": {
      "n": 3,
-     "b": 9.3,
+     "b": 9.25,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14321,7 +14922,7 @@
     },
     "37063": {
      "n": 1,
-     "b": 0.8,
+     "b": 0.75,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14335,7 +14936,7 @@
     },
     "37067": {
      "n": 1,
-     "b": 0.8,
+     "b": 0.75,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14405,7 +15006,7 @@
     },
     "37125": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14477,7 +15078,7 @@
    "NY": {
     "36011": {
      "n": 1,
-     "b": 0.5,
+     "b": 0.45,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14531,7 +15132,7 @@
     },
     "36047": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14597,7 +15198,7 @@
     },
     "36065": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.099,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14611,9 +15212,9 @@
     },
     "36083": {
      "n": 1,
-     "b": 0.3,
+     "b": 0.288,
      "uc": 1,
-     "ucb": 0.3,
+     "ucb": 0.288,
      "top": [
       {
        "p": "MetLife Data Center Upgrades",
@@ -14625,7 +15226,7 @@
     },
     "36087": {
      "n": 3,
-     "b": 1.2,
+     "b": 1.24,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14729,7 +15330,7 @@
    "FL": {
     "12011": {
      "n": 1,
-     "b": 0.5,
+     "b": 0.48,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14771,7 +15372,7 @@
     },
     "12061": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14785,7 +15386,7 @@
     },
     "12081": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14813,7 +15414,7 @@
     },
     "12087": {
      "n": 1,
-     "b": 1.1,
+     "b": 1.12,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14869,7 +15470,7 @@
     },
     "12097": {
      "n": 2,
-     "b": 1.1,
+     "b": 1.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -14923,9 +15524,9 @@
     },
     "12115": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.05,
      "top": [
       {
        "p": "Sarasota County Enterprise Information Technology (EIT) and Data Facility",
@@ -14937,9 +15538,9 @@
     },
     "12117": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.15,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.15,
      "top": [
       {
        "p": "HostDime Orlando Data Center",
@@ -14967,9 +15568,9 @@
     },
     "21111": {
      "n": 1,
-     "b": 0.5,
+     "b": 0.45,
      "uc": 1,
-     "ucb": 0.5,
+     "ucb": 0.45,
      "top": [
       {
        "p": "Louisville Hyperscale Data Center Campus",
@@ -14981,9 +15582,9 @@
     },
     "21113": {
      "n": 1,
-     "b": 0,
+     "b": 0.047,
      "uc": 1,
-     "ucb": 0,
+     "ucb": 0.047,
      "top": [
       {
        "p": "Windstream Fiber-backed Network Expansion",
@@ -15103,9 +15704,9 @@
    "MN": {
     "27013": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.15,
      "uc": 1,
-     "ucb": 0.1,
+     "ucb": 0.15,
      "top": [
       {
        "p": "AAIM Minnesota 1 Data Center Expansion",
@@ -15171,7 +15772,7 @@
     },
     "27053": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -15199,7 +15800,7 @@
     },
     "27137": {
      "n": 1,
-     "b": 0.7,
+     "b": 0.65,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -15283,7 +15884,7 @@
     },
     "53025": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -15543,9 +16144,9 @@
     },
     "47157": {
      "n": 2,
-     "b": 0.6,
+     "b": 0.55,
      "uc": 2,
-     "ucb": 0.6,
+     "ucb": 0.55,
      "top": [
       {
        "p": "xAI Data Center (Project Colossus)",
@@ -15681,7 +16282,7 @@
     },
     "41059": {
      "n": 2,
-     "b": 1.5,
+     "b": 1.52,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -15717,7 +16318,7 @@
    "NE": {
     "31019": {
      "n": 3,
-     "b": 1.3,
+     "b": 1.25,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -15865,9 +16466,9 @@
     },
     "08035": {
      "n": 1,
-     "b": 0.2,
+     "b": 0.192,
      "uc": 1,
-     "ucb": 0.2,
+     "ucb": 0.192,
      "top": [
       {
        "p": "Flexential Data Center",
@@ -15931,7 +16532,7 @@
    "AK": {
     "02170": {
      "n": 1,
-     "b": 0.8,
+     "b": 0.75,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -15991,7 +16592,7 @@
    "NJ": {
     "34013": {
      "n": 1,
-     "b": 0.1,
+     "b": 0.05,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -16005,7 +16606,7 @@
     },
     "34015": {
      "n": 3,
-     "b": 0.7,
+     "b": 0.65,
      "uc": 0,
      "ucb": 0,
      "top": [
@@ -16319,11 +16920,13 @@
     "kind": "battery",
     "state": "OH",
     "label": "Honda/LG Energy Solution",
-    "detail": "Jefferson, OH · 40 GWh · Planned",
-    "x": 752.9,
-    "y": 215,
-    "located_by": "Jefferson, OH",
+    "detail": "Jeffersonville, Fayette County, OH · 40 GWh historical announced capacity · ESS cell mass production announced July 2026",
+    "x": 712.9,
+    "y": 269.1,
+    "located_by": "Jeffersonville village (Census place centre; Fayette County, OH)",
     "sources": [
+     "M40",
+     "M43",
      "S130"
     ]
    },
@@ -16357,11 +16960,12 @@
     "kind": "battery",
     "state": "AZ",
     "label": "LG Energy Solution",
-    "detail": "Queen Creek, AZ · 27 GWh · LGES targeted 46-series cylindrical mass production in H1 2026",
+    "detail": "Queen Creek, AZ · 27 GWh historical announced capacity · LG Energy Solution targeted Arizona 46-series production by end-2026. A production start is unconfirmed in the reviewed evidence.",
     "x": 205,
     "y": 405.9,
     "located_by": "Queen Creek, AZ",
     "sources": [
+     "M41",
      "S130",
      "S148"
     ]
@@ -16405,7 +17009,7 @@
     ]
    },
    {
-    "kind": "battery",
+    "kind": "solvent",
     "state": "LA",
     "label": "UBE Corporation",
     "detail": "Jefferson Parish (Cornerstone Energy Park), LA · 100,000 t/y DMC; 40,000 t/y EMC · Under construction; completion planned July 2026",
@@ -16471,11 +17075,12 @@
     "kind": "fab",
     "state": "ID",
     "label": "Micron (Idaho)",
-    "detail": "Boise, ID · $200B plan · first fab wafer output mid-to-2H 2027 (secondary)",
+    "detail": "Boise, ID · part of Micron’s U.S. plan exceeding $250B through 2035 · first fab output mid-to-2H 2027 (secondary).",
     "x": 169.6,
     "y": 157.9,
     "located_by": "Boise, ID",
     "sources": [
+     "M42",
      "M12",
      "M16"
     ]
@@ -16739,10 +17344,11 @@
     "market": "batteries",
     "level": "risk",
     "title": "KORE plant cancelled",
-    "text": "KORE Power cancelled its roughly $1B Buckeye plant in Feb 2025. LG Energy Solution's Queen Creek start (targeted for H1 2026) was not confirmed.",
+    "text": "KORE cancelled its Buckeye project in February 2025. LG Energy Solution targeted Arizona 46-series production by end-2026. A production start is unconfirmed in the reviewed evidence.",
     "status": "Verified (KORE); LG start unconfirmed",
     "sources": [
      "S141",
+     "M41",
      "M24"
     ]
    },

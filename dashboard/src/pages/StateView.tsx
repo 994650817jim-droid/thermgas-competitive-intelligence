@@ -18,7 +18,7 @@ interface Geo { width: number; height: number; states: Record<string, { bbox: nu
 
 const LAYER_INFO: Record<SLayer, { l: string; d: string; src: string[] }> = {
   dc: { l: 'Data centers', d: 'Announced data center investment per county (planned and under construction projects)', src: ['M31'] },
-  pharma: { l: 'Pharma plants', d: 'Pharmaceutical establishments per county (NAICS 325412 + 325414)', src: ['M02'] },
+  pharma: { l: 'Pharma plants', d: 'Pharmaceutical establishments per county (NAICS 325412 + 325414)', src: ['M39'] },
   plants: { l: 'Battery plants & chip fabs', d: 'Located battery plants (circles) and named chip fab projects (diamonds)', src: ['S130', 'M14'] },
 };
 
@@ -152,8 +152,8 @@ export default function StateView({ code, layerParam }: { code: string; layerPar
                 ))}
                 {places.map((p, i) => (
                   <g key={i} transform={`translate(${p.x} ${p.y})`} onMouseMove={e => { const r = (e.currentTarget.ownerSVGElement!.parentElement as HTMLElement).getBoundingClientRect(); setHover({ x: e.clientX - r.left, y: e.clientY - r.top, id: '' }); setHoverPlace(i); }} style={{ cursor: 'default' }} opacity={layer === 'plants' ? 1 : 0.9}>
-                    {p.kind === 'battery'
-                      ? <circle r={mr} fill="#0097A7" stroke="#fff" strokeWidth={mr / 4} />
+                    {p.kind !== 'fab'
+                      ? <circle r={mr} fill={p.kind === 'solvent' ? '#A76524' : '#0097A7'} stroke="#fff" strokeWidth={mr / 4} />
                       : <rect x={-mr} y={-mr} width={mr * 2} height={mr * 2} transform="rotate(45)" fill="#A23B72" stroke="#fff" strokeWidth={mr / 4} />}
                     {layer === 'plants' && <text x={mr * 1.5} y={mr / 2} style={{ fontSize: fs }} className="place-label" pointerEvents="none">{p.label.replace(/ \(.*\)/, '')}</text>}
                   </g>
@@ -161,9 +161,9 @@ export default function StateView({ code, layerParam }: { code: string; layerPar
               </svg>
               {hover && (pl || hv) && (
                 <div className="tooltip" style={{ left: Math.min(hover.x + 14, 420), top: hover.y + 14 }}>
-                  {pl ? <><b>{pl.label}</b><div>{pl.detail}</div><div className="muted small">{pl.kind === 'battery' ? 'Battery plant' : 'Chip fab project'} · located by {pl.located_by}</div></> : (
+                  {pl ? <><b>{pl.label}</b><div>{pl.detail}</div><div className="muted small">{pl.kind === 'solvent' ? 'Electrolyte-solvent plant' : pl.kind === 'battery' ? 'Battery plant' : 'Chip fab project'} · located by {pl.located_by}</div></> : (
                     <><b>{hv!.n}</b>
-                      {layer === 'dc' && (hData ? <div>{hData.n} project{hData.n > 1 ? 's' : ''} · ${hData.b}B announced · {hData.uc} under construction</div> : <div className="nodata">No data center project in the tracker</div>)}
+                      {layer === 'dc' && (hData ? <div>{hData.n} project{hData.n > 1 ? 's' : ''} · ${Number(hData.b.toFixed(1))}B announced · {hData.uc} under construction</div> : <div className="nodata">No data center project in the tracker</div>)}
                       {layer === 'pharma' && (hData ? <div>{hData.n} pharma plant{hData.n > 1 ? 's' : ''} (325412: {hData.e325412}, 325414: {hData.e325414})</div> : <div className="nodata">No published plant count</div>)}
                       {layer !== 'plants' && hData && <div className="muted small">Click for details</div>}</>
                   )}
@@ -174,14 +174,14 @@ export default function StateView({ code, layerParam }: { code: string; layerPar
                   <span><span className="sw" style={{ background: '#F1F4F8' }} />none / not published</span>
                   {RAMP.map((c, i) => <span key={c}><span className="sw" style={{ background: c }} />{layer === 'dc' ? `${(i === 0 ? 0.1 : max * (i / 5) ** 2).toFixed(1)}–${(max * ((i + 1) / 5) ** 2).toFixed(1)}` : `${i === 0 ? 1 : Math.round(max * (i / 5) ** 2) + 1}–${Math.round(max * ((i + 1) / 5) ** 2)}`}</span>)}
                   <span>{layer === 'dc' ? '$B announced' : 'plants'}</span></> : <>
-                  <span><svg width="14" height="14"><circle cx="7" cy="7" r="6" fill="#0097A7" /></svg> Battery plant</span>
+                  <span><svg width="14" height="14"><circle cx="7" cy="7" r="6" fill="#0097A7" /></svg> Cell plant</span>{places.some(p => p.kind === 'solvent') && <span><i style={{color: '#A76524'}}>●</i> Solvent plant</span>}
                   <span><svg width="14" height="14"><rect x="3" y="3" width="8" height="8" transform="rotate(45 7 7)" fill="#A23B72" /></svg> Chip fab project</span></>}
-                {layer !== 'plants' && places.length > 0 && <><span><svg width="14" height="14"><circle cx="7" cy="7" r="6" fill="#0097A7" /></svg> Battery plant</span><span><svg width="14" height="14"><rect x="3" y="3" width="8" height="8" transform="rotate(45 7 7)" fill="#A23B72" /></svg> Chip fab</span></>}
+                {layer !== 'plants' && places.length > 0 && <><span><svg width="14" height="14"><circle cx="7" cy="7" r="6" fill="#0097A7" /></svg> Cell plant</span>{places.some(p => p.kind === 'solvent') && <span><i style={{color: '#A76524'}}>●</i> Solvent plant</span>}<span><svg width="14" height="14"><rect x="3" y="3" width="8" height="8" transform="rotate(45 7 7)" fill="#A23B72" /></svg> Chip fab</span></>}
               </div>
             </div>
           )}
           {layer !== 'plants' && rank.some(r => !drawn.has(r.f)) && <p className="small muted" style={{ marginBottom: 0 }}>Some areas ({rank.filter(r => !drawn.has(r.f)).map(r => r.n).join(', ')}) are listed but not drawn: the Census now uses planning regions here, which this county map cannot show.</p>}
-          {layer === 'pharma' && <p className="small muted" style={{ marginBottom: 0 }}>County detail covers {fmt(pharmaTotal)} of {ph ? fmt(ph.est) : 0} plants; the Census does not publish county industry detail for the rest. {places.length === 0 && ''}<Src ids={['M02']} /></p>}
+          {layer === 'pharma' && <p className="small muted" style={{ marginBottom: 0 }}>County detail covers {fmt(pharmaTotal)} of {ph ? fmt(ph.est) : 0} plants; the Census does not publish county industry detail for the rest. {places.length === 0 && ''}<Src ids={['M39']} /></p>}
           {layer === 'dc' && <p className="small muted" style={{ marginBottom: 0 }}>Announced investment, not spending. Secondary tracker compiled Apr–Oct 2026. <Src ids={['M31']} /></p>}
           {layer === 'plants' && places.length === 0 && <p className="nodata" style={{ marginBottom: 0 }}>No battery plant or named chip fab in this state in this research.</p>}
         </Card>
@@ -195,7 +195,7 @@ export default function StateView({ code, layerParam }: { code: string; layerPar
                     <button key={r.f} className={`rank-row ${selCounty === r.f ? 'on' : ''}`} onClick={() => setSelCounty(r.f === selCounty ? null : r.f)}>
                       <span className="rank-n">{r.n}</span>
                       <span className="rank-bar"><i style={{ width: `${(r.v / max) * 100}%` }} /></span>
-                      <span className="rank-v mono">{layer === 'dc' ? (ucOnly ? `$${r.v}B · ${r.o.uc} building` : `$${r.o.b}B · ${r.o.n} proj.`) : r.v}</span>
+                      <span className="rank-v mono">{layer === 'dc' ? (ucOnly ? `$${Number(r.v.toFixed(1))}B · ${r.o.uc} building` : `$${Number(r.o.b.toFixed(1))}B · ${r.o.n} proj.`) : r.v}</span>
                     </button>
                   ))}
                   {rank.length > 8 && <div className="small muted">+ {rank.length - 8} more counties (in the table below and the Excel file)</div>}
@@ -214,7 +214,7 @@ export default function StateView({ code, layerParam }: { code: string; layerPar
             <Card title={names[selCounty] ?? 'County'} sub={layer === 'dc' ? 'Data center projects in this county' : 'Pharma plants in this county'} right={<button className="icon-btn" onClick={() => setSelCounty(null)} aria-label="Close">✕</button>}>
               {layer === 'dc' ? (
                 <>
-                  <p style={{ margin: '0 0 8px' }}><b className="mono">{sel.n}</b> project{sel.n > 1 ? 's' : ''} · <b className="mono">${sel.b}B</b> announced · <b className="mono">{sel.uc}</b> under construction</p>
+                  <p style={{ margin: '0 0 8px' }}><b className="mono">{sel.n}</b> project{sel.n > 1 ? 's' : ''} · <b className="mono">${Number(sel.b.toFixed(1))}B</b> announced · <b className="mono">{sel.uc}</b> under construction</p>
                   <div className="table-wrap"><table className="t"><thead><tr><th>Project</th><th>Developer</th><th>$B</th><th>Status</th></tr></thead>
                     <tbody>{sel.top.map((t: any, i: number) => <tr key={i}><td>{t.p}</td><td>{t.d}</td><td className="mono">{t.b}</td><td>{t.s}</td></tr>)}</tbody></table></div>
                   <div className="meta" style={{ marginTop: 8 }}><Src ids={['M31']} /> <Badge status="Verified" /></div>
@@ -222,7 +222,7 @@ export default function StateView({ code, layerParam }: { code: string; layerPar
               ) : (
                 <>
                   <p style={{ margin: '0 0 8px' }}><b className="mono">{sel.n}</b> pharma plant{sel.n > 1 ? 's' : ''}: {sel.e325412} in 325412 (pharmaceutical preparations), {sel.e325414} in 325414 (biological products)</p>
-                  <div className="meta"><Src ids={['M02']} /> <Badge status="Verified" /></div>
+                  <div className="meta"><Src ids={['M39']} /> <Badge status="Verified" /></div>
                 </>
               )}
             </Card>

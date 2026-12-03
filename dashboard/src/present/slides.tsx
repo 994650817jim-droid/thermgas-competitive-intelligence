@@ -1,13 +1,15 @@
+import { Drivers, Detection, Opportunity, georgiaAudit, tsmcInvestment } from './GrowthMarkets';
+import './growth.css';
 import { createContext, useContext, useMemo, useState, type ReactNode } from 'react';
 import qrcode from 'qrcode-generator';
 import usmap from '../data/usmap.json';
-import { analysis, competitors, market, products, productById, shortName, sourceById, sources, stateByCode, bucketOf } from '../data';
+import { analysis, competitors, market, products, productById, shortName, sourceById, sources, states, presence, bucketOf } from '../data';
 import { threatLevel, type Level } from '../model';
 import { Src } from '../ui';
 import { RIVALS } from '../rivals';
 import deck from './notes.json';
 import type { Action } from './nav';
-import { LAYERS, PHARMA_SIZES, PHARMA_TOP, PILOT, layerMax, layerTotal, layerValue, rampIndex, topStates, zoomTo, type Layer } from './mapdata';
+import { layerMax, layerTotal, layerValue, rampIndex, topStates, zoomTo } from './mapdata';
 
 export const LIVE_URL = 'https://994650817jim-droid.github.io/thermgas-competitive-intelligence/';
 export const DISCLAIMER = 'Independent student research · Northeastern University MSBA · not an official ThermGAS publication';
@@ -19,7 +21,6 @@ export const SLIDES = deck.slides;
 export const MAIN = SLIDES.length;
 const speakerOf = (n: number) => deck.speakers.find(s => s.n === n)!;
 const titleOf = (id: string) => SLIDES.find(s => s.id === id)?.title ?? deck.appendix.title;
-const fmt = (n: number) => n.toLocaleString('en-US');
 const two = (n: number) => String(n).padStart(2, '0');
 /** Billions of dollars: $100B, $162.2B. Rounded to one decimal first so 100.00000001 prints as $100B. */
 export const money = (b: number) => { const r = Math.round(b * 10) / 10; return `$${Number.isInteger(r) ? r : r.toFixed(1)}B`; };
@@ -30,7 +31,7 @@ const D = (ms: number) => ({ ['--d' as any]: `${ms}ms` });
 export type Tone = 'navy' | 'night' | 'paper' | 'white';
 /** The three directions explored before the mix was chosen (see #/present?lab=1). */
 export type Theme = 'A' | 'B' | 'C';
-const TONE: Record<string, Tone> = { cover: 'navy', decision: 'navy', map: 'night' };
+const TONE: Record<string, Tone> = { cover: 'navy', decision: 'navy', dcmap: 'night', batterymap: 'night', aidrivers: 'night', plantdetection: 'night', opportunity: 'night' };
 const THEME_TONE: Record<Theme, (id: string) => Tone> = {
   A: id => (id === 'cover' ? 'navy' : 'paper'),
   B: () => 'night',
@@ -139,7 +140,7 @@ function Cover({ print }: SlideProps) {
         <div className="cv-text">
           <p className="cv-kick sl-in" style={D(60)}>Independent student research · Northeastern University MSBA</p>
           <h1 className="cv-title sl-in" style={D(140)}>U.S. Market<br />Intelligence</h1>
-          <p className="cv-sub sl-in" style={D(260)}>Who competes with ThermGAS, and where is the market?</p>
+          <p className="cv-sub sl-in" style={D(260)}>Data centers · Battery plants · Semiconductor fabs · Competitors</p>
           <dl className="cv-meta sl-in" style={D(380)}>
             <div><dt>Sources last checked</dt><dd>{CHECKED}</dd></div>
             <div><dt>Built from</dt><dd>{sources.length} dated public sources</dd></div>
@@ -152,31 +153,28 @@ function Cover({ print }: SlideProps) {
   );
 }
 
-/* ------------------------------------------------------------------ 02. Executive takeaway */
+/* ------------------------------------------------------------------ 02. Main findings */
 const direct = competitors.filter(c => bucketOf(c.category) === 'direct');
-const q1 = market.q1.adopted_summary;
 function Takeaway({ print }: SlideProps) {
   const rows: { n: string; h: string; t: string; ev: Evidence }[] = [
-    { n: String(direct.length), h: 'direct rivals in battery DMC monitoring', t: direct.map(d => shortName(d.id).replace(' / RKI', '')).join(' and '), ev: 'Verified' },
-    { n: '0', h: 'public U.S. battery-plant customers found, for any vendor', t: 'Not found after search. That is not proof none exist.', ev: 'Unknown' },
-    { n: fmt(q1.est_50plus), h: 'larger pharma plants: a first outreach list', t: `Of ${fmt(q1.est)} U.S. plants. A list to call, not a market size.`, ev: 'Inferred' },
+    { n: '58', h: 'data center projects in Texas', t: 'A public tracker includes planned, announced and under-construction sites.', ev: 'Verified' },
+    { n: String(layerTotal('battery')), h: 'battery cell plant projects tracked', t: 'Historical federal list with updates; not all are operating.', ev: 'Verified' },
+    { n: String(direct.length), h: 'close rivals for battery DMC monitoring', t: 'ION Science and Riken Keiki; different monitoring jobs have different rivals.', ev: 'Verified' },
   ];
   return (
-    <Frame id="takeaway" print={print} src={['S22', 'S52', 'S39', 'M02', 'M03']}>
+    <Frame id="takeaway" print={print} src={['M31', 'S130', 'S22', 'S52']}>
       <div className="tk-grid">
         <ol className="tk-list">
           {rows.map((r, i) => (
             <li key={r.h} className="sl-in" style={D(80 + i * 140)}>
-              <b className={r.n.length > 2 ? 'sm' : ''}>{r.n}</b>
-              <div><h3>{r.h}</h3><p>{r.t}</p></div>
-              <Ev k={r.ev} />
+              <b>{r.n}</b><div><h3>{r.h}</h3><p>{r.t}</p></div><Ev k={r.ev} />
             </li>
           ))}
         </ol>
         <aside className="tk-first sl-in" style={D(520)}>
-          <span>Validate first</span>
-          <p>One tested DMC detection figure.</p>
-          <em>ThermGAS pages show two: 0.5 ppm and 1 ppm. <Src ids={['S01', 'S02']} /></em>
+          <span>Four research areas</span>
+          <p>Projects, factory status, process gases and competition.</p>
+          <em>Published plans are not completed installations or confirmed customers.</em>
         </aside>
       </div>
     </Frame>
@@ -287,264 +285,185 @@ function Rivals({ step, setStep, print }: SlideProps) {
         {row(0, 'What the vendor says', 'Vendor claim', undefined, r => say(r.says))}
         {row(0, 'U.S. sales presence', 'Verified', undefined, r => say(r.here))}
         {row(1, 'Named U.S. battery-plant customer', 'Unknown', 'Not found', r => say(r.customer), 'rv-key')}
-        {row(2, 'Where ThermGAS can win', 'Inferred', undefined, r => rivalFor(r.product)?.short.win, 'rv-win')}
+        {row(2, 'What is not confirmed', 'Unknown', undefined, r => ({ ionscience: 'No named U.S. battery-plant installation in reviewed sources.', riken: 'No named U.S. battery-plant installation in reviewed sources.', honeywell: 'A public U.S. energy-storage case is not a battery-manufacturing site.' } as Record<string, string>)[r.id], 'rv-win')}
       </div>
     </Frame>
   );
 }
 
-/* ------------------------------------------------------------------ 05. Two different jobs */
-function SceneBattery() {
-  return (
-    <svg viewBox="0 0 520 220" className="jb-art" aria-hidden>
-      <rect x="20" y="40" width="110" height="140" rx="8" className="ln" /><path d="M20,84 H130" className="ln" /><text x="75" y="120" textAnchor="middle" className="lb">electrolyte</text>
-      <path d="M130,70 H250 V104" className="ln" /><rect x="236" y="104" width="28" height="18" className="ln" />
-      {[0, 1, 2, 3, 4].map(i => <rect key={i} x={180 + i * 44} y="150" width="32" height="44" rx="4" className={`ln ${i === 1 ? 'fillc' : ''}`} />)}
-      <path d="M170,198 H410" className="ln" />
-      {[0, 1, 2].map(i => <path key={i} d={`M${300 + i * 34},132 q10,-12 0,-24 q-10,-12 0,-24 q10,-12 0,-24`} className="vap" />)}
-      <circle cx="446" cy="62" r="9" className="pt" /><path d="M446,71 V112 H500" className="ln dash" /><text x="446" y="38" textAnchor="middle" className="lb strong">DMC vapor</text>
-    </svg>
-  );
-}
-function SceneCooling() {
-  return (
-    <svg viewBox="0 0 520 220" className="jb-art" aria-hidden>
-      {[0, 1, 2].map(i => <g key={i}><rect x={20 + i * 62} y="50" width="50" height="140" rx="5" className="ln" />{[0, 1, 2, 3, 4].map(j => <path key={j} d={`M${28 + i * 62},${72 + j * 24} h34`} className="ln thin" />)}</g>)}
-      <rect x="290" y="92" width="150" height="98" rx="8" className="ln" /><path d="M306,124 h24 l8,-12 l12,24 l12,-24 l12,24 l8,-12 h28" className="ln" /><text x="365" y="170" textAnchor="middle" className="lb">chiller</text>
-      <path d="M206,70 H365 V92 M206,172 H250 V214 H470 V140 H440" className="ln" />
-      {[0, 1].map(i => <path key={i} d={`M${474 + i * 16},86 q8,-10 0,-20 q-8,-10 0,-20`} className="vap" />)}
-      <circle cx="470" cy="112" r="9" className="pt" /><text x="430" y="34" textAnchor="middle" className="lb strong">refrigerant leak</text>
-    </svg>
-  );
-}
-function Jobs({ step, print }: SlideProps) {
-  const s = print ? 1 : step;
-  return (
-    <Frame id="jobs" print={print} src={['S02', 'M19', 'M18', 'S100']} foot="Slides 3 and 4 cover the battery rivals. Slide 8 covers the rivals in pharma plants.">
-      <div className="jb-grid">
-        <section className="jb jb-a">
-          <div className="jb-tag">New application</div>
-          <h3>Battery plants</h3>
-          <SceneBattery />
-          <dl>
-            <dt>Measures</dt><dd>DMC, a flammable solvent vapor in battery electrolyte</dd>
-            <dt>ThermGAS today</dt><dd>A DMC application note (2026). No public battery customer found.</dd>
-            <dt>Rivals</dt><dd><b>ION Science</b>, <b>Riken Keiki</b>. <b>Honeywell</b> for the same budget.</dd>
-          </dl>
-        </section>
-        <div className="jb-ne" aria-hidden><i />≠<i /></div>
-        <section className={`jb jb-b ${s === 0 ? 'wait' : ''}`}>
-          <div className="jb-tag">Established business</div>
-          <h3>Pharma plants, data centers, chip fabs</h3>
-          <SceneCooling />
-          <dl>
-            <dt>Measures</dt><dd>Refrigerant and specialty-gas leaks in cooling plants and process areas</dd>
-            <dt>ThermGAS today</dt><dd>Its core line of refrigerant and specialty-gas monitors</dd>
-            <dt>Rivals</dt><dd>A different set: <b>MSA</b>, <b>Honeywell</b>, <b>CTI</b> and others. See slide 8.</dd>
-          </dl>
-        </section>
-      </div>
-    </Frame>
-  );
-}
 
-/* ------------------------------------------------------------------ 06. Pharma map (other layers on request) */
-const CALL: Record<string, [number, number]> = { CA: [104, -66], NY: [-150, -52], MA: [-56, -92], NJ: [2, 92], FL: [-150, 30] };
-function UsMap({ step, setStep, print }: SlideProps) {
-  const [layer, setLayer] = useState<Layer>('pharma');
-  const s = print ? 2 : step;
-  const L = LAYERS.find(l => l.k === layer)!;
-  const order = PHARMA_TOP.map(p => p.code);
-  const focus = layer === 'pharma' ? order.slice(0, s === 0 ? 0 : s === 1 ? 1 : order.length) : [];
-  const top = topStates(layer, 5);
-  const labels = Object.fromEntries(focus.filter(c => CALL[c]).map(c => [c, { text: `${stateByCode[c].name} ${layerValue('pharma', c)}`, dx: CALL[c][0], dy: CALL[c][1] }]));
+/* ------------------------------------------------------------------ 03. U.S. data center map */
+const fmtNum = (n: number) => n.toLocaleString('en-US');
+const STATE_LABELS: Record<string, { text: string; dx: number; dy: number }> = {
+  TX: { text: 'TX 58', dx: 48, dy: 75 }, GA: { text: 'GA 43', dx: 46, dy: 58 }, VA: { text: 'VA 41', dx: -90, dy: -50 },
+};
+function DataCenterMap({ step, print }: SlideProps) {
+  const n = print ? 2 : step;
+  const highlight = n === 0 ? [] : n === 1 ? ['TX'] : ['TX', 'GA', 'VA'];
+  const labels = Object.fromEntries(highlight.map(k => [k, STATE_LABELS[k]]));
+  const leaders = topStates('dc', 5);
   return (
-    <Frame id="map" print={print} src={L.sources} foot="Grey hatching means no data was published or found. It does not mean no activity.">
+    <Frame id="dcmap" print={print} src={['M31', 'M30']}
+      foot="Map: public project tracker, all stages. 178 starts in Jan–Sep 2026 is from a separate report and cannot be added to this total.">
       <div className="mp-grid">
-        <div className="mp-map">
-          <DeckMap id="us" value={c => layerValue(layer, c)} max={layerMax(layer)} focus={focus} labels={labels} />
-          {s > 0 && layer === 'pharma' && !print && <button className="mp-back" onClick={() => setStep(0)}>← National view</button>}
-        </div>
+        <div className="mp-map"><DeckMap id="datacenters" value={code => layerValue('dc', code)} max={layerMax('dc')} focus={highlight} labels={labels} /></div>
         <aside className="mp-side">
-          <div className="mp-layers" role="group" aria-label="Map layer">
-            {LAYERS.map(l => <button key={l.k} data-layer={l.k} className={layer === l.k ? 'on' : ''} onClick={() => setLayer(l.k)}>{l.label}</button>)}
-          </div>
-          <div className="mp-total"><b>{fmt(layerTotal(layer))}</b><span>{L.unit} on the map</span></div>
-          <div className="mp-top">
-            {top.map((x, i) => (
-              <div key={x.code} className="mp-row"><i>{two(i + 1)}</i><span>{x.name}</span><b>{fmt(x.v)}</b></div>
-            ))}
-          </div>
-          <div className="mp-legend"><span>fewer</span>{[0, 1, 2, 3, 4].map(i => <i key={i} className={`r${i}`} />)}<span>more {L.unit}</span></div>
-          <p className="mp-note">{L.note}</p>
+          <div className="fm-kicker">Public tracker · nationwide</div>
+          <div className="mp-total"><b>{fmtNum(layerTotal('dc'))}</b><span>projects at all stages</span></div>
+          <div className="mp-top">{leaders.map((r,i)=><div className="mp-row" key={r.code}><i>{two(i+1)}</i><span>{r.name}</span><b>{r.v}</b></div>)}</div>
+          <div className="mp-legend"><span>fewer</span>{[0,1,2,3,4].map(i=><i className={'r'+i} key={i}/>)}<span>more projects</span></div>
+          <p className="mp-note">Announced or planned does not mean finished. Project tracker and 2026 construction starts use different definitions.</p>
         </aside>
       </div>
     </Frame>
   );
 }
 
-/* ------------------------------------------------------------------ 07. Pharma: from all plants to a first outreach list */
-function Pharma({ step, print }: SlideProps) {
-  const s = print ? 1 : step;
-  const max = Math.max(...PHARMA_SIZES.map(x => x.n));
-  const codes = (market.q1.codes as any[]).filter(c => c.adopted);
+/* ------------------------------------------------------------------ 04. Three-state data center comparison */
+const DC_STATES = ['TX','VA','GA'] as const;
+function DataCenterStates({ step, print }: SlideProps) {
+  const n = print ? 2 : step;
+  const arr = DC_STATES.map(code => (market.q3.states as any[]).find(x => x.state === code)!);
+  const maxUC = Math.max(...arr.map(x => x.uc_b));
   return (
-    <Frame id="pharma" print={print} src={['M01', 'M02', 'M03']} foot="Census County Business Patterns 2023. A count of plants is an upper limit; it does not say which plants need leak monitoring.">
-      <div className="ph-grid">
-        <div className={`ph-chart ${s >= 1 ? 'split' : ''}`}>
-          <div className="ph-cap">U.S. pharma plants by number of employees</div>
-          {PHARMA_SIZES.map(x => (
-            <div key={x.label} className={`ph-row ${x.big ? 'big' : 'small'}`}>
-              <span>{x.label}</span><i style={{ width: `${(x.n / max) * 100}%` }} /><b>{fmt(x.n)}</b>
-            </div>
-          ))}
-          <div className="ph-brace" aria-hidden><b>{fmt(q1.est_50plus)}</b><span>plants with 50 or more staff</span></div>
+    <Frame id="dcstates" print={print} src={['M31', 'M32', 'M33', 'M34','M47']}
+      foot={<span>Announced values include long-term plans. Figures represent project tracker estimates, not completed spending or ThermGAS sales. {georgiaAudit.text} <Src ids={georgiaAudit.sources} label="M47 · M31"/></span>}>
+      <div className="four-dc">
+        <div className="four-dc-top">
+          {arr.map((s,i)=><article key={s.state} className={'four-dc-card '+(n<i?'four-muted':'')}>
+            <span className="four-kicker">{two(i+1)} / {s.name}</span>
+            <div className="four-dc-main">{s.projects}<small>projects in tracker</small></div>
+            <div className="four-dc-row"><span>Under construction</span><b>{s.under_construction}</b></div>
+            <div className="four-bar"><i style={{width:(s.uc_b/maxUC*100)+'%'}} /></div>
+            <div className="four-dc-row"><span>Value being built</span><b>{money(s.uc_b)}</b></div>
+            <div className="four-dc-row"><span>Announced total</span><b>{money(s.announced_b)}</b></div>
+            <Src ids={s.sources} />
+          </article>)}
         </div>
-        <ol className="ph-chain">
-          <li className="on"><b>{fmt(q1.est)}</b><div><h3>plants in two Census industry codes</h3><p>{codes.map(c => `${c.title.replace(/ \(.*\)/, '').replace(' Manufacturing', '')}: ${fmt(c.est)}`).join('. ')}.</p></div><Ev k="Verified" /></li>
-          <li className={s >= 1 ? 'on' : 'off'}><b>{fmt(q1.est_50plus)}</b><div><h3>have 50 or more staff</h3><p>Our proxy for a plant with its own chiller plant.</p></div><Ev k="Inferred" /></li>
-          <li className={s >= 1 ? 'on gap' : 'off gap'}><b>?</b><div><h3>have refrigerant systems that need monitoring</h3><p>No public data found.</p></div><Ev k="Unknown" /></li>
-          <li className={s >= 1 ? 'on gap' : 'off gap'}><b>?</b><div><h3>have a buyer who budgets for it</h3><p>No public data found. Interviews would answer this.</p></div><Ev k="Unknown" /></li>
-        </ol>
+        <div className="four-takeaway"><b>Read carefully</b><span>Virginia's announced amount includes a single $100B planned campus. Project totals and construction value answer different questions.</span></div>
       </div>
     </Frame>
   );
 }
 
-/* ------------------------------------------------------------------ 08. Who competes in pharma */
-type Claim = { t: string; status: string; sources: string[] };
-type Player = { id: string; name: string; us?: boolean; monitors: string; pharma: Claim; customer: Claim; price: Claim };
-export const PHARMA_RIVALS: { checked: string[]; method: string; groups: { id: string; label: string; note: string; note_short: string; players: Player[]; others: Claim }[]; rule: Claim & { short: string; caveat: string; caveat_sources: string[] }; opening: Claim } = market.q1.rivals;
-const rowSources = (p: Player) => [...new Set([...p.pharma.sources, ...p.customer.sources, ...p.price.sources])];
-const PrCell = ({ c, cls = '' }: { c: Claim; cls?: string }) => (
-  <span className={`pr-c ${cls} ${c.status === 'Unknown' ? 'na' : ''}`}>{c.status === 'Vendor claim' && <Ev k="Vendor claim">Claim</Ev>}{c.t}</span>
-);
-function PharmaRivals({ step, setStep, print }: SlideProps) {
-  const s = print ? 1 : step;
-  const R = PHARMA_RIVALS;
-  const all = [...new Set(R.groups.flatMap(g => g.players.flatMap(rowSources)).concat(R.rule.sources))];
+/* ------------------------------------------------------------------ 05. Battery projects on the U.S. map */
+const BATTERY_FOCUS = ['GA','MI','TN'] as const;
+function BatteryMap({ step, print }: SlideProps) {
+  const n = print ? 2 : step;
+  const highlight = n === 0 ? [] : n === 1 ? ['GA'] : [...BATTERY_FOCUS];
+  const top = topStates('battery',6);
   return (
-    <Frame id="privals" print={print} src={all} foot={`${R.checked.length} vendors' own pages, read on ${market.q1.rivals.as_of}. “None found” means not on those pages; it is not proof there are none.`}>
-      <div className="pr">
-        <div className="pr-row pr-head"><span /><span>Monitors</span><span>Says pharma on its site</span><span>Named pharma customer</span><span>Price</span><span /></div>
-        {R.groups.map((g, gi) => (
-          <section key={g.id} className={`pr-group ${gi <= s ? 'on' : 'off'}`} onClick={e => { if (gi > s) { e.stopPropagation(); setStep(gi); } }}>
-            <div className="pr-glabel"><b>{g.label}</b><span>{g.note_short}</span></div>
-            {g.players.map(p => (
-              <div key={p.id} className={`pr-row ${p.us ? 'us' : ''}`}>
-                <b className="pr-name">{p.name}</b>
-                <span className="pr-c mut">{p.monitors}</span>
-                <PrCell c={p.pharma} cls={/^Yes/.test(p.pharma.t) ? 'yes' : ''} />
-                <PrCell c={p.customer} cls="key" />
-                <PrCell c={p.price} />
-                <span className="pr-src">{rowSources(p).length > 0 && <Src ids={rowSources(p)} />}</span>
-              </div>
-            ))}
-          </section>
-        ))}
-        <div className="pr-rule">
-          <span className="pr-rule-k">EPA rule to watch</span>
-          <p>{R.rule.short} <em>Coverage is site by site.</em></p>
-          <Ev k="Verified" />
-        </div>
+    <Frame id="batterymap" print={print} src={['S130','S143','M21']}
+      foot="Historical DOE FCAB list plus later 2025–26 changes. A mapped plant can be planned, active, paused or cancelled; status must be checked separately.">
+      <div className="mp-grid">
+        <div className="mp-map"><DeckMap id="battery" value={c=>layerValue('battery',c)} max={layerMax('battery')} focus={highlight} /></div>
+        <aside className="mp-side">
+          <div className="fm-kicker">Battery cell plants · recorded projects</div>
+          <div className="mp-total"><b>{layerTotal('battery')}</b><span>tracked cell-plant records across 12 states</span></div>
+          <div className="mp-top">{top.map((x,i)=><div className="mp-row" key={x.code}><i>{two(i+1)}</i><span>{x.name}</span><b>{x.v}</b></div>)}</div>
+          <div className="mp-legend"><span>fewer</span>{[0,1,2,3,4].map(i=><i className={'r'+i} key={i}/>)}<span>more plant records</span></div>
+          <p className="mp-note">22 facility records minus one solvent site and one verified cancellation = 20 tracked cell-plant records.</p>
+        </aside>
       </div>
     </Frame>
   );
 }
 
-/* ------------------------------------------------------------------ 09. Advantages vs evidence gaps */
-function Gaps({ print }: SlideProps) {
-  const claims: { h: string; s: string[] }[] = [
-    { h: 'Targets DMC itself, not every solvent in the room', s: ['S02'] },
-    { h: 'No lamp or depletable sensor to replace', s: ['S02', 'S09'] },
-    { h: 'Up to 24 sample points from one analyzer', s: ['S04'] },
-  ];
-  const open: { h: string; t: string; ev: Evidence; s: string[] }[] = [
-    { h: 'DMC detection limit', t: '0.5 ppm on one page, 1 ppm on another', ev: 'Verified', s: ['S01', 'S02'] },
-    { h: 'Flammable-area safety rating', t: 'None found on ThermGAS product pages', ev: 'Unknown', s: ['S03', 'S04'] },
-    { h: 'Price', t: 'Not public', ev: 'Unknown', s: [] },
-    { h: 'U.S. battery customer case', t: 'None found, for any vendor', ev: 'Unknown', s: ['S39'] },
-    { h: 'Independent test', t: 'No side-by-side or lab result found', ev: 'Unknown', s: [] },
-  ];
-  return (
-    <Frame id="gaps" print={print} src={['S01', 'S02', 'S03', 'S04', 'S09', 'S39']} foot="Product statements are the vendor's own. No laboratory testing was performed in this research.">
-      <div className="gp">
-        <svg className="gp-scale" viewBox="0 0 1440 96" aria-hidden>
-          <g className="gp-beam"><path d="M150,40 H1290" /><circle cx="150" cy="40" r="9" /><circle cx="1290" cy="40" r="9" /></g>
-          <path d="M720,40 L694,92 H746 Z" className="gp-pivot" /><circle cx="720" cy="40" r="7" className="gp-pin" />
-        </svg>
-        <section className="gp-side gp-l">
-          <header><b>{claims.length}</b><span>product claims</span><Ev k="Vendor claim" /></header>
-          <ul>{claims.map((c, i) => <li key={c.h} className="sl-in" style={D(100 + i * 100)}><p>{c.h}</p><Src ids={c.s} /></li>)}</ul>
-        </section>
-        <section className="gp-side gp-r">
-          <header><b>{open.length}</b><span>questions a buyer cannot yet check</span></header>
-          <ul>{open.map((o, i) => <li key={o.h} className="sl-in" style={D(200 + i * 100)}><p><b>{o.h}</b>{o.t}</p><Ev k={o.ev}>{o.ev === 'Verified' ? 'Conflict verified' : o.ev === 'Unknown' ? 'Not found' : o.ev}</Ev>{o.s.length > 0 && <Src ids={o.s} />}</li>)}</ul>
-        </section>
-      </div>
-    </Frame>
-  );
+/* ------------------------------------------------------------------ 06. Battery operational status */
+const BATTERY_CASES = [
+ {name:'Panasonic Energy',place:'De Soto, Kansas',state:'Production documented',status:'Grand opening in July 2025; mass production reported.',ids:['S143']},
+ {name:'Toyota Battery',place:'Liberty, North Carolina',state:'Production documented',status:'Shipping began June 2025; official launch in November 2025.',ids:['M21','S144']},
+ {name:'HL-GA Battery',place:'Bryan County, Georgia',state:'Production not confirmed',status:'Opening delayed; 2026 press coverage does not verify start of production.',ids:['S147','M22']},
+ {name:'LG Energy Solution',place:'Queen Creek, Arizona',state:'Production not confirmed',status:'Company target: start Arizona 46-series production by end-2026. Actual start unconfirmed.',ids:['M41','M24','S148']},
+] as const;
+function BatteryStatus({ step, print }: SlideProps) {
+ const n = print ? 1 : step;
+ return (
+   <Frame id="batterystatus" print={print} src={['S143','M21','S144','S147','M22','M41','M24','S148','M40']}
+     foot="Ohio update: the L-H Battery joint venture in Jeffersonville confirmed mass production of stationary-storage cells in July 2026.">
+     <div className="four-cases">
+       {BATTERY_CASES.map((x,i)=><article className={'four-case '+(i>1&&n===0?'four-muted':'')} key={x.name}>
+         <span className="four-kicker">{i<2?'DOCUMENTED PRODUCTION':'STATUS NEEDS VERIFICATION'}</span>
+         <h3>{x.name}</h3><div className="four-place">{x.place}</div>
+         <div className="four-status">{x.state}</div>
+         <p>{x.status}</p><div className="four-case-src"><Src ids={[...x.ids]}/></div>
+       </article>)}
+     </div>
+   </Frame>
+ );
 }
 
-/* ------------------------------------------------------------------ 10. Where to start, by job */
-function Where({ step, setStep, print }: SlideProps) {
-  const s = print ? 1 : step;
-  const pharma = s >= 1 ? PHARMA_TOP.map(p => p.code) : [];
-  const pilot = PILOT.slice(0, 4);
-  const ga = layerValue('pharma', 'GA');
-  return (
-    <Frame id="where" print={print} src={['S130', 'S143', 'M21', 'M02', 'M03']} foot="The choice and order of states is the research team's judgment, built on verified plant counts.">
-      <div className="wh-grid">
-        <div className="wh-col">
-          <section className="wh-job a" onClick={e => { e.stopPropagation(); setStep(0); }}>
-            <span className="wh-key"><i className="ring" />Battery DMC pilot<Ev k="Inferred" /></span>
-            <ol>{pilot.map(p => <li key={p.code}><b>{stateByCode[p.code].name}</b>{p.why}</li>)}</ol>
-          </section>
-          <section className={`wh-job b ${s === 0 ? 'wait' : ''}`} onClick={e => { e.stopPropagation(); setStep(1); }}>
-            <span className="wh-key"><i className="fill" />Pharma outreach<Ev k="Inferred" /></span>
-            <ol>
-              {PHARMA_TOP.slice(0, 3).map(p => <li key={p.code}><b>{stateByCode[p.code].name}</b>{fmt(p.n)} plants</li>)}
-              <li><b>{PHARMA_TOP.slice(3).map(p => stateByCode[p.code].name).join(', ')}</b>{PHARMA_TOP.slice(3).map(p => fmt(p.n)).join(' and ')} plants</li>
-              <li><b>Georgia</b>{ga} plants, in the home state</li>
-            </ol>
-          </section>
-        </div>
-        <div className="wh-map">
-          <DeckMap id="wh" plain value={c => (pharma.includes(c) ? 3 : 0)} max={3} rings={pilot.map(p => p.code)}
-            labels={{ GA: { text: s >= 1 ? `Georgia: home, ${ga} pharma plants` : 'Georgia: home state', dx: s >= 1 ? 60 : 132, dy: s >= 1 ? 78 : 44 } }} />
-        </div>
-      </div>
-    </Frame>
-  );
+/* ------------------------------------------------------------------ 07. Named semiconductor fab project groups */
+const FABS = [
+ {id:'tsmc',brand:'TSMC',where:'Arizona',amount:tsmcInvestment.text,meaning:'Announced investment in Arizona',state:'First Arizona fab in production; other phases planned.',ids:[...tsmcInvestment.sources,'M14']},
+ {id:'ti',brand:'Texas Instruments',where:'Texas and Utah',amount:'>$60B',meaning:'Announced seven-fab U.S. plan',state:'Sherman SM1 reported initial production; later fabs are future phases.',ids:['M10','M14','M17']},
+ {id:'micron',brand:'Micron',where:'Idaho and New York',amount:'>$250B',meaning:'Planned across U.S. sites through 2035',state:'Idaho under development; New York schedule moved to 2030.',ids:['M42','M12','M14','M15']},
+ {id:'samsung',brand:'Samsung',where:'Taylor, Texas',amount:'>$37B',meaning:'Announced U.S. investment',state:'Timeline changed; current operating status not confirmed.',ids:['M13','M14']},
+] as const;
+function FabProjects({ step, print }: SlideProps) {
+ const n = print ? 1 : step;
+ return (
+   <Frame id="fabs" print={print} src={['M10',...tsmcInvestment.sources,'M12','M13','M14','M15','M42']}
+     foot="Different announcement dates, project scopes and stages. Investment plans are not completed expenditures.">
+     <div className="four-fabs">{FABS.map((x,i)=><article key={x.id} className={'four-fab '+(i>1&&n===0?'four-muted':'')}>
+        <div className="four-fab-head"><b>{x.brand}</b><span>{x.where}</span></div>
+        <div className="four-fab-val">{x.amount}</div><p className="four-fab-sub">{x.meaning}</p>
+        <div className="four-fab-status">{x.state}</div><Src ids={[...x.ids]}/>
+      </article>)}</div>
+   </Frame>
+ );
 }
 
-/* ------------------------------------------------------------------ 11. 30 / 60 / 90 day plan */
-const phases: any[] = analysis.roadmap.phases;
-function Roadmap({ step, setStep, print }: SlideProps) {
-  const s = print ? phases.length - 1 : step;
-  return (
-    <Frame id="roadmap" print={print} src={['S01', 'S02', 'S22', 'S52', 'S39']} foot={analysis.roadmap.status_note}>
-      <div className="rm">
-        <div className="rm-line" aria-hidden><i style={{ width: `${((s + 1) / phases.length) * 100}%` }} /></div>
-        <div className="rm-grid">
-          {phases.map((p, i) => (
-            <section key={p.id} data-phase={p.id} className={`rm-col ${i <= s ? 'on' : 'off'} ${i === s ? 'cur' : ''}`} onClick={e => { if (i > s) { e.stopPropagation(); setStep(i); } }}>
-              <div className="rm-days"><b>{p.days.replace('Days ', '')}</b><span>days</span></div>
-              <h3>{p.name}</h3>
-              <div className="rm-more">
-                <ul>{p.items.slice(0, 2).map((it: any) => <li key={it.deliverable}>{it.deliverable}<em>{it.owner_role}</em></li>)}</ul>
-                <div className="rm-gate"><span className="rm-dia" aria-hidden /><b>{p.gate.name.replace(/ \(.*\)$/, '')} · day {p.days.split('-')[1]}</b><p><i>Go if</i> {p.gate.go}</p></div>
-              </div>
-            </section>
-          ))}
-        </div>
-        {!print && s > 0 && <button className="fn-reset" onClick={() => setStep(0)}>Start again (R)</button>}
-      </div>
-    </Frame>
-  );
+/* ------------------------------------------------------------------ 08. Process gases / monitoring task distinction */
+const GASES = ['SF₆','NF₃','C₄F₆','CF₄'];
+function FabGases({ step, print }: SlideProps) {
+ const n = print ? 1 : step;
+ return (
+  <Frame id="fabgases" print={print} src={['M18','M19','S03','S04']}
+    foot="Gas list and application are ThermGAS vendor claims. No customer purchase or measured performance is inferred for the named fab projects.">
+    <div className="four-gases">
+     <section className="four-gas-main">
+       <span className="four-kicker">Semiconductor process gas monitoring</span>
+       <h3>Different gases, different monitoring needs.</h3>
+       <div className="four-gas-grid">{GASES.map(x=><div className="four-gas-tile" key={x}>{x}</div>)}</div>
+       <div className="four-gas-caption">Examples listed by ThermGAS for semiconductor production, including etching and chamber cleaning.</div>
+       <div className="four-footmeta"><Ev k="Vendor claim" /><Src ids={['M18']} /></div>
+     </section>
+     <section className={'four-gas-secondary '+(n===0?'four-muted':'')}>
+       <span className="four-kicker">Cooling and mechanical rooms</span>
+       <h3>Refrigerant monitoring is a separate job.</h3>
+       <p>Process-gas detection and building refrigeration are not the same product application.</p>
+       <div className="four-gas-caution">A product application page does not establish an installation at TSMC, TI, Micron or Samsung.</div>
+       <Src ids={['S03','M18']} />
+     </section>
+    </div>
+  </Frame>
+ );
 }
 
-/* ------------------------------------------------------------------ 12. Management decision */
+/* ------------------------------------------------------------------ 11. Verified offices and service channel evidence */
+function CompetitorPresence({ step, print }: SlideProps) {
+ const n = print ? 1 : step;
+ const localCount = (code:string) => new Set(presence(code,false).map(x=>x.company)).size;
+ const covered=states.filter(x=>localCount(x.code)>0);
+ const ranked=covered.map(x=>({code:x.code,name:x.name,v:localCount(x.code)})).sort((a,b)=>b.v-a.v).slice(0,5);
+ return (
+   <Frame id="presence" print={print} src={['S23','S51','S53','S54','S39']}
+     foot="Publicly documented HQ, offices, distributors and service locations only; blank does not mean no national sales or competition.">
+     <div className="mp-grid">
+       <div className="mp-map"><DeckMap id="competitorpres" value={localCount} max={Math.max(1,...covered.map(x=>localCount(x.code)))} focus={n>=1?['TX','CA']:[]} /></div>
+       <aside className="mp-side">
+          <div className="fm-kicker">Publicly verified competitor channels</div>
+          <div className="mp-total"><b>{covered.length}</b><span>states with at least one recorded office, service site or distributor</span></div>
+          <div className="mp-top">{ranked.map((x,i)=><div className="mp-row" key={x.code}><i>{two(i+1)}</i><span>{x.name}</span><b>{x.v}</b></div>)}</div>
+          <p className="mp-note"><b>Examples:</b> ION Science's U.S. office in Texas; RKI Instruments in California.</p>
+          <div className="four-presence-note">No public local record ≠ no competitor sales in that state.</div>
+       </aside>
+     </div>
+   </Frame>
+ );
+}
+
 export function qrMatrix(text: string): boolean[][] {
   const q = qrcode(0, 'M'); q.addData(text); q.make();
   const n = q.getModuleCount();
@@ -561,28 +480,27 @@ function Qr({ text }: { text: string }) {
   );
 }
 function Decision({ open, act, print }: SlideProps) {
-  const d = analysis.roadmap.decision;
   return (
-    <Frame id="decision" bare print={print} src={['S01', 'S02']} foot={`${DISCLAIMER}. Recommendations are proposals, not approved company strategy.`}>
-      <div className="dc-grid">
-        <div className="dc-left">
-          <p className="dc-kick sl-in" style={D(60)}>The decision we ask management to consider</p>
-          <h1 className="dc-title sl-in" style={D(140)}>Approve a 30-day evidence sprint, before any pilot or sales spend.</h1>
-          <dl className="dc-pro sl-in" style={D(280)}>
-            <div><dt>What it buys</dt><dd>{d.upside}</dd></div>
-            <div><dt>What it needs</dt><dd>{d.downside}</dd></div>
-          </dl>
-          {!print && (
-            <div className="dc-btns sl-in" style={D(400)}>
-              <button onClick={() => act?.('appendix')}>Questions (Q)</button>
-              <button onClick={() => open('#/home')}>Open the research dashboard ↗</button>
-            </div>
-          )}
+    <Frame id="decision" bare print={print} src={['M31','S130','M14','S22','S52']}
+      foot={DISCLAIMER+'. These findings do not imply verified customer demand or company strategy.'}>
+      <div className="four-finale">
+        <div className="four-finale-left">
+          <span className="four-kicker">Four evidence-based findings</span>
+          <h1>Different sectors. Different stages. Different monitoring tasks.</h1>
+          <ol>
+            <li><b>Data centers</b><span>Activity clusters in TX, GA and VA.</span></li>
+            <li><b>Battery plants</b><span>Production, delays and plans coexist.</span></li>
+            <li><b>Semiconductors</b><span>Four major project groups have different timelines.</span></li>
+            <li><b>Competition</b><span>Product overlap depends on the gas and task.</span></li>
+          </ol>
+          {!print && <div className="four-finale-actions">
+            <button onClick={()=>act?.('appendix')}>Questions (Q)</button>
+            <button onClick={()=>open('#/home')}>Explore evidence ↗</button>
+          </div>}
         </div>
-        <div className="dc-qr sl-in" style={D(240)}>
-          <a href={LIVE_URL} target="_blank" rel="noreferrer" aria-label="Open the live dashboard"><Qr text={LIVE_URL} /></a>
-          <p>Scan for the live dashboard</p>
-          <em>{sources.length} dated sources · {competitors.length - 1} competitors · {products.length} products</em>
+        <div className="four-finale-right">
+          <a href={LIVE_URL} target="_blank" rel="noreferrer" aria-label="Open live research dashboard"><Qr text={LIVE_URL}/></a>
+          <b>Full evidence online</b><span>{sources.length} source entries · {competitors.length-1} competitors · {products.length} products</span>
         </div>
       </div>
     </Frame>
@@ -591,14 +509,14 @@ function Decision({ open, act, print }: SlideProps) {
 
 /* ------------------------------------------------------------------ Appendix (Q&A) */
 const LINKS: { l: string; d: string; h: string }[] = [
-  { l: 'Compare products', d: 'ThermGAS next to each rival, attribute by attribute', h: '#/competitive?v=compare' },
-  { l: 'Where rivals are', d: 'Offices and dealers by state', h: '#/competitive?v=map' },
-  { l: 'All company profiles', d: `${competitors.length - 1} competitors with sources`, h: '#/competitive?v=list' },
-  { l: 'Pharma plants', d: 'Industry codes and counts by state', h: '#/market?v=pharma' },
-  { l: 'California county map', d: 'Where the pharma plants are', h: '#/market?v=state&s=CA&layer=pharma' },
-  { l: 'Data centers, six states', d: 'Projects, value and tax position', h: '#/market?v=dc' },
-  { l: 'All recommendations', d: 'Strengths, weaknesses and six actions', h: '#/competitive?v=strategy' },
-  { l: 'Sources and method', d: `${sources.length} sources, exports, data gaps`, h: '#/sources' },
+  { l: 'Data center map', d: 'Nationwide projects and county details', h: '#/market?v=map&layer=dc' },
+  { l: 'Data center state comparison', d: 'Six states with public project information', h: '#/market?v=dc' },
+  { l: 'Battery plant map', d: 'Locations and source-linked project records', h: '#/market?v=map&layer=battery' },
+  { l: 'Fabs & batteries', d: 'Named projects and reported status', h: '#/market?v=growth' },
+  { l: 'Battery competition matrix', d: 'Task overlap and U.S. marketing presence', h: '#/competitive?v=who' },
+  { l: 'Compare rival products', d: 'Product specifications and evidence', h: '#/competitive?v=compare' },
+  { l: 'Competitor U.S. locations', d: 'Documented offices, distributors and service', h: '#/competitive?v=map' },
+  { l: 'Sources and method', d: String(sources.length)+' sources, exports and research limitations', h: '#/sources' },
 ];
 function Appendix({ open, print }: SlideProps) {
   return (
@@ -618,8 +536,14 @@ function Appendix({ open, print }: SlideProps) {
 }
 
 export const BODY: Record<string, (p: SlideProps) => JSX.Element> = {
-  cover: Cover, takeaway: Takeaway, landscape: Landscape, rivals: Rivals, jobs: Jobs, map: UsMap,
-  pharma: Pharma, privals: PharmaRivals, gaps: Gaps, where: Where, roadmap: Roadmap, decision: Decision, appendix: Appendix,
+  cover: Cover, takeaway: Takeaway,
+  aidrivers: ({print}) => <Frame id="aidrivers" print={print} src={SLIDES.find(s=>s.id==='aidrivers')?.sources} foot="September spending is a private construction annual rate. Rack comparison: NVIDIA GB200 NVL72 and Uptime’s 2024 survey. Project examples and the DOE count have different coverage."><Drivers/></Frame>,
+  plantdetection: ({print}) => <Frame id="plantdetection" print={print} src={SLIDES.find(s=>s.id==='plantdetection')?.sources} foot="ASHRAE 15 applies to qualifying machinery rooms. A2L mitigation depends on equipment and charge. Detector counts are Riken Keiki’s industry observation."><Detection/></Frame>,
+  opportunity: ({print}) => <Frame id="opportunity" print={print} src={SLIDES.find(s=>s.id==='opportunity')?.sources} foot={<span>{market.ai_growth.ranks.text} <Src ids={market.ai_growth.ranks.sources} label="M46 · M48"/></span>}><Opportunity/></Frame>,
+  dcmap: DataCenterMap, dcstates: DataCenterStates, batterymap: BatteryMap,
+  batterystatus: BatteryStatus, fabs: FabProjects, fabgases: FabGases,
+  landscape: Landscape, rivals: Rivals, presence: CompetitorPresence,
+  decision: Decision, appendix: Appendix,
 };
 /** Slide ids in order, with the Q&A appendix last. `STEPS[i]` is the number of extra clicks on slide i. */
 export const IDS = [...SLIDES.map(s => s.id), deck.appendix.id];

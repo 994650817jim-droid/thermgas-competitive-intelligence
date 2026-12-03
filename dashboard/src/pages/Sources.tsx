@@ -4,7 +4,7 @@ import { Card, Badge, Src, PageHead, Legend } from '../ui';
 
 type Tab = 'register' | 'state' | 'products' | 'facilities' | 'method';
 const EXPORTS = [
-  ['ThermGAS_Market_Intelligence_Data.xlsx', 'Excel workbook (15 sheets)'],
+  ['ThermGAS_Market_Intelligence_Data.xlsx', 'Excel workbook (6 briefing tabs + research appendix)'],
   ['source_register.csv', 'Source register'], ['competitors.csv', 'Competitor research dataset'], ['competitor_comparison_matrix.csv', 'Comparison matrix'],
   ['state_evidence.csv', 'State evidence'], ['states_51.csv', 'State-level dataset (51)'], ['facilities.csv', 'Facilities'], ['thermgas_ci_dataset.json', 'Full dataset (JSON)'],
 ];
