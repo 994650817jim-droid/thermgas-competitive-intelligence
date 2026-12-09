@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import deck from '../present/notes.json';
-import { BODY, IDS, MAIN, SLIDES, STEPS, ThemeCtx, type Theme } from '../present/slides';
+import { appendixLabel, BODY, IDS, MAIN, SLIDES, STEPS, ThemeCtx, type Theme } from '../present/slides';
 import { advance, BAR_H, clearReturn, clock, fitScale, keyToAction, pace, parsePresent, presentHash, saveReturn, STAGE_H, STAGE_W, type Action, type Mode, type Pos } from '../present/nav';
 import '../present/present.css';
 
 const MAIN_STEPS = STEPS.slice(0, MAIN);
-const APPENDIX = MAIN;
+const QUESTIONS = MAIN;
 const speaker = (i: number) => (i < MAIN ? deck.speakers.find(s => s.n === SLIDES[i].speaker)! : null);
 const secs = (i: number, m: Mode) => (m === 'express' ? SLIDES[i].seconds_express : SLIDES[i].seconds);
 const plannedBy = (i: number, m: Mode) => SLIDES.slice(0, Math.min(i, MAIN - 1) + 1).reduce((a, _s, k) => a + secs(k, m), 0);
@@ -84,6 +84,7 @@ export default function Present({ params }: { params: URLSearchParams }) {
   const [t0, setT0] = useState<number | null>(null);
   const [held, setHeld] = useState(0);
   const [, tick] = useState(0);
+  const beforeQuestions = useRef<Pos>({ i: MAIN - 1, step: 0 });
   const chan = useRef<BroadcastChannel | null>(null);
   const view = parsePresent(params, STEPS).view;
 
@@ -102,8 +103,12 @@ export default function Present({ params }: { params: URLSearchParams }) {
     if (a === 'exit') { if (document.fullscreenElement) document.exitFullscreen?.(); window.location.hash = '#/home'; return; }
     setOverview(false);
     setPos(p => {
-      if (a === 'appendix') return p.i === APPENDIX ? { i: MAIN - 1, step: MAIN_STEPS[MAIN - 1] } : { i: APPENDIX, step: 0 };
-      if (p.i === APPENDIX) return a === 'prev' || a === 'prevSlide' ? { i: MAIN - 1, step: MAIN_STEPS[MAIN - 1] } : a === 'first' ? { i: 0, step: 0 } : p;
+      if (a === 'appendix') {
+        if (p.i === QUESTIONS) return beforeQuestions.current;
+        beforeQuestions.current = p;
+        return { i: QUESTIONS, step: 0 };
+      }
+      if (p.i === QUESTIONS) return a === 'prev' || a === 'prevSlide' ? beforeQuestions.current : a === 'first' ? { i: 0, step: 0 } : p;
       return advance(p, MAIN_STEPS, a);
     });
   }, [setPos]);
@@ -147,7 +152,7 @@ export default function Present({ params }: { params: URLSearchParams }) {
   const elapsed = held + (t0 === null ? 0 : (Date.now() - t0) / 1000);
   const toggleClock = () => { if (t0 === null) setT0(Date.now()); else { setHeld(elapsed); setT0(null); } };
   const resetClock = () => { setT0(null); setHeld(0); };
-  const open = (hash: string) => { saveReturn(sessionStorage, pos); window.location.hash = hash; };
+  const open = (hash: string) => { saveReturn(sessionStorage, pos.i === QUESTIONS ? beforeQuestions.current : pos); window.location.hash = hash; };
   const setStep = (n: number) => setPos(p => ({ i: p.i, step: Math.max(0, Math.min(STEPS[p.i], n)) }));
   const sp = speaker(pos.i);
   const meta = pos.i < MAIN ? SLIDES[pos.i] : null;
@@ -157,9 +162,9 @@ export default function Present({ params }: { params: URLSearchParams }) {
   const bar = (
     <div className="pz-bar" style={{ height: BAR_H }}>
       <button onClick={() => act('prev')} disabled={pos.i === 0 && pos.step === 0} aria-label="Previous">←</button>
-      <button onClick={() => act('next')} disabled={atEnd || pos.i === APPENDIX} aria-label="Next">→</button>
+      <button onClick={() => act('next')} disabled={atEnd || pos.i === QUESTIONS} aria-label="Next">→</button>
       <span className="pz-count" aria-live="polite">{pos.i < MAIN ? `${pos.i + 1} / ${MAIN}` : 'Q&A'}</span>
-      <span className={`pz-who pz-who-${sp?.n ?? 0}`}>{sp ? `${sp.label} · ${sp.section}` : 'Questions'}</span>
+      <span className={`pz-who pz-who-${sp?.n ?? 0}`}>{sp ? `${sp.label} · ${sp.section}` : appendixLabel(IDS[pos.i])}</span>
       <div className="pz-prog" role="progressbar" aria-valuemin={1} aria-valuemax={MAIN} aria-valuenow={Math.min(pos.i + 1, MAIN)}>
         {SLIDES.map((s, i) => <i key={s.id} className={`sp${s.speaker} ${i < pos.i ? 'done' : i === pos.i ? 'cur' : ''}`} />)}
       </div>
@@ -207,18 +212,18 @@ export default function Present({ params }: { params: URLSearchParams }) {
               <button onClick={toggleClock}>{t0 === null ? 'Start' : 'Pause'}</button><button onClick={resetClock}>Reset</button>
             </div>
             <div className="pz-pv-meta">
-              <span className={`pz-pv-who pz-who-${sp?.n ?? 0}`}>{sp ? `${sp.label} · ${sp.section}` : 'Questions'}</span>
+              <span className={`pz-pv-who pz-who-${sp?.n ?? 0}`}>{sp ? `${sp.label} · ${sp.section}` : appendixLabel(IDS[pos.i])}</span>
               <span className="pz-pv-mode" role="group" aria-label="Script">
                 {(['exec', 'express'] as Mode[]).map(m => <button key={m} className={mode === m ? 'on' : ''} onClick={() => setMode(m)}>{deck.modes[m].label}</button>)}
               </span>
-              {meta && <em>{secs(pos.i, mode)} s{meta.steps > 0 ? ` · click ${pos.step} of ${meta.steps}` : ''}</em>}
+              {meta && meta.speaker > 0 && <em>{secs(pos.i, mode)} s{meta.steps > 0 ? ` · click ${pos.step} of ${meta.steps}` : ''}</em>}
             </div>
             <p className="pz-pv-say">{say}</p>
             {meta?.cue && <p className="pz-pv-cue"><b>Clicks</b>{meta.cue}</p>}
             {meta?.key && <p className="pz-pv-cue"><b>Key facts</b>{meta.key}</p>}
             {meta && 'handoff' in meta && meta.handoff && <p className="pz-pv-cue pz-pv-hand"><b>Hand over</b>“{meta.handoff}”</p>}
             {nextI !== null && (
-              <div className="pz-pv-next"><b>Next · {speaker(nextI)!.label}</b><span>{SLIDES[nextI].title}</span>
+              <div className="pz-pv-next"><b>Next · {speaker(nextI)?.label ?? appendixLabel(IDS[nextI])}</b><span>{SLIDES[nextI].title}</span>
                 <div className="pz-pv-mini"><Stage i={nextI} step={0} scale={0.2} /></div>
               </div>
             )}
@@ -235,7 +240,7 @@ export default function Present({ params }: { params: URLSearchParams }) {
   return (
     <div className="pz" role="region" aria-label="Presentation">
       <div className="pz-main" key={pos.i}><Stage i={pos.i} step={pos.step} scale={scale} setStep={setStep} open={open} act={act} print={clean} onAdvance={() => act('next')} /></div>
-      {notes && <div className="pz-notes" role="note"><b>{sp?.label ?? 'Q&A'} · {M.label}</b>{say}</div>}
+      {notes && <div className="pz-notes" role="note"><b>{sp?.label ?? appendixLabel(IDS[pos.i])} · {M.label}</b>{say}</div>}
       {!clean && bar}{over}
     </div>
   );

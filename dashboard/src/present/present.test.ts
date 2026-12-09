@@ -150,27 +150,27 @@ describe('four-sector data', () => {
   });
 });
 
-describe('15-slide four-sector deck', () => {
+describe('16-page presentation', () => {
   const slides=deck.slides;
-  const names=['cover','takeaway','aidrivers','dcmap','dcstates','batterymap','batterystatus','fabs','plantdetection','opportunity','fabgases','landscape','rivals','presence','decision'];
-  it('has exactly the desired fifteen slides and three speaker assignments', () => {
+  const names=['cover','sources','aidrivers','plantdetection','opportunity','dcmap','dcstates','takeaway','fabgases','landscape','rivals','presence','decision','closing','technical1','technical2'];
+  it('has exactly the approved sixteen pages and three speaker assignments', () => {
     expect(slides.map(s=>s.id)).toEqual(names);
-    expect(slides.map(s=>s.speaker)).toEqual([1,1,2,2,2,2,2,2,2,2,3,3,3,3,3]);
-    expect(new Set(slides.map(s=>s.id)).size).toBe(15);
+    expect(slides.map(s=>s.speaker)).toEqual([1,1,1,1,1,1,1,2,3,3,3,3,3,3,0,0]);
+    expect(new Set(slides.map(s=>s.id)).size).toBe(16);
   });
-  it('allocates 1:30 / 4:00 / 4:30 in the 10-minute script', () => {
+  it('keeps both talk durations and leaves technical appendices untimed', () => {
     expect(slides.reduce((n,s)=>n+s.seconds,0)).toBe(deck.modes.exec.target_seconds);
     expect(deck.modes.exec.target_seconds).toBe(600);
     expect(slides.reduce((n,s)=>n+s.seconds_express,0)).toBe(deck.modes.express.target_seconds);
     expect(deck.modes.express.target_seconds).toBe(420);
-    expect([1,2,3].map(sp=>slides.filter(s=>s.speaker===sp).reduce((n,s)=>n+s.seconds,0))).toEqual([90,240,270]);
+    expect(slides.slice(-2).map(s=>[s.seconds,s.seconds_express])).toEqual([[0,0],[0,0]]);
   });
   it('keeps the opening longer than the executive summary', () => {
     expect(slides[0].seconds).toBeGreaterThan(slides[1].seconds);
     expect(slides[1].seconds).toBe(30);
   });
   it('has practical notes and handoffs at the right pages', () => {
-    slides.forEach(s=>{
+    slides.filter(s=>s.speaker > 0).forEach(s=>{
       expect(s.say.length).toBeGreaterThan(60);
       expect(s.express.length).toBeGreaterThan(35);
       expect(s.cue.length).toBeGreaterThan(15);
@@ -178,16 +178,16 @@ describe('15-slide four-sector deck', () => {
       expect(words(s.say)/s.seconds).toBeLessThan(2.7);
       expect(words(s.express)/s.seconds_express).toBeLessThan(2.7);
     });
-    for(const i of [1,9]){
+    for(const i of [6,7]){
       const h=(slides[i] as any).handoff as string;
       expect(h).toBeTruthy();
       expect(slides[i].say).toContain(h);
       expect(slides[i].express).toContain(h);
     }
   });
-  it('has no pharma specialization, recommendation or approval request in the main deck', () => {
+  it('keeps the discussion focused on the selected markets', () => {
     const t=JSON.stringify(slides);
-    expect(t).not.toMatch(/pharmaceutical|pharma|90-day|approve|outreach|recommendation/i);
+    expect(t).not.toMatch(/pharmaceutical|pharma|90-day|approve|outreach/i);
     expect(t).toMatch(/data center/i);
     expect(t).toMatch(/battery/i);
     expect(t).toMatch(/semiconductor/i);
@@ -218,10 +218,10 @@ describe('15-slide four-sector deck', () => {
     expect(growth.plants.map((p: {points: unknown[]}) => p.points.length)).toEqual([4, 4, 4]);
     for (const id of ['aidrivers', 'plantdetection', 'opportunity']) {
       const slide = slides.find(s => s.id === id)!;
-      expect(slide.speaker).toBe(2);
+      expect(slide.speaker).toBe(1);
       slide.sources.forEach(source => expect(sourceById[source], source).toBeDefined());
     }
-    expect(slides.filter(s => 'handoff' in s).map(s => s.id)).toEqual(['takeaway', 'opportunity']);
+    expect(slides.filter(s => 'handoff' in s).map(s => s.id)).toEqual(['dcstates', 'takeaway']);
   });
   it('keeps source entries and URLs valid', () => {
     expect(sources.length).toBe(new Set(sources.map(s=>s.id)).size);

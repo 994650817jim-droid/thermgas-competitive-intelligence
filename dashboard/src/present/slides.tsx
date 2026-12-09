@@ -1,9 +1,9 @@
-import { Drivers, Detection, Opportunity, georgiaAudit, tsmcInvestment } from './GrowthMarkets';
+import { Drivers, Detection, Opportunity, OpportunitySummary, recommendations, georgiaAudit } from './GrowthMarkets';
 import './growth.css';
 import { createContext, useContext, useMemo, useState, type ReactNode } from 'react';
 import qrcode from 'qrcode-generator';
 import usmap from '../data/usmap.json';
-import { analysis, competitors, market, products, productById, shortName, sourceById, sources, states, presence, bucketOf } from '../data';
+import { analysis, competitors, market, products, productById, shortName, sourceById, sources, states, presence } from '../data';
 import { threatLevel, type Level } from '../model';
 import { Src } from '../ui';
 import { RIVALS } from '../rivals';
@@ -21,6 +21,11 @@ export const SLIDES = deck.slides;
 export const MAIN = SLIDES.length;
 const speakerOf = (n: number) => deck.speakers.find(s => s.n === n)!;
 const titleOf = (id: string) => SLIDES.find(s => s.id === id)?.title ?? deck.appendix.title;
+export function appendixLabel(id: string) {
+  if (id === 'technical1') return 'APPENDIX 1';
+  if (id === 'technical2') return 'APPENDIX 2';
+  return 'Questions';
+}
 const two = (n: number) => String(n).padStart(2, '0');
 /** Billions of dollars: $100B, $162.2B. Rounded to one decimal first so 100.00000001 prints as $100B. */
 export const money = (b: number) => { const r = Math.round(b * 10) / 10; return `$${Number.isInteger(r) ? r : r.toFixed(1)}B`; };
@@ -31,7 +36,7 @@ const D = (ms: number) => ({ ['--d' as any]: `${ms}ms` });
 export type Tone = 'navy' | 'night' | 'paper' | 'white';
 /** The three directions explored before the mix was chosen (see #/present?lab=1). */
 export type Theme = 'A' | 'B' | 'C';
-const TONE: Record<string, Tone> = { cover: 'navy', decision: 'navy', dcmap: 'night', batterymap: 'night', aidrivers: 'night', plantdetection: 'night', opportunity: 'night' };
+const TONE: Record<string, Tone> = { cover: 'navy', closing: 'navy', technical1: 'night', technical2: 'night', decision: 'navy', dcmap: 'night', batterymap: 'night', aidrivers: 'night', plantdetection: 'night', opportunity: 'night' };
 const THEME_TONE: Record<Theme, (id: string) => Tone> = {
   A: id => (id === 'cover' ? 'navy' : 'paper'),
   B: () => 'night',
@@ -55,10 +60,10 @@ function Frame({ id, children, src, foot, bare, print }: { id: string; children:
   const tone = theme ? THEME_TONE[theme](id) : TONE[id] ?? 'paper';
   const list = (src ?? []).filter(x => sourceById[x]);
   return (
-    <div className={`sl tone-${tone} sl-${id}`} data-theme={theme ?? 'mix'}>
+    <div className={`sl tone-${tone} sl-${id} ${id === 'technical1' ? 'sl-plantdetection' : id === 'technical2' ? 'sl-opportunity' : ''}`} data-theme={theme ?? 'mix'}>
       <div className="sl-rail">
         <span className="sl-brand">Therm<b>GAS</b><em>U.S. Market Intelligence</em></span>
-        <span className="sl-sec">{sp ? <><b>{sp.label}</b>{sp.section}</> : <b>Questions</b>}</span>
+        <span className="sl-sec">{sp ? <><b>{sp.label}</b>{sp.section}</> : <b>{appendixLabel(id)}</b>}</span>
         <span className="sl-no">{i >= 0 ? <><b>{two(i + 1)}</b> / {MAIN}</> : 'Q&A'}</span>
       </div>
       {!bare && <h2 className="sl-title">{titleOf(id)}</h2>}
@@ -144,7 +149,7 @@ function Cover({ print }: SlideProps) {
           <dl className="cv-meta sl-in" style={D(380)}>
             <div><dt>Sources last checked</dt><dd>{CHECKED}</dd></div>
             <div><dt>Built from</dt><dd>{sources.length} dated public sources</dd></div>
-            <div><dt>Status</dt><dd>Not an official ThermGAS publication</dd></div>
+
           </dl>
         </div>
         <Schematic />
@@ -154,20 +159,38 @@ function Cover({ print }: SlideProps) {
 }
 
 /* ------------------------------------------------------------------ 02. Main findings */
-const direct = competitors.filter(c => bucketOf(c.category) === 'direct');
+const sourceGroups = [
+  { name: 'Project trackers and market reports', text: `Tracker records for ${layerTotal('dc')} projects at all stages and CBRE market reports.`, ids: ['M31','M46'], icon: 'M3 20h18M5 16l5-6 4 3 6-8' },
+  { name: 'Government data', text: 'EPA GHGRP Subpart I filings, DOE cell-plant records and reported U.S. Census construction spending.', ids: ['M51','S130','M49'], icon: 'M2 8l10-5 10 5H2zm3 3v7m5-7v7m4-7v7m5-7v7M3 21h18' },
+  { name: 'Company announcements', text: 'Press releases and filings from chipmakers, battery makers and cloud companies.', ids: ['M44','M40','M50'], icon: 'M5 3h10l4 4v14H5zM14 3v5h5M8 12h8m-8 4h8' },
+  { name: 'Competitor evidence', text: 'Vendor product pages, U.S. office listings and distributor directories.', ids: ['S22','S23','S51','S52','S39'], icon: 'M4 18h4v-4H4zm12 0h4v-4h-4zM10 7h4V3h-4zm2 0v4m-6 3v-3h12v3' },
+];
+
+function SourcesSlide({ print }: SlideProps) {
+  return <Frame id="sources" print={print} src={sourceGroups.flatMap(group => group.ids)} foot={`${sources.length} public sources, checked through ${CHECKED}. Published plans are not completed projects or confirmed customers.`}>
+    <div className="growth-content"><p className="growth-sub">The dashboard links each figure to its public source and records when it was checked.</p>
+      <div className="source-cards">{sourceGroups.map(group => <article key={group.name}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d={group.icon}/></svg>
+        <h3>{group.name}</h3><p>{group.text}</p><Src ids={group.ids}/>
+      </article>)}</div>
+    </div></Frame>;
+}
+
 function Takeaway({ print }: SlideProps) {
-  const rows: { n: string; h: string; t: string; ev: Evidence }[] = [
-    { n: '58', h: 'data center projects in Texas', t: 'A public tracker includes planned, announced and under-construction sites.', ev: 'Verified' },
-    { n: String(layerTotal('battery')), h: 'battery cell plant projects tracked', t: 'Historical federal list with updates; not all are operating.', ev: 'Verified' },
-    { n: String(direct.length), h: 'close rivals for battery DMC monitoring', t: 'ION Science and Riken Keiki; different monitoring jobs have different rivals.', ev: 'Verified' },
+  const tracked = layerTotal('dc');
+  const threeStates = DC_STATES.reduce((total, state) => total + layerValue('dc', state), 0);
+  const rows = [
+    { n: Math.round(100 * threeStates / tracked) + '%', h: 'of tracked data center projects', t: `${threeStates} of ${tracked} projects are in Texas, Georgia and Virginia.`, ids: ['M31'] },
+    { n: String(layerTotal('battery')), h: 'lithium-ion cell-plant projects across 12 states', t: 'Production is documented at Panasonic (KS), Toyota (NC) and L-H Battery (OH). The HL-GA plant in Georgia experienced an opening delay.', ids: ['S130','S141','S143','M21','S144','M40','S147','M22'] },
+    { n: '0', h: 'named U.S. battery-manufacturing customers found', t: 'We reviewed public sources for these ION Science, Riken Keiki and Honeywell products. A first documented U.S. reference is a pilot objective.', ids: ['S22','S23','S52','S51','S38','S39'] },
   ];
   return (
-    <Frame id="takeaway" print={print} src={['M31', 'S130', 'S22', 'S52']}>
+    <Frame id="takeaway" print={print} src={rows.flatMap(row => row.ids)}>
       <div className="tk-grid">
         <ol className="tk-list">
           {rows.map((r, i) => (
             <li key={r.h} className="sl-in" style={D(80 + i * 140)}>
-              <b>{r.n}</b><div><h3>{r.h}</h3><p>{r.t}</p></div><Ev k={r.ev} />
+              <b>{r.n}</b><div><h3>{r.h}</h3><p>{r.t}</p></div><Src ids={r.ids} />
             </li>
           ))}
         </ol>
@@ -285,7 +308,7 @@ function Rivals({ step, setStep, print }: SlideProps) {
         {row(0, 'What the vendor says', 'Vendor claim', undefined, r => say(r.says))}
         {row(0, 'U.S. sales presence', 'Verified', undefined, r => say(r.here))}
         {row(1, 'Named U.S. battery-plant customer', 'Unknown', 'Not found', r => say(r.customer), 'rv-key')}
-        {row(2, 'What is not confirmed', 'Unknown', undefined, r => ({ ionscience: 'No named U.S. battery-plant installation in reviewed sources.', riken: 'No named U.S. battery-plant installation in reviewed sources.', honeywell: 'A public U.S. energy-storage case is not a battery-manufacturing site.' } as Record<string, string>)[r.id], 'rv-win')}
+
       </div>
     </Frame>
   );
@@ -320,7 +343,7 @@ function DataCenterMap({ step, print }: SlideProps) {
 }
 
 /* ------------------------------------------------------------------ 04. Three-state data center comparison */
-const DC_STATES = ['TX','VA','GA'] as const;
+const DC_STATES = ['TX','GA','VA'] as const;
 function DataCenterStates({ step, print }: SlideProps) {
   const n = print ? 2 : step;
   const arr = DC_STATES.map(code => (market.q3.states as any[]).find(x => x.state === code)!);
@@ -340,78 +363,13 @@ function DataCenterStates({ step, print }: SlideProps) {
             <Src ids={s.sources} />
           </article>)}
         </div>
-        <div className="four-takeaway"><b>Read carefully</b><span>Virginia's announced amount includes a single $100B planned campus. Project totals and construction value answer different questions.</span></div>
+        <div className="four-takeaway state-take"><b>Our take</b><div>
+          <p><strong>Conclusion.</strong> Texas is building the most right now: 26 projects and $52.9B under construction. Georgia is building about as much value as Virginia ($18.9B vs $18.4B), and Virginia’s $162.2B announced total includes a single $100B planned campus.</p>
+          <p><strong>Recommendation.</strong> Start in Georgia, where construction is active and ThermGAS can serve sites from its home base. Build Texas next for volume. Treat Virginia as a long-term pipeline and retrofit market.</p>
+        </div></div>
       </div>
     </Frame>
   );
-}
-
-/* ------------------------------------------------------------------ 05. Battery projects on the U.S. map */
-const BATTERY_FOCUS = ['GA','MI','TN'] as const;
-function BatteryMap({ step, print }: SlideProps) {
-  const n = print ? 2 : step;
-  const highlight = n === 0 ? [] : n === 1 ? ['GA'] : [...BATTERY_FOCUS];
-  const top = topStates('battery',6);
-  return (
-    <Frame id="batterymap" print={print} src={['S130','S143','M21']}
-      foot="Historical DOE FCAB list plus later 2025–26 changes. A mapped plant can be planned, active, paused or cancelled; status must be checked separately.">
-      <div className="mp-grid">
-        <div className="mp-map"><DeckMap id="battery" value={c=>layerValue('battery',c)} max={layerMax('battery')} focus={highlight} /></div>
-        <aside className="mp-side">
-          <div className="fm-kicker">Battery cell plants · recorded projects</div>
-          <div className="mp-total"><b>{layerTotal('battery')}</b><span>tracked cell-plant records across 12 states</span></div>
-          <div className="mp-top">{top.map((x,i)=><div className="mp-row" key={x.code}><i>{two(i+1)}</i><span>{x.name}</span><b>{x.v}</b></div>)}</div>
-          <div className="mp-legend"><span>fewer</span>{[0,1,2,3,4].map(i=><i className={'r'+i} key={i}/>)}<span>more plant records</span></div>
-          <p className="mp-note">22 facility records minus one solvent site and one verified cancellation = 20 tracked cell-plant records.</p>
-        </aside>
-      </div>
-    </Frame>
-  );
-}
-
-/* ------------------------------------------------------------------ 06. Battery operational status */
-const BATTERY_CASES = [
- {name:'Panasonic Energy',place:'De Soto, Kansas',state:'Production documented',status:'Grand opening in July 2025; mass production reported.',ids:['S143']},
- {name:'Toyota Battery',place:'Liberty, North Carolina',state:'Production documented',status:'Shipping began June 2025; official launch in November 2025.',ids:['M21','S144']},
- {name:'HL-GA Battery',place:'Bryan County, Georgia',state:'Production not confirmed',status:'Opening delayed; 2026 press coverage does not verify start of production.',ids:['S147','M22']},
- {name:'LG Energy Solution',place:'Queen Creek, Arizona',state:'Production not confirmed',status:'Company target: start Arizona 46-series production by end-2026. Actual start unconfirmed.',ids:['M41','M24','S148']},
-] as const;
-function BatteryStatus({ step, print }: SlideProps) {
- const n = print ? 1 : step;
- return (
-   <Frame id="batterystatus" print={print} src={['S143','M21','S144','S147','M22','M41','M24','S148','M40']}
-     foot="Ohio update: the L-H Battery joint venture in Jeffersonville confirmed mass production of stationary-storage cells in July 2026.">
-     <div className="four-cases">
-       {BATTERY_CASES.map((x,i)=><article className={'four-case '+(i>1&&n===0?'four-muted':'')} key={x.name}>
-         <span className="four-kicker">{i<2?'DOCUMENTED PRODUCTION':'STATUS NEEDS VERIFICATION'}</span>
-         <h3>{x.name}</h3><div className="four-place">{x.place}</div>
-         <div className="four-status">{x.state}</div>
-         <p>{x.status}</p><div className="four-case-src"><Src ids={[...x.ids]}/></div>
-       </article>)}
-     </div>
-   </Frame>
- );
-}
-
-/* ------------------------------------------------------------------ 07. Named semiconductor fab project groups */
-const FABS = [
- {id:'tsmc',brand:'TSMC',where:'Arizona',amount:tsmcInvestment.text,meaning:'Announced investment in Arizona',state:'First Arizona fab in production; other phases planned.',ids:[...tsmcInvestment.sources,'M14']},
- {id:'ti',brand:'Texas Instruments',where:'Texas and Utah',amount:'>$60B',meaning:'Announced seven-fab U.S. plan',state:'Sherman SM1 reported initial production; later fabs are future phases.',ids:['M10','M14','M17']},
- {id:'micron',brand:'Micron',where:'Idaho and New York',amount:'>$250B',meaning:'Planned across U.S. sites through 2035',state:'Idaho under development; New York schedule moved to 2030.',ids:['M42','M12','M14','M15']},
- {id:'samsung',brand:'Samsung',where:'Taylor, Texas',amount:'>$37B',meaning:'Announced U.S. investment',state:'Timeline changed; current operating status not confirmed.',ids:['M13','M14']},
-] as const;
-function FabProjects({ step, print }: SlideProps) {
- const n = print ? 1 : step;
- return (
-   <Frame id="fabs" print={print} src={['M10',...tsmcInvestment.sources,'M12','M13','M14','M15','M42']}
-     foot="Different announcement dates, project scopes and stages. Investment plans are not completed expenditures.">
-     <div className="four-fabs">{FABS.map((x,i)=><article key={x.id} className={'four-fab '+(i>1&&n===0?'four-muted':'')}>
-        <div className="four-fab-head"><b>{x.brand}</b><span>{x.where}</span></div>
-        <div className="four-fab-val">{x.amount}</div><p className="four-fab-sub">{x.meaning}</p>
-        <div className="four-fab-status">{x.state}</div><Src ids={[...x.ids]}/>
-      </article>)}</div>
-   </Frame>
- );
 }
 
 /* ------------------------------------------------------------------ 08. Process gases / monitoring task distinction */
@@ -518,6 +476,12 @@ const LINKS: { l: string; d: string; h: string }[] = [
   { l: 'Competitor U.S. locations', d: 'Documented offices, distributors and service', h: '#/competitive?v=map' },
   { l: 'Sources and method', d: String(sources.length)+' sources, exports and research limitations', h: '#/sources' },
 ];
+function Closing({ print }: SlideProps) {
+  return <Frame id="closing" print={print} src={SLIDES.find(s => s.id === 'closing')?.sources}>
+    <div className="growth-content closing-content"><ol>{recommendations.map(row => <li key={row.market}><b>{row.market}:</b> {row.closing}</li>)}</ol>
+    <h3>Thank you. Questions?</h3><a href={LIVE_URL} target="_blank" rel="noreferrer">Full dashboard and {sources.length} sources online.</a></div>
+  </Frame>;
+}
 function Appendix({ open, print }: SlideProps) {
   return (
     <Frame id="appendix" print={print}>
@@ -536,12 +500,13 @@ function Appendix({ open, print }: SlideProps) {
 }
 
 export const BODY: Record<string, (p: SlideProps) => JSX.Element> = {
-  cover: Cover, takeaway: Takeaway,
-  aidrivers: ({print}) => <Frame id="aidrivers" print={print} src={SLIDES.find(s=>s.id==='aidrivers')?.sources} foot="September spending is a private construction annual rate. Rack comparison: NVIDIA GB200 NVL72 and Uptime’s 2024 survey. Project examples and the DOE count have different coverage."><Drivers/></Frame>,
-  plantdetection: ({print}) => <Frame id="plantdetection" print={print} src={SLIDES.find(s=>s.id==='plantdetection')?.sources} foot="ASHRAE 15 applies to qualifying machinery rooms. A2L mitigation depends on equipment and charge. Detector counts are Riken Keiki’s industry observation."><Detection/></Frame>,
-  opportunity: ({print}) => <Frame id="opportunity" print={print} src={SLIDES.find(s=>s.id==='opportunity')?.sources} foot={<span>{market.ai_growth.ranks.text} <Src ids={market.ai_growth.ranks.sources} label="M46 · M48"/></span>}><Opportunity/></Frame>,
-  dcmap: DataCenterMap, dcstates: DataCenterStates, batterymap: BatteryMap,
-  batterystatus: BatteryStatus, fabs: FabProjects, fabgases: FabGases,
+  cover: Cover, sources: SourcesSlide, takeaway: Takeaway, closing: Closing,
+  aidrivers: ({print}) => <Frame id="aidrivers" print={print} src={SLIDES.find(s=>s.id==='aidrivers')?.sources} foot="September spending is a private construction annual rate. Rack comparison: NVIDIA GB200 NVL72 and Uptime’s 2024 survey."><Drivers/></Frame>,
+  plantdetection: ({print}) => <Frame id="plantdetection" print={print} src={SLIDES.find(s=>s.id==='plantdetection')?.sources} foot="Technical detail for each location: Appendix 1."><Detection/></Frame>,
+  opportunity: ({print}) => <Frame id="opportunity" print={print} src={SLIDES.find(s=>s.id==='opportunity')?.sources} foot={<span>{market.ai_growth.ranks.text} <Src ids={market.ai_growth.ranks.sources} label="M46 · M48"/><br/>Full analysis, including current weaknesses: Appendix 2.</span>}><OpportunitySummary/></Frame>,
+  technical1: ({print}) => <Frame id="technical1" print={print} src={SLIDES.find(s=>s.id==='plantdetection')?.sources} foot="ASHRAE 15 applies to qualifying machinery rooms. A2L mitigation depends on equipment and charge. Detector counts are Riken Keiki’s industry observation."><Detection detail/></Frame>,
+  technical2: ({print}) => <Frame id="technical2" print={print} src={SLIDES.find(s=>s.id==='opportunity')?.sources} foot={<span>{market.ai_growth.ranks.text} <Src ids={market.ai_growth.ranks.sources} label="M46 · M48"/></span>}><Opportunity/></Frame>,
+  dcmap: DataCenterMap, dcstates: DataCenterStates,  fabgases: FabGases,
   landscape: Landscape, rivals: Rivals, presence: CompetitorPresence,
   decision: Decision, appendix: Appendix,
 };

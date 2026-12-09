@@ -12,10 +12,10 @@ export const georgiaAudit: Claim = research.audit;
 const plants: Plant[] = research.plants;
 const marketNames = ['Data centers', 'Battery plants', 'Semiconductor fabs'];
 const drivers = [
-  { name: 'Data center training and inference', text: 'AI models are trained and served in ever-larger data centers.', to: [0, 2] },
-  { name: 'Embodied AI', text: 'Humanoid and industrial robots carry onboard chips and battery packs.', to: [0, 1, 2] },
-  { name: 'Autonomous driving', text: 'Robotaxis and driver-assist systems need chips, batteries and data center training.', to: [0, 1, 2] },
-  { name: 'Compute chip demand', text: 'GPUs and high-bandwidth memory drive new U.S. fabs.', to: [2] },
+  { name: 'Data center training and inference', text: 'Bigger models need bigger data centers.', to: [0, 2] },
+  { name: 'Embodied AI', text: 'Robots need chips and batteries.', to: [0, 1, 2] },
+  { name: 'Autonomous driving', text: 'Vehicles need chips, batteries and training compute.', to: [0, 1, 2] },
+  { name: 'Compute chip demand', text: 'GPUs and memory drive new U.S. fabs.', to: [2] },
 ];
 
 function Cite({ ids }: { ids: string[] }) {
@@ -43,7 +43,7 @@ export function Drivers() {
     <div className="growth-map">
       <div className="growth-lane"><h3>Where AI is going</h3>
         <div className="growth-driver-list">{drivers.map((d, i) => <article className="growth-driver" key={d.name}>
-          <DriverIcon index={i}/><div><h4>{d.name}</h4><p>{d.text}</p>{(i === 1 || i === 2) && <small className="growth-infer">≈ Inferred</small>}
+          <DriverIcon index={i}/><div><h4>{d.name}</h4><p>{d.text}</p>
           <span className="growth-mobile-links">→ {d.to.map(n => marketNames[n]).join(' · ')}</span></div>
         </article>)}</div>
       </div>
@@ -55,12 +55,19 @@ export function Drivers() {
         }))}
       </svg></div>
       <div className="growth-lane"><h3>Markets</h3><div className="growth-market-list">
-        <article><h4>Data centers</h4><Fact fact={research.construction} lead="$96.5B"/><Fact fact={research.capacity} lead="7,481 MW"/><Fact fact={research.rack}/></article>
-        <article><h4>Battery plants</h4><Fact fact={research.cells} lead="20"/><Fact fact={research.sites}/><p>AI data centers need lithium-ion UPS and storage; robots and EVs need cells.</p></article>
-        <article><h4>Semiconductor fabs</h4><p><strong>{tsmcInvestment.text}</strong> announced investment in Arizona by TSMC <Cite ids={tsmcInvestment.sources}/></p><Fact fact={research.epa} lead="46"/><p><small className="growth-infer">≈ Inferred</small> {research.window.text} <Cite ids={research.window.sources}/></p></article>
+        <article><h4>Data centers</h4><strong className="market-kpi">$96.5B</strong>
+          <p>U.S. data center construction, annual rate, Sept 2026, up 90% in a year <Cite ids={research.construction.sources}/></p>
+          <p>7,481 MW under construction in CBRE’s 8 primary markets (H1 2026) <Cite ids={research.capacity.sources}/></p>
+          <p>NVIDIA GB200 NVL72 rack: about 120 kW vs about 8 kW typical <Cite ids={research.rack.sources}/></p></article>
+        <article><h4>Battery plants</h4><strong className="market-kpi">20</strong>
+          <p>lithium-ion cell-plant projects across 12 states <Cite ids={research.cells.sources}/></p>
+          <p>AI data centers need lithium-ion backup power; robots and EVs need cells.</p></article>
+        <article><h4>Semiconductor fabs</h4><strong className="market-kpi">{tsmcInvestment.text}</strong>
+          <p>announced TSMC investment in Arizona <Cite ids={tsmcInvestment.sources}/></p>
+          <p>{research.epa.text} <Cite ids={research.epa.sources}/></p></article>
       </div></div>
     </div>
-    <div className="growth-ribbon"><Fact fact={research.capex}/></div>
+    <div className="growth-ribbon capex-banner"><strong>$720B–$740B</strong><span>2026 capital spending guidance from four major cloud companies <Cite ids={research.capex.sources}/></span></div>
   </div>;
 }
 
@@ -88,10 +95,10 @@ function Cutaway({ plant, index }: { plant: Plant; index: number }) {
   </svg>;
 }
 
-export function Detection() {
+export function Detection({ detail = false }: { detail?: boolean }) {
   return <div className="growth-content"><p className="growth-sub">All three plants share one entry point, the chiller plant. Each also has distinct gas-monitoring needs.</p>
     <div className="plant-grid">{plants.map((plant,index)=><article className="plant-card" key={plant.name}><h3>{plant.name}</h3><Cutaway plant={plant} index={index}/>
-      <ol>{plant.points.map((p,i)=><li key={p.area}><span className={'plant-pin '+(p.refrigerant?'cool':'process')}>{i+1}</span><div><h4>{p.area}</h4><Fact fact={p}/></div></li>)}</ol>
+      <ol>{plant.points.map((p,i)=><li key={p.area}><span className={'plant-pin '+(p.refrigerant?'cool':'process')}>{i+1}</span><div><h4>{p.area}</h4>{detail && <Fact fact={p}/>}</div></li>)}</ol>
     </article>)}</div>
     <div className="plant-key"><span><i className="cool"/> Refrigerant</span><span><i className="process"/> Industry-specific gas</span><span>Illustrative monitoring locations · ≈ Inferred</span></div>
     <div className="growth-ribbon"><p>{research.chillers.text} <Cite ids={research.chillers.sources}/> {research.detectors.text} <Cite ids={research.detectors.sources}/></p></div></div>;
@@ -119,4 +126,31 @@ export function Opportunity() {
       <aside><PriorityChart/><div className="dmc-bridge"><h3>The DMC bridge</h3><p>The same DMC capability serves battery plants and AI data center UPS rooms. One capability, two markets.</p></div></aside>
     </div>
     <div className="growth-ribbon priority-strip"><b>1 Data centers:</b> home market, Atlanta is North America’s top construction market <Cite ids={['M46']}/> → <b>2 Battery plants:</b> strongest technical edge, fix the spec first → <b>3 Semiconductor fabs:</b> long-term specialist niche</div></div>;
+}
+
+export const recommendations = [
+  { market: 'Data centers', method: 'MSA Chillgard 5000; sensors built into cooling units', action: 'Lead with chiller-plant monitoring in Atlanta; add BACnet and Modbus to match MSA.', closing: 'lead with chiller-plant monitoring in Atlanta.' },
+  { market: 'Battery plants', method: 'PID (ION Science); hot-wire and infrared (Riken Keiki)', action: 'Publish one DMC spec and a hazardous-area position, then pilot at one plant to win the first U.S. reference.', closing: 'publish one DMC spec and win the first U.S. reference.' },
+  { market: 'Semiconductor fabs', method: 'Pyrolyzer plus electrochemical cell (Honeywell, Riken)', action: 'Publish interference test data and pilot NF3 monitoring at one mid-size fab.', closing: 'pilot NF3 monitoring at one mid-size fab.' },
+];
+
+export function OpportunitySummary() {
+  return <div className="growth-content">
+    <p className="growth-sub">In each market, the signature gas is measured today with a method that has a known weakness.</p>
+    <div className="opportunity-summary">
+      <div className="opportunity-priority"><PriorityChart/>
+        <ol className="priority-list">
+          <li><b>Data centers</b>Home market. Atlanta leads CBRE’s eight primary markets by MW under construction. <Cite ids={['M46']}/></li>
+          <li><b>Battery plants</b>Strongest technical edge. Fix the spec first.</li>
+          <li><b>Semiconductor fabs</b>Long-term specialist niche.</li>
+        </ol>
+      </div>
+      <table className="market-actions"><thead><tr><th>Market</th><th>Measured today</th><th>Recommendation</th></tr></thead>
+        <tbody>{recommendations.map((row, i) => <tr key={row.market}>
+          <th scope="row">{row.market}<em>{positions[i].gas}</em></th>
+          <td>{row.method} <Cite ids={positions[i].ids}/></td><td>{row.action}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+  </div>;
 }

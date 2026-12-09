@@ -480,3 +480,9 @@ button.ap-link:hover b { text-decoration: underline; } .ap-link b { font: 600 21
 .four-finale-right .qr { width:320px; height:320px; padding:12px; background:white; border-radius:7px; display:block; }
 .four-finale-right b { font:600 26px Poppins,sans-serif; color:#fff; }
 .four-finale-right span { font-size:18px; color:#B6C9E7; line-height:1.5; }
+.sl-dcstates .state-take { grid-template-columns:125px 1fr; font-size:19px; }
+.state-take p+p { margin-top:7px; }
+.sl-dcstates .four-dc-card { padding:18px 24px; gap:8px; }
+.sl-dcstates .four-dc-main { margin:6px 0; }
+.sl-takeaway .tk-list li { grid-template-columns:195px minmax(0,1fr) auto; gap:15px; }
+.sl-takeaway .tk-list li>b { font-size:98px; }
