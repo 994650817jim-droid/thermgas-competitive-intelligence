@@ -5,8 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ThermGAS Market Intelligence</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F60C4'/%3E%3Cpath d='M9 22V10h3v12zm5 0V14h3v8zm5 0v-5h3v5z' fill='white'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-D4h2Tvkn.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BL4-C_7p.css">
+    <script type="module">
+      const presenting = () => ['present', 'presentation', 'slides'].includes(location.hash.replace(/^#\/?/, '').split('?')[0]);
+      const isDeck = presenting();
+      window.addEventListener('hashchange', event => {
+        if (presenting() !== isDeck) {
+          event.stopImmediatePropagation();
+          location.reload();
+        }
+      }, true);
+      const style = document.createElement('link');
+      style.rel = 'stylesheet';
+      style.href = isDeck ? './assets/classroom-f9c2ccbb8f6e.css' : './assets/index-BL4-C_7p.css';
+      document.head.append(style);
+      if (isDeck) await import('./assets/classroom-16c2efe94688.js');
+      else await import('./assets/index-D4h2Tvkn.js');
+    </script>
   </head>
   <body>
     <div id="root"></div>
